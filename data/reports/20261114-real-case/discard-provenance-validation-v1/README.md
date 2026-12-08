@@ -1,0 +1,17 @@
+# F03验证根来源门控
+
+本目录只覆盖预先保留的42个F03 validation公开根、7个历史手局，不运行策略评测，也不接触F04测试根的结果。
+
+35个根有获证座位子集，合计71个seat-root；7个根不授予清缺约束。11个根额外满足双打印帧敏感性口径。10个seat-root因此前公开定缺变化保守拒绝，46个尚无非缺门弃牌；这些是逐席拒绝原因，不能相加当作独立牌局数。
+
+逐席证据标准沿用训练版：明确的同局GameStart、无此前重启、已确认且稳定的定缺、本局公开历史前缀与原生弃牌匹配、至少一次可靠非缺门弃牌；同root余牌与本家14等价数匹配的原生计数，并绑定紧接的Step3完整本家手牌/轮次/定缺，二者之间无原生阶段改变事件。所有用于授予门控的记录时间不晚于该root；不采用后续GameStats座位或终局收益来确认门控。
+
+catalog同时绑定observation_sha256和包含available菜单的public_sha256，以及case_id、hand_id、source snapshot+line与源文件SHA。使用冻结training.public_provenance.load_catalog/apply_verified_clearance即可；绑定器始终global bool=False，仅注入获证seat，原caller trustflags不授予任何额外权限。
+
+42个根的实际绑定与一次独立DP抽样通过：双哈希全匹配、108张守恒、零和，71个获证seat-root缺门牌违反数为0。原生证据行号已另行重读核验。此项只证明来源绑定与物理约束，并不证明策略提升、后验校准或反事实收益。
+
+validation catalog SHA：0a9545ead7c15c447166c0fa1ff91225178006f256581fe83adf9da33c7f7624
+
+训练catalog未改，SHA仍为：822239e14de5fa918274277b12a81ad8a7ca98186f1b9c21679a41eae5e4f5e2
+
+F04的73个test roots继续封存，未进行采样/续局/策略结果评测。未修改training、srv或tests。

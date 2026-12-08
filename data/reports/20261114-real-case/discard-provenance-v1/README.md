@@ -1,0 +1,13 @@
+# 当前局牌河来源与清缺约束证据
+
+固定100个F01/F02训练根：87个根有获证座位，共202个seat-root；另13个根尚无非缺门弃牌证据，不强加清缺约束。35个根另外满足两次原生计数打印，仅作更严的敏感性子集，不当作独立牌局。
+
+主口径逐座要求：原生GameStart明确、局内无重启、定缺中文与公开花色一致且此前未变、同手公开牌河前缀单调并与原生本局弃牌序列匹配；至少一次非缺门弃牌；同root原生计数余牌和本家手牌数一致，紧随其后的Step3完整本家手牌、定缺及本家轮次匹配，中间无原生摸/弃/碰/杠/胡阶段事件。13张等价数指暗手数+3×副露组数。
+
+catalog同时记录C._digest(observation)及C.public_input_sha(case)的canonical哈希，后者包含available菜单。各case原始source snapshot+line和全部冻结源SHA一并绑定。原生DingQue协议数值的条/筒顺序与engine不同，证据按中文花色转换，避免直接套协议编号。
+
+training.public_provenance.load_catalog(path)核验源SHA及审计根路径边界；apply_verified_clearance(case,catalog)核对case_id/hand_id、双公共哈希和精确来源，仅注入获证discard_history_verified_seats。discard_history_current_hand_verified始终False；caller原有trustflags被移除或覆盖。catalog中的global_bool只是审计汇总，不会被绑定器提升为全席可信。
+
+100根实际绑定及一次DP采样全部守108张和零和，202个获证seat-root缺门牌违反数为0。原生弃牌、定缺、计数和Step3行号已独立重读核验。局间赢牌类型、暗手语义、已胡玩家13/14张以及真实后验仍有独立建模边界；本证据不证明历史反事实收益。
+
+API定向测试：12 passed。catalog冻结SHA：822239e14de5fa918274277b12a81ad8a7ca98186f1b9c21679a41eae5e4f5e2

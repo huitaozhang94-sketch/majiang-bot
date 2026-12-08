@@ -1,0 +1,138 @@
+﻿source_line,timestamp,event
+235,2026-11-13 00:06:08,[INFO] [GameStats] 开始记录本局统计 (round=1)
+256,2026-11-13 00:06:09,"[INFO] [RemoteDecideState] 服务端决策: Action(huanpai,Tile(wan,9))"
+282,2026-11-13 00:06:11,"[INFO] [RemoteDecideState] 服务端决策: Action(huanpai,Tile(wan,9))"
+303,2026-11-13 00:06:13,"[INFO] [RemoteDecideState] 服务端决策: Action(huanpai,Tile(wan,9))"
+306,2026-11-13 00:06:13,"[INFO] [Step 5] 换三张选中已对齐, Execute: Action(tap)"
+403,2026-11-13 00:06:17,[INFO] [RemoteDecideState] 服务端决策: Action(dingquetiao)
+405,2026-11-13 00:06:17,[INFO] [Step 5] Execute: Action(tap)
+429,2026-11-13 00:06:19,"[INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(tiao,7))"
+434,2026-11-13 00:06:19,"[INFO] [Step 6] Execute: Action(discard,Tile(tiao,7))"
+454,2026-11-13 00:06:20,"[INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(tiao,7))"
+459,2026-11-13 00:06:20,"[INFO] [Step 6] Execute: Action(discard,Tile(tiao,7))"
+502,2026-11-13 00:06:25,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+506,2026-11-13 00:06:25,[INFO] [Step 6] Execute: Action(guo)
+515,2026-11-13 00:06:26,[INFO] pid=832   >>P1<<[0x0006] + 6筒
+536,2026-11-13 00:06:26,"[INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(tiao,7))"
+541,2026-11-13 00:06:26,"[INFO] [Step 6] Execute: Action(discard,Tile(tiao,7))"
+548,2026-11-13 00:06:27,[INFO] pid=832   >>P1<<[0x0007] 出牌 7条
+570,2026-11-13 00:06:28,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+574,2026-11-13 00:06:28,[INFO] [Step 6] Execute: Action(guo)
+591,2026-11-13 00:06:29,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+596,2026-11-13 00:06:29,[INFO] [Step 6] Execute: Action(guo)
+623,2026-11-13 00:06:30,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+627,2026-11-13 00:06:30,[INFO] [Step 6] Execute: Action(guo)
+644,2026-11-13 00:06:31,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+648,2026-11-13 00:06:31,[INFO] [Step 6] Execute: Action(guo)
+659,2026-11-13 00:06:33,[INFO] pid=832   >>P1<<[0x000e] + 8筒
+678,2026-11-13 00:06:33,"[INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(wan,9))"
+683,2026-11-13 00:06:33,"[INFO] [Step 6] Execute: Action(discard,Tile(wan,9))"
+689,2026-11-13 00:06:33,[INFO] pid=832   >>P1<<[0x000f] 出牌 9万
+715,2026-11-13 00:06:35,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+719,2026-11-13 00:06:35,[INFO] [Step 6] Execute: Action(guo)
+736,2026-11-13 00:06:36,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+740,2026-11-13 00:06:36,[INFO] [Step 6] Execute: Action(guo)
+761,2026-11-13 00:06:37,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+765,2026-11-13 00:06:37,[INFO] [Step 6] Execute: Action(guo)
+784,2026-11-13 00:06:38,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+788,2026-11-13 00:06:38,[INFO] [Step 6] Execute: Action(guo)
+794,2026-11-13 00:06:39,[INFO] pid=832   >>P1<<[0x0016] + 7万
+816,2026-11-13 00:06:41,"[INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(wan,8))"
+821,2026-11-13 00:06:41,"[INFO] [Step 6] Execute: Action(discard,Tile(wan,8))"
+829,2026-11-13 00:06:41,[INFO] pid=832   >>P1<<[0x0017] 出牌 8万
+851,2026-11-13 00:06:43,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+855,2026-11-13 00:06:43,[INFO] [Step 6] Execute: Action(guo)
+874,2026-11-13 00:06:44,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+878,2026-11-13 00:06:44,[INFO] [Step 6] Execute: Action(guo)
+919,2026-11-13 00:06:45,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+923,2026-11-13 00:06:45,[INFO] [Step 6] Execute: Action(guo)
+945,2026-11-13 00:06:47,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+949,2026-11-13 00:06:47,[INFO] [Step 6] Execute: Action(guo)
+966,2026-11-13 00:06:48,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+970,2026-11-13 00:06:48,[INFO] [Step 6] Execute: Action(guo)
+986,2026-11-13 00:06:50,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+991,2026-11-13 00:06:50,[INFO] [Step 6] Execute: Action(guo)
+998,2026-11-13 00:06:50,[INFO] pid=832   >>P1<<[0x0020] + 3筒
+1022,2026-11-13 00:06:52,"[INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(tong,1))"
+1027,2026-11-13 00:06:52,"[INFO] [Step 6] Execute: Action(discard,Tile(tong,1))"
+1033,2026-11-13 00:06:52,[INFO] pid=832   >>P1<<[0x0021] 出牌 1筒
+1055,2026-11-13 00:06:53,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1059,2026-11-13 00:06:53,[INFO] [Step 6] Execute: Action(guo)
+1078,2026-11-13 00:06:54,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1082,2026-11-13 00:06:54,[INFO] [Step 6] Execute: Action(guo)
+1101,2026-11-13 00:06:56,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1105,2026-11-13 00:06:56,[INFO] [Step 6] Execute: Action(guo)
+1149,2026-11-13 00:06:57,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1153,2026-11-13 00:06:57,[INFO] [Step 6] Execute: Action(guo)
+1173,2026-11-13 00:06:58,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1177,2026-11-13 00:06:58,[INFO] [Step 6] Execute: Action(guo)
+1198,2026-11-13 00:06:59,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1202,2026-11-13 00:06:59,[INFO] [Step 6] Execute: Action(guo)
+1223,2026-11-13 00:07:01,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1227,2026-11-13 00:07:01,[INFO] [Step 6] Execute: Action(guo)
+1252,2026-11-13 00:07:02,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1256,2026-11-13 00:07:02,[INFO] [Step 6] Execute: Action(guo)
+1277,2026-11-13 00:07:03,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1282,2026-11-13 00:07:03,[INFO] [Step 6] Execute: Action(guo)
+1289,2026-11-13 00:07:04,[INFO] pid=832   >>P1<<[0x002a] + 8筒
+1364,2026-11-13 00:07:05,"[INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(tong,5))"
+1369,2026-11-13 00:07:05,"[INFO] [Step 6] Execute: Action(discard,Tile(tong,5))"
+1375,2026-11-13 00:07:06,[INFO] pid=832   >>P1<<[0x002b] 出牌 5筒
+1407,2026-11-13 00:07:07,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1411,2026-11-13 00:07:07,[INFO] [Step 6] Execute: Action(guo)
+1435,2026-11-13 00:07:08,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1439,2026-11-13 00:07:08,[INFO] [Step 6] Execute: Action(guo)
+1459,2026-11-13 00:07:09,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1463,2026-11-13 00:07:09,[INFO] [Step 6] Execute: Action(guo)
+1484,2026-11-13 00:07:11,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1488,2026-11-13 00:07:11,[INFO] [Step 6] Execute: Action(guo)
+1519,2026-11-13 00:07:12,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1523,2026-11-13 00:07:12,[INFO] [Step 6] Execute: Action(guo)
+1532,2026-11-13 00:07:13,[INFO] pid=832   >>P1<<[0x0034] + 5万
+1606,2026-11-13 00:07:14,"[INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(wan,7))"
+1611,2026-11-13 00:07:14,"[INFO] [Step 6] Execute: Action(discard,Tile(wan,7))"
+1617,2026-11-13 00:07:14,[INFO] pid=832   >>P1<<[0x0035] 出牌 7万
+1650,2026-11-13 00:07:16,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1654,2026-11-13 00:07:16,[INFO] [Step 6] Execute: Action(guo)
+1675,2026-11-13 00:07:17,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1679,2026-11-13 00:07:17,[INFO] [Step 6] Execute: Action(guo)
+1703,2026-11-13 00:07:18,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1707,2026-11-13 00:07:18,[INFO] [Step 6] Execute: Action(guo)
+1726,2026-11-13 00:07:19,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1730,2026-11-13 00:07:19,[INFO] [Step 6] Execute: Action(guo)
+1738,2026-11-13 00:07:19,[INFO] pid=832   >>P1<<[0x003a] + 9筒
+1829,2026-11-13 00:07:22,"[INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(wan,5))"
+1834,2026-11-13 00:07:22,"[INFO] [Step 6] Execute: Action(discard,Tile(wan,5))"
+1840,2026-11-13 00:07:22,[INFO] pid=832   >>P1<<[0x003b] 出牌 5万
+1873,2026-11-13 00:07:24,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1877,2026-11-13 00:07:24,[INFO] [Step 6] Execute: Action(guo)
+1900,2026-11-13 00:07:25,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1904,2026-11-13 00:07:25,[INFO] [Step 6] Execute: Action(guo)
+1927,2026-11-13 00:07:27,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1932,2026-11-13 00:07:27,[INFO] [Step 6] Execute: Action(guo)
+1965,2026-11-13 00:07:29,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1969,2026-11-13 00:07:29,[INFO] [Step 6] Execute: Action(guo)
+1988,2026-11-13 00:07:30,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+1992,2026-11-13 00:07:30,[INFO] [Step 6] Execute: Action(guo)
+1998,2026-11-13 00:07:30,[INFO] pid=832   >>P1<<[0x0044] + 6万
+2051,2026-11-13 00:07:32,"[INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(tong,9))"
+2056,2026-11-13 00:07:32,"[INFO] [Step 6] Execute: Action(discard,Tile(tong,9))"
+2063,2026-11-13 00:07:32,[INFO] pid=832   >>P1<<[0x0045] 出牌 9筒
+2091,2026-11-13 00:07:33,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+2095,2026-11-13 00:07:33,[INFO] [Step 6] Execute: Action(guo)
+2109,2026-11-13 00:07:35,[INFO] pid=832   >>P1<<[0x004a] + 3筒
+2187,2026-11-13 00:07:36,"[INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(wan,6))"
+2192,2026-11-13 00:07:36,"[INFO] [Step 6] Execute: Action(discard,Tile(wan,6))"
+2198,2026-11-13 00:07:36,[INFO] pid=832   >>P1<<[0x004b] 出牌 6万
+2228,2026-11-13 00:07:37,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+2232,2026-11-13 00:07:37,[INFO] [Step 6] Execute: Action(guo)
+2251,2026-11-13 00:07:38,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+2255,2026-11-13 00:07:38,[INFO] [Step 6] Execute: Action(guo)
+2279,2026-11-13 00:07:39,[INFO] [RemoteDecideState] 服务端决策: Action(guo)
+2283,2026-11-13 00:07:39,[INFO] [Step 6] Execute: Action(guo)
+2290,2026-11-13 00:07:40,[INFO] pid=832   >>P1<<[0x0050] + 6筒
+2421,2026-11-13 00:07:41,[INFO] [RemoteDecideState] 服务端决策: Action(zimo)
+2425,2026-11-13 00:07:41,[INFO] [Step 6] Execute: Action(zimo)
+2469,2026-11-13 00:07:42,[INFO] [RemoteDecideState] 服务端决策: Action(zimo)
+2474,2026-11-13 00:07:42,[INFO] [Step 6] Execute: Action(zimo)
+2744,2026-11-13 00:07:48,"[INFO] [GameStats] 本局结束: 时长=100.0s 自动打=95.7s 胜负=win 座位=1 各家得分=[-740774, 1481548, 500000, -1240774] 房间类型=未知 结算=None"

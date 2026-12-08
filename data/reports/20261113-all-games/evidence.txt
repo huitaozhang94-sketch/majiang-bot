@@ -1,0 +1,143 @@
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_000604.log:890
+2026-11-13 00:06:45 [INFO] pid=832   [杠信息] P3 暗杠 7筒
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_000604.log:1121
+2026-11-13 00:06:56 [INFO] pid=832   [点炮!!!] P2 胡牌 8条 (P3放炮)
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_000604.log:2496
+2026-11-13 00:07:42 [INFO] pid=832   [自摸!!!] P1 自摸 6筒
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_000604.log:2504
+2026-11-13 00:07:42 [INFO] pid=832   [HuInfo] 我的胡牌: 6筒 门清 x8倍
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_000604.log:2744
+2026-11-13 00:07:48 [INFO] [GameStats] 本局结束: 时长=100.0s 自动打=95.7s 胜负=win 座位=1 各家得分=[-740774, 1481548, 500000, -1240774] 房间类型=未知 结算=None
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_000604.log:2804
+2026-11-13 00:07:54 [INFO] pid=832   [自摸!!!] P0 自摸 8条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_000604.log:2822
+2026-11-13 00:07:54 [INFO] pid=832          本局盈亏: P0=2759226 P1=981548 P2=0 P3=-3740774  (大厅=币/亲友场=分)
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_000604.log:256
+2026-11-13 00:06:09 [INFO] [RemoteDecideState] 服务端决策: Action(huanpai,Tile(wan,9))
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_003034.log:1162
+2026-11-13 00:31:11 [INFO] pid=832   [自摸!!!] P1 自摸 5筒
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_003034.log:1170
+2026-11-13 00:31:11 [INFO] pid=832   [HuInfo] 我的胡牌: 5筒 门清 x12倍
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_003034.log:1268
+2026-11-13 00:31:16 [INFO] [GameStats] 本局结束: 时长=38.2s 自动打=38.2s 胜负=win 座位=1 各家得分=[-1000000, 3000000, -1000000, -1000000] 房间类型=未知 结算=None
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_003034.log:270
+2026-11-13 00:30:39 [INFO] [RemoteDecideState] 服务端决策: Action(huanpai,Tile(tiao,2))
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_003116.log:1169
+2026-11-13 00:32:13 [INFO] pid=832   [杠信息] P3 明杠 7筒 from P1
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_003116.log:1260
+2026-11-13 00:32:18 [INFO] pid=832   [杠信息] P0 暗杠 8筒
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_003116.log:1547
+2026-11-13 00:32:32 [INFO] pid=832   [杠信息] P1 暗杠 6条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_003116.log:1858
+2026-11-13 00:32:47 [INFO] pid=832   [自摸!!!] P3 自摸 8万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_003116.log:2207
+2026-11-13 00:33:03 [INFO] pid=832   [点炮!!!] P2 胡牌 6万 (P0放炮)
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_003116.log:2367
+2026-11-13 00:33:08 [INFO] pid=832   [杠信息] P1 明杠 1条 from P0
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_003116.log:2797
+2026-11-13 00:33:21 [INFO] pid=832   [自摸!!!] P0 自摸 4筒
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_003116.log:2817
+2026-11-13 00:33:21 [INFO] pid=832          本局盈亏: P0=4072322 P1=-4822322 P2=-1750000 P3=2500000  (大厅=币/亲友场=分)
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_003116.log:2845
+2026-11-13 00:33:21 [INFO] [GameStats] 本局结束: 时长=120.3s 自动打=120.3s 胜负=lose 座位=1 各家得分=[4072322, -4822322, -1750000, 2500000] 房间类型=公共场 结算={'room_type': '公共场', 'end_type': 0, 'end_name': '正常胡', 'won_players': [0, 2, 3], 'money': [14276132, 0, 5818066, 12492203], 'hu_scores': [4072322, -4822322, -1750000, 2500000], 'net_scores': [4072322, -4822322, -1750000, 2500000]}
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_003116.log:256
+2026-11-13 00:31:23 [INFO] [RemoteDecideState] 服务端决策: Action(huanpai,Tile(tong,4))
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_010842.log:973
+2026-11-13 01:09:29 [INFO] pid=832   [杠信息] P0 明杠 3筒 from P2
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_010842.log:1853
+2026-11-13 01:10:11 [INFO] pid=832   [杠信息] P2 明杠 5筒 from P3
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_010842.log:2030
+2026-11-13 01:10:17 [INFO] pid=832   [点炮!!!] P1 胡牌 5条 (P3放炮)
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_010842.log:2521
+2026-11-13 01:10:34 [INFO] pid=832   [点炮!!!] P2 胡牌 7筒 (P0放炮)
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_010842.log:2539
+2026-11-13 01:10:34 [INFO] pid=832          本局盈亏: P0=0 P1=500000 P2=500000 P3=-1000000  (大厅=币/亲友场=分)
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_010842.log:2587
+2026-11-13 01:10:35 [INFO] [GameStats] 本局结束: 时长=108.0s 自动打=108.0s 胜负=lose 座位=3 各家得分=[0, 500000, 500000, -1000000] 房间类型=公共场 结算={'room_type': '公共场', 'end_type': 1, 'end_name': '自摸', 'won_players': [1, 2], 'money': [14545669, 8300000, 11141196, 0], 'hu_scores': [0, 500000, 500000, -1000000], 'net_scores': [0, 500000, 500000, -1000000]}
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_010842.log:291
+2026-11-13 01:08:49 [INFO] [RemoteDecideState] 服务端决策: Action(huanpai,Tile(tiao,5))
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:1349
+2026-11-13 01:23:15 [INFO] pid=832   [自摸!!!] P0 自摸 9万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:3388
+2026-11-13 01:23:48 [INFO] pid=832   [杠信息] P3 补杠 1条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:3901
+2026-11-13 01:23:54 [INFO] pid=832   [自摸!!!] P1 自摸 8万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:4427
+2026-11-13 01:24:02 [INFO] pid=832   [杠信息] P2 暗杠 9筒
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6518
+2026-11-13 01:24:34 [INFO] pid=832   [杠信息] P2 明杠 8筒 from P3
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6893
+2026-11-13 01:24:45 [INFO] pid=832   [点炮!!!] P2 胡牌 6筒 (P3放炮)
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6901
+2026-11-13 01:24:45 [INFO] pid=832   [HuInfo] 我的胡牌: 6筒 清对+根 x32倍
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6920
+2026-11-13 01:24:45 [INFO] pid=832          本局盈亏: P0=1500000 P1=1250000 P2=3300000 P3=-6050000  (大厅=币/亲友场=分)
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6961
+2026-11-13 01:24:47 [INFO] [GameStats] 本局结束: 时长=165.1s 自动打=101.0s 胜负=win 座位=2 各家得分=[1500000, 1250000, 3300000, -6050000] 房间类型=公共场 结算={'room_type': '公共场', 'end_type': 1, 'end_name': '自摸', 'won_players': [0, 1, 2], 'money': [9750000, 8506749, 8100000, 3300000], 'hu_scores': [1500000, 1250000, 3300000, -6050000], 'net_scores': [1500000, 1250000, 3300000, -6050000]}
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:166
+2026-11-13 01:22:02 [INFO] [RemoteDecideState] 服务端决策: Action(huanpai,Tile(wan,6))
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_3_20261113_013437.log:758
+2026-11-13 01:35:20 [INFO] pid=832   [点炮!!!] P0 胡牌 8条 (P1放炮)
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_3_20261113_013437.log:1141
+2026-11-13 01:35:35 [INFO] [GameStats] 本局结束: 时长=54.1s 自动打=54.1s 胜负=lose 座位=1 各家得分=[7900000, -7900000, 0, 0] 房间类型=未知 结算=None
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_3_20261113_013437.log:134
+2026-11-13 01:34:43 [INFO] [RemoteDecideState] 服务端决策: Action(huanpai,Tile(tong,3))
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_020004.log:508
+2026-11-13 02:00:26 [INFO] pid=832   [杠信息] P2 暗杠 5万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_020004.log:1560
+2026-11-13 02:01:19 [INFO] pid=832   [杠信息] P3 明杠 1条 from P1
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_020004.log:2293
+2026-11-13 02:01:57 [INFO] pid=832   [自摸!!!] P2 自摸 3万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_020004.log:2301
+2026-11-13 02:01:57 [INFO] pid=832   [HuInfo] 我的胡牌: 3万 清一色+根+门清 x96倍
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_020004.log:2487
+2026-11-13 02:02:04 [INFO] [GameStats] 本局结束: 时长=116.5s 自动打=111.8s 胜负=win 座位=2 各家得分=[-1200000, -1200000, 3600000, -1200000] 房间类型=未知 结算=None
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_1_20261113_020004.log:222
+2026-11-13 02:00:11 [INFO] [RemoteDecideState] 服务端决策: Action(huanpai,Tile(tiao,3))

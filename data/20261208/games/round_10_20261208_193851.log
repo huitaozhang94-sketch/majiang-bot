@@ -1,0 +1,1285 @@
+2026-12-08 19:38:51 [INFO] pid=76012    [第 10 局开始] (GameStart, 本地计数)
+2026-12-08 19:38:51 [INFO] pid=76012 ==================================================
+2026-12-08 19:38:51 [INFO] pid=76012 [GameStart] reset_game 完成: suspected_won=set(), hand_tiles=[]
+2026-12-08 19:38:51 [INFO] pid=76012 [HAND-CLEAR] GameStart清空手牌 (10张→0)
+2026-12-08 19:38:51 [INFO] pid=76012   [HAND-DEBUG] GameStart重置 hand_sizes={0:0,1:0,2:0,3:0}
+2026-12-08 19:38:51 [INFO] pid=76012   [GameStart-DEBUG] body(53B)=01 00 03 00 01 01 08 08 08 09 09 09 12 14 15 24 25 00 15 2e 55 01 00 00 00 00 bf e5 20 02 00 00 00 00 c0 0d b4 00 00 00 00 00 2d 0d 81 01 00 00 00 00 00 02 01
+2026-12-08 19:38:51 [INFO] pid=76012   [GameStart-DEBUG] hand_raw=[01 01 08 08 08 09 09 09 12 14 15 24 25 00]
+2026-12-08 19:38:51 [INFO] pid=76012   [GameStart-DEBUG] hand_decoded=['1万', '1万', '8万', '8万', '8万', '9万', '9万', '9万', '2条', '4条', '5条', '4筒', '5筒']
+2026-12-08 19:38:51 [INFO] pid=76012   [GameStart-ROOM] type>>24 candidates: ['off=2 dw=0x01010003 hi=1', 'off=18 dw=0x01552e15 hi=1', 'off=26 dw=0x0220e5bf hi=2', 'off=42 dw=0x01810d2d hi=1', 'off=48 dw=0x02000000 hi=2']
+2026-12-08 19:38:51 [INFO] pid=76012 [GameStart] 收到 GameStart, valid_tiles=13 张
+2026-12-08 19:38:51 [INFO] pid=76012   [SEAT-VETO] 闲家手牌(13张), 局前座位 P3 不可信, 清空待自证广播
+2026-12-08 19:38:51 [INFO] pid=76012 [Seat] our_seat: 3 → None  (at D:\MAJIANG\破解\runtime\NORMAL~1\_INTER~1\decoder\live_decoder.py:3662 process_gamestart)
+2026-12-08 19:38:51 [INFO] pid=76012 [DecoderState] set_hand_tiles: 13 张
+2026-12-08 19:38:51 [INFO] pid=76012   [HAND-COUNT] 初始手牌: 庄家(wBankerID=3)=14, 其他=13
+2026-12-08 19:38:51 [INFO] pid=76012   ** 初始手牌 (13张): 
+2026-12-08 19:38:51 [INFO] pid=76012 1万 1万 8万 8万 8万 9万 9万 9万 | 2条 4条 5条 | 4筒 5筒 (13张)
+2026-12-08 19:38:51 [INFO] pid=76012      raw: 01 01 08 08 08 09 09 09 12 14 15 24 25 00
+2026-12-08 19:38:51 [INFO] pid=76012   ** 庄家: P3 (出牌时将自动检测你的座位)
+2026-12-08 19:38:51 [INFO] [Screenshot] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:38:51 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:38:51 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:38:51 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:38:51 [INFO] [Step 2] Vision: 0 hand tiles, 0 river, 0 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=matching | hand=[]
+2026-12-08 19:38:51 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:38:51 [INFO] [剩余牌] river=0 meld=0 hand_sizes={0: 13, 1: 13, 2: 13, 3: 14} hand_total=53 total=108 occupied=53 → remaining=55
+2026-12-08 19:38:51 [INFO] [PacketState] 定缺同步: dingque_suits={}, dingque_suit=None, our_seat=None
+2026-12-08 19:38:51 [INFO] [PacketState][换三张追踪] 换出 ['Tile(wan,2)', 'Tile(wan,4)', 'Tile(wan,8)'] | change_type=2
+2026-12-08 19:38:51 [INFO] [PacketState] 在场同步: present_seats=None
+2026-12-08 19:38:51 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,2), Tile(tiao,4), Tile(tiao,5), Tile(tong,4), Tile(tong,5)], vision_turn=False, proto_turn=False, dingque_suit=None
+2026-12-08 19:38:51 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:38:51 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:38:51 [INFO] [Step 4] Available actions: []
+2026-12-08 19:38:51 [INFO] [Step 4] Matching...
+2026-12-08 19:38:51 [INFO] [Screenshot] 已保存: D:\MAJIANG\破解\runtime\normal-login\data\screenshots\193851_445_gamestart.png (1044x642)
+2026-12-08 19:38:52 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:38:52 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:38:52 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:38:52 [INFO] [Step 2] Vision: 0 hand tiles, 0 river, 0 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=matching | hand=[]
+2026-12-08 19:38:52 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:38:52 [INFO] [剩余牌] river=0 meld=0 hand_sizes={0: 13, 1: 13, 2: 13, 3: 14} hand_total=53 total=108 occupied=53 → remaining=55
+2026-12-08 19:38:52 [INFO] [PacketState] 定缺同步: dingque_suits={}, dingque_suit=None, our_seat=None
+2026-12-08 19:38:52 [INFO] [PacketState][换三张追踪] 换出 ['Tile(wan,2)', 'Tile(wan,4)', 'Tile(wan,8)'] | change_type=2
+2026-12-08 19:38:52 [INFO] [PacketState] 在场同步: present_seats=None
+2026-12-08 19:38:52 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,2), Tile(tiao,4), Tile(tiao,5), Tile(tong,4), Tile(tong,5)], vision_turn=False, proto_turn=False, dingque_suit=None
+2026-12-08 19:38:52 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:38:52 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:38:52 [INFO] [Step 4] Available actions: []
+2026-12-08 19:38:52 [INFO] [Step 4] Matching...
+2026-12-08 19:38:53 [INFO] pid=76012   [GAME] type=201(0x00c9) msgId=0 len=26 hdr=24 dir=RECV pid=76012
+2026-12-08 19:38:53 [INFO] pid=76012   [换三张] body(2B): 00 00
+2026-12-08 19:38:53 [INFO] pid=76012   [换三张] P0 已确认换牌 | raw: 00 00
+2026-12-08 19:38:53 [INFO] pid=76012   [换三张-DEBUG] header: 1a 00 c9 00 00 40 00 18 10 29 00 00 c0 09 00 00 5d 86 13 37 6f 2b 00 00 00 00
+2026-12-08 19:38:53 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:38:53 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:38:53 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:38:53 [INFO] [Step 2] Vision: 0 hand tiles, 0 river, 0 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=matching | hand=[]
+2026-12-08 19:38:53 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:38:53 [INFO] [剩余牌] river=0 meld=0 hand_sizes={0: 13, 1: 13, 2: 13, 3: 14} hand_total=53 total=108 occupied=53 → remaining=55
+2026-12-08 19:38:53 [INFO] [PacketState] 定缺同步: dingque_suits={}, dingque_suit=None, our_seat=None
+2026-12-08 19:38:53 [INFO] [PacketState][换三张追踪] 换出 ['Tile(wan,2)', 'Tile(wan,4)', 'Tile(wan,8)'] | change_type=2
+2026-12-08 19:38:53 [INFO] [PacketState] 在场同步: present_seats=None
+2026-12-08 19:38:53 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,2), Tile(tiao,4), Tile(tiao,5), Tile(tong,4), Tile(tong,5)], vision_turn=False, proto_turn=False, dingque_suit=None
+2026-12-08 19:38:53 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:38:53 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:38:53 [INFO] [Step 4] Available actions: []
+2026-12-08 19:38:53 [INFO] [Step 4] Matching...
+2026-12-08 19:38:54 [INFO] pid=76012   [GAME] type=201(0x00c9) msgId=3 len=26 hdr=24 dir=RECV pid=76012
+2026-12-08 19:38:54 [INFO] pid=76012   [换三张] body(2B): 03 00
+2026-12-08 19:38:54 [INFO] pid=76012   [换三张] P3 已确认换牌 | raw: 03 00
+2026-12-08 19:38:54 [INFO] pid=76012   [换三张-DEBUG] header: 1a 00 c9 00 00 40 00 18 10 29 00 00 c0 09 00 00 5d 86 13 37 6f 2b 00 00 03 00
+2026-12-08 19:38:54 [INFO] pid=76012   [GAME] type=201(0x00c9) msgId=1 len=26 hdr=24 dir=RECV pid=76012
+2026-12-08 19:38:54 [INFO] pid=76012   [换三张] body(2B): 01 00
+2026-12-08 19:38:54 [INFO] pid=76012   [换三张] P1 已确认换牌 | raw: 01 00
+2026-12-08 19:38:54 [INFO] pid=76012   [换三张-DEBUG] header: 1a 00 c9 00 00 40 00 18 10 29 00 00 c0 09 00 00 5d 86 13 37 6f 2b 00 00 01 00
+2026-12-08 19:38:54 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:38:54 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:38:54 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:38:54 [INFO] [Step 2] Vision: 13 hand tiles, 0 river, 0 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_2 hand_tiao_4 hand_tiao_5 hand_tong_4 hand_tong_5 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:38:54 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:38:54 [INFO] [剩余牌] river=0 meld=0 hand_sizes={0: 13, 1: 13, 2: 13, 3: 14} hand_total=53 total=108 occupied=53 → remaining=55
+2026-12-08 19:38:54 [INFO] [PacketState] 定缺同步: dingque_suits={}, dingque_suit=None, our_seat=None
+2026-12-08 19:38:54 [INFO] [PacketState][换三张追踪] 换出 ['Tile(wan,2)', 'Tile(wan,4)', 'Tile(wan,8)'] | change_type=2
+2026-12-08 19:38:54 [INFO] [PacketState] 在场同步: present_seats=None
+2026-12-08 19:38:54 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,2), Tile(tiao,4), Tile(tiao,5), Tile(tong,4), Tile(tong,5)], vision_turn=False, proto_turn=False, dingque_suit=None
+2026-12-08 19:38:54 [INFO] [GameStats] 开始记录本局统计 (round=10)
+2026-12-08 19:38:54 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:38:54 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:38:54 [INFO] [Step 4] Available actions: []
+2026-12-08 19:38:54 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:38:54 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:38:54 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:38:54 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:38:54 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:38:55 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:38:56 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:38:56 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:38:56 [INFO] [Step 2] Vision: 13 hand tiles, 0 river, 0 meld, 1 buttons, 0 back, 0 turn, 0 hu, state=huanpai | hand=[hand_tiao_2 hand_tiao_4 hand_tiao_5 hand_tong_4 hand_tong_5 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:38:56 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:38:56 [INFO] [剩余牌] river=0 meld=0 hand_sizes={0: 13, 1: 13, 2: 13, 3: 14} hand_total=53 total=108 occupied=53 → remaining=55
+2026-12-08 19:38:56 [INFO] [PacketState] 定缺同步: dingque_suits={}, dingque_suit=None, our_seat=None
+2026-12-08 19:38:56 [INFO] [PacketState][换三张追踪] 换出 ['Tile(wan,2)', 'Tile(wan,4)', 'Tile(wan,8)'] | change_type=2
+2026-12-08 19:38:56 [INFO] [PacketState] 在场同步: present_seats=None
+2026-12-08 19:38:56 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,2), Tile(tiao,4), Tile(tiao,5), Tile(tong,4), Tile(tong,5)], vision_turn=False, proto_turn=False, dingque_suit=None
+2026-12-08 19:38:56 [INFO] [Step 4] Available actions: ['huanpai']
+2026-12-08 19:38:56 [INFO] [Step 4] huanpai detected
+2026-12-08 19:38:56 [INFO] [RemoteDecideState] 服务端决策: Action(huanpai,Tile(tiao,2))
+2026-12-08 19:38:56 [INFO] [NativeAdvice] received action=huanpai explanation_chars=156
+2026-12-08 19:38:56 [INFO] [换三张] 采纳服务端协同选牌: ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)']
+2026-12-08 19:38:56 [INFO]          → tapping btn_huanpai at (521.727, 455.521)
+2026-12-08 19:38:56 [INFO] [Step 5] 换三张选中已对齐, Execute: Action(tap)
+2026-12-08 19:38:56 [INFO] [WindowExecutor] tap(521, 455)
+2026-12-08 19:38:56 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:38:56 [INFO] pid=76012   [GAME] type=200(0x00c8) msgId=1 len=29 hdr=24 dir=SEND pid=76012
+2026-12-08 19:38:56 [INFO] pid=76012   [换三张→] body(5B): 01 00 12 14 15
+2026-12-08 19:38:56 [INFO] pid=76012   >>[换三张→] msgSeq=1 换出: 2条,4条,5条<< raw=['0x12', '0x14', '0x15']<<
+2026-12-08 19:38:56 [INFO] pid=76012   [HAND-TRACK] 换三张: 请求换出 2条,4条,5条 (实际移除 2条,4条,5条)
+2026-12-08 19:38:56 [INFO] pid=76012          手牌(10张): 
+2026-12-08 19:38:56 [INFO] pid=76012 1万 1万 8万 8万 8万 9万 9万 9万 | 4筒 5筒 (10张)
+2026-12-08 19:38:56 [INFO] pid=76012   [GAME] type=201(0x00c9) msgId=2 len=29 hdr=24 dir=RECV pid=76012
+2026-12-08 19:38:56 [INFO] pid=76012   [换三张] body(5B): 02 00 12 14 15
+2026-12-08 19:38:56 [INFO] pid=76012 *** 定座 (换三张广播牌匹配SEND请求(自认)): P2 ***
+2026-12-08 19:38:56 [INFO] pid=76012 [Seat] our_seat: None → 2  (at D:\MAJIANG\破解\runtime\NORMAL~1\_INTER~1\decoder\live_decoder.py:834 _adopt_seat)
+2026-12-08 19:38:56 [INFO] pid=76012   >>[换三张] P2 换出: 2条,4条,5条<<
+2026-12-08 19:38:56 [INFO] pid=76012   [GAME] type=202(0x00ca) msgId=2 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:38:56 [INFO] pid=76012   [换牌类型] body(7B): 02 00 02 11 17 19 00
+2026-12-08 19:38:56 [INFO] pid=76012   [换三张] 类型: 对家 | 追踪已存 change_type=2
+2026-12-08 19:38:56 [INFO] pid=76012   [DEBUG-换入] body(7B): 02 00 02 11 17 19 00
+2026-12-08 19:38:56 [INFO] pid=76012   [换三张] 推测换入牌: 1条,7条,9条
+2026-12-08 19:38:56 [INFO] pid=76012   [HAND-TRACK] 换三张: 换出 2条,4条,5条 换入 1条,7条,9条 (座位=2)
+2026-12-08 19:38:56 [INFO] pid=76012          手牌(13张): 
+2026-12-08 19:38:56 [INFO] pid=76012 1万 1万 8万 8万 8万 9万 9万 9万 | 1条 7条 9条 | 4筒 5筒 (13张)
+2026-12-08 19:38:56 [INFO] [Screenshot] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:38:56 [INFO] [Screenshot] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:38:56 [INFO] [Screenshot] 已保存: D:\MAJIANG\破解\runtime\normal-login\data\screenshots\193856_274_swap_in.png (1044x642)
+2026-12-08 19:38:56 [INFO] [Screenshot] 已保存: D:\MAJIANG\破解\runtime\normal-login\data\screenshots\193856_226_swap_out.png (1044x642)
+2026-12-08 19:38:57 [WARNING] [Advice] 无法推送手机建议，请确认本机 VM agent 已启动: <urlopen error timed out>
+2026-12-08 19:38:57 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:38:57 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:38:57 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:38:57 [INFO] [Step 2] Vision: 13 hand tiles, 0 river, 0 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_tong_4 hand_tong_5 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:38:57 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:38:57 [INFO] [剩余牌] river=0 meld=0 hand_sizes={0: 13, 1: 13, 2: 13, 3: 14} hand_total=53 total=108 occupied=53 → remaining=55
+2026-12-08 19:38:57 [INFO] [PacketState] 定缺同步: dingque_suits={}, dingque_suit=None, our_seat=2
+2026-12-08 19:38:57 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:38:57 [INFO] [PacketState] 在场同步: present_seats=[2, 3]
+2026-12-08 19:38:57 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9), Tile(tong,4), Tile(tong,5)], vision_turn=False, proto_turn=False, dingque_suit=None
+2026-12-08 19:38:57 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:38:57 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:38:57 [INFO] [Step 4] Available actions: []
+2026-12-08 19:38:57 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:38:57 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:38:57 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:38:57 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:38:57 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:38:59 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:38:59 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:38:59 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:38:59 [INFO] [Step 2] Vision: 13 hand tiles, 0 river, 0 meld, 3 buttons, 0 back, 0 turn, 0 hu, state=dingque | hand=[hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_tong_4 hand_tong_5 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:38:59 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:38:59 [INFO] [剩余牌] river=0 meld=0 hand_sizes={0: 13, 1: 13, 2: 13, 3: 14} hand_total=53 total=108 occupied=53 → remaining=55
+2026-12-08 19:38:59 [INFO] [PacketState] 定缺同步: dingque_suits={}, dingque_suit=None, our_seat=2
+2026-12-08 19:38:59 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:38:59 [INFO] [PacketState] 在场同步: present_seats=[2, 3]
+2026-12-08 19:38:59 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9), Tile(tong,4), Tile(tong,5)], vision_turn=False, proto_turn=False, dingque_suit=None
+2026-12-08 19:38:59 [INFO] [Step 4] Available actions: ['dingquewan', 'dingquetong', 'dingquetiao']
+2026-12-08 19:38:59 [INFO] [Step 4] dingque detected
+2026-12-08 19:38:59 [INFO] [RemoteDecideState] 服务端决策: Action(dingquetong)
+2026-12-08 19:38:59 [INFO] [NativeAdvice] received action=dingquetong explanation_chars=80
+2026-12-08 19:38:59 [INFO]          → tapping btn_dingquetong at (679.600, 408.360)
+2026-12-08 19:38:59 [INFO] [Step 5] Execute: Action(tap)
+2026-12-08 19:38:59 [INFO] [WindowExecutor] tap(679, 408)
+2026-12-08 19:38:59 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:38:59 [INFO] pid=76012 [DingQue-SEND] type=104, body=02 00 02, 定缺选择: 筒
+2026-12-08 19:38:59 [INFO] pid=76012   [定缺→] type=104, 选择: 筒 (2)
+2026-12-08 19:38:59 [INFO] pid=76012 [DingQue] P0 定缺: 条 (1)
+2026-12-08 19:38:59 [INFO] pid=76012 [DingQue] P1 定缺: 万 (0)
+2026-12-08 19:38:59 [INFO] pid=76012 [DingQue] P2 定缺: 筒 (2)
+2026-12-08 19:38:59 [INFO] pid=76012 [DingQue] P3 定缺: 条 (1)
+2026-12-08 19:38:59 [INFO] pid=76012 [DecoderState] set_dingque_colors: {0: 1, 1: 0, 2: 2, 3: 1}
+2026-12-08 19:38:59 [INFO] pid=76012   [定缺] wmsg=105 结果: P0=条, P1=万, P2=筒, P3=条, actionCount=0
+2026-12-08 19:38:59 [INFO] pid=76012   [定缺] body(5B): 01 00 02 01 00
+2026-12-08 19:38:59 [INFO] pid=76012   [定缺] 我们(P2)定缺: 筒
+2026-12-08 19:38:59 [INFO] [Step 5] Dingque suit set to 1
+2026-12-08 19:39:00 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:00 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:00 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:01 [INFO] [Step 2] Vision: 13 hand tiles, 0 river, 0 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_tong_4 hand_tong_5 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:01 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:01 [INFO] [剩余牌] river=0 meld=0 hand_sizes={0: 13, 1: 13, 2: 13, 3: 14} hand_total=53 total=108 occupied=53 → remaining=55
+2026-12-08 19:39:01 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:01 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:01 [INFO] [PacketState] 在场同步: present_seats=[2, 3]
+2026-12-08 19:39:01 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9), Tile(tong,4), Tile(tong,5)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:01 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:39:01 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:01 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:01 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:39:01 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:39:01 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:39:01 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:39:01 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:39:02 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=3 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:02 [INFO] pid=76012   P3[0x0003] 出牌 7条
+2026-12-08 19:39:02 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=4 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:02 [INFO] pid=76012 [SendCard] player=P0, card=0xff(?), our_seat=2
+2026-12-08 19:39:02 [INFO] pid=76012   P0[0x0004] + 摸牌(隐藏)
+2026-12-08 19:39:02 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:02 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:02 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:02 [INFO] [Step 2] Vision: 13 hand tiles, 0 river, 0 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_tong_4 hand_tong_5 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:02 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:02 [INFO] [剩余牌] river=1 meld=0 hand_sizes={0: 14, 1: 13, 2: 13, 3: 13} hand_total=53 total=108 occupied=54 → remaining=54
+2026-12-08 19:39:02 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:02 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:02 [INFO] [PacketState] 在场同步: present_seats=[0, 2, 3]
+2026-12-08 19:39:02 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9), Tile(tong,4), Tile(tong,5)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:02 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:39:02 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:02 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:02 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:39:02 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:39:02 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:39:02 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:39:02 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:39:03 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:03 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=5 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:03 [INFO] pid=76012   P0[0x0005] 出牌 9条
+2026-12-08 19:39:03 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=6 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:03 [INFO] pid=76012 [SendCard] player=P1, card=0xff(?), our_seat=2
+2026-12-08 19:39:03 [INFO] pid=76012   P1[0x0006] + 摸牌(隐藏)
+2026-12-08 19:39:03 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:03 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:03 [INFO] [Step 2] Vision: 13 hand tiles, 0 river, 0 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_tong_4 hand_tong_5 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:03 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:03 [INFO] [剩余牌] river=2 meld=0 hand_sizes={0: 13, 1: 14, 2: 13, 3: 13} hand_total=53 total=108 occupied=55 → remaining=53
+2026-12-08 19:39:03 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:03 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:03 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:03 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9), Tile(tong,4), Tile(tong,5)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:03 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:39:03 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:03 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:03 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:39:03 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:39:03 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:39:03 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:39:03 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:39:04 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=7 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:04 [INFO] pid=76012   P1[0x0007] 出牌 2万
+2026-12-08 19:39:04 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=8 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:04 [INFO] pid=76012 [SendCard] player=P2, card=0x11(1条), our_seat=2
+2026-12-08 19:39:04 [INFO] pid=76012   [HAND-TRACK] +0x11(1条) 手牌数=14
+2026-12-08 19:39:04 [INFO] pid=76012   >>P2<<[0x0008] + 1条
+2026-12-08 19:39:04 [INFO] pid=76012          手牌: 
+2026-12-08 19:39:04 [INFO] pid=76012 1万 1万 8万 8万 8万 9万 9万 9万 | 1条 1条 7条 9条 | 4筒 5筒 (14张)
+2026-12-08 19:39:04 [INFO] [Screenshot] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:04 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:04 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:04 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:04 [INFO] [Step 2] Vision: 14 hand tiles, 2 river, 0 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_1 hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_tong_4 hand_tong_5 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:04 [INFO] [PacketState] decoder 返回 hand_codes: 14 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:04 [INFO] [剩余牌] river=3 meld=0 hand_sizes={0: 13, 1: 13, 2: 14, 3: 13} hand_total=53 total=108 occupied=56 → remaining=52
+2026-12-08 19:39:04 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:04 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:04 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:04 [INFO] [Step 3] State: 14 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9), Tile(tong,4), Tile(tong,5)], vision_turn=True, proto_turn=True, dingque_suit=1
+2026-12-08 19:39:04 [INFO] [Step 3.5] 生成分析: hand=14张, allies_hands=[], allies=[]
+2026-12-08 19:39:04 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:04 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:04 [INFO] [Screenshot] 已保存: D:\MAJIANG\破解\runtime\normal-login\data\screenshots\193904_565_draw.png (1044x642)
+2026-12-08 19:39:04 [INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(tong,5))
+2026-12-08 19:39:04 [INFO] [NativeAdvice] received action=discard explanation_chars=260
+2026-12-08 19:39:04 [INFO] [Step 5] AI decided: Action(discard,Tile(tong,5))
+2026-12-08 19:39:04 [INFO] [Step 5] AI建议: 打5筒
+2026-12-08 19:39:04 [INFO] [Step 5] Auto: Action(discard,Tile(tong,5))
+2026-12-08 19:39:04 [INFO]          → mapped Tile(tong,5) to double_tap(902.466, 586.995)
+2026-12-08 19:39:04 [INFO] [Step 6] Execute: Action(discard,Tile(tong,5))
+2026-12-08 19:39:04 [INFO] [WindowExecutor] double_tap(902, 586)
+2026-12-08 19:39:04 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:05 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:05 [INFO] pid=76012   [我们→] type=37 len=28 card=5筒
+2026-12-08 19:39:05 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=9 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:05 [INFO] pid=76012   >>P2<<[0x0009] 出牌 5筒
+2026-12-08 19:39:05 [INFO] pid=76012          手牌: 
+2026-12-08 19:39:05 [INFO] pid=76012 1万 1万 8万 8万 8万 9万 9万 9万 | 1条 1条 7条 9条 | 4筒 (13张)
+2026-12-08 19:39:05 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=10 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:05 [INFO] pid=76012 [SendCard] player=P3, card=0xff(?), our_seat=2
+2026-12-08 19:39:05 [INFO] pid=76012   P3[0x000a] + 摸牌(隐藏)
+2026-12-08 19:39:05 [INFO] [Screenshot] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:05 [INFO] [Screenshot] 已保存: D:\MAJIANG\破解\runtime\normal-login\data\screenshots\193905_191_outcard.png (1044x642)
+2026-12-08 19:39:06 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=11 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:06 [INFO] pid=76012   P3[0x000b] 出牌 6条
+2026-12-08 19:39:06 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=12 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:06 [INFO] pid=76012 [SendCard] player=P0, card=0xff(?), our_seat=2
+2026-12-08 19:39:06 [INFO] pid=76012   P0[0x000c] + 摸牌(隐藏)
+2026-12-08 19:39:06 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:06 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:06 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:06 [INFO] [Step 2] Vision: 13 hand tiles, 3 river, 0 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_1 hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_tong_4 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:06 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:06 [INFO] [剩余牌] river=5 meld=0 hand_sizes={0: 14, 1: 13, 2: 13, 3: 13} hand_total=53 total=108 occupied=58 → remaining=50
+2026-12-08 19:39:06 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:06 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:06 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:06 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9), Tile(tong,4)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:06 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:39:06 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:06 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:06 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:39:06 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:39:06 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:39:06 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:39:06 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:39:07 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:07 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:07 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:07 [INFO] [Step 2] Vision: 13 hand tiles, 3 river, 0 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_1 hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_tong_4 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:07 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:07 [INFO] [剩余牌] river=5 meld=0 hand_sizes={0: 14, 1: 13, 2: 13, 3: 13} hand_total=53 total=108 occupied=58 → remaining=50
+2026-12-08 19:39:07 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:07 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:07 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:07 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9), Tile(tong,4)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:07 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:39:07 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:07 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:07 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:39:07 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:39:07 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:39:07 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:39:07 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:39:07 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=13 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:07 [INFO] pid=76012   P0[0x000d] 出牌 5条
+2026-12-08 19:39:07 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=14 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:07 [INFO] pid=76012 [SendCard] player=P1, card=0xff(?), our_seat=2
+2026-12-08 19:39:07 [INFO] pid=76012   P1[0x000e] + 摸牌(隐藏)
+2026-12-08 19:39:08 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:08 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:08 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:08 [INFO] [Step 2] Vision: 13 hand tiles, 5 river, 0 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_1 hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_tong_4 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:08 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:08 [INFO] [剩余牌] river=6 meld=0 hand_sizes={0: 13, 1: 14, 2: 13, 3: 13} hand_total=53 total=108 occupied=59 → remaining=49
+2026-12-08 19:39:08 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:08 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:08 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:08 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9), Tile(tong,4)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:08 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:39:08 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:08 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:08 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:39:08 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:39:08 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:39:08 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:39:08 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:39:08 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=15 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:08 [INFO] pid=76012   P1[0x000f] 出牌 5万
+2026-12-08 19:39:08 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=16 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:08 [INFO] pid=76012 [SendCard] player=P2, card=0x22(2筒), our_seat=2
+2026-12-08 19:39:08 [INFO] pid=76012   [HAND-TRACK] +0x22(2筒) 手牌数=14
+2026-12-08 19:39:08 [INFO] pid=76012   >>P2<<[0x0010] + 2筒
+2026-12-08 19:39:08 [INFO] pid=76012          手牌: 
+2026-12-08 19:39:08 [INFO] pid=76012 1万 1万 8万 8万 8万 9万 9万 9万 | 1条 1条 7条 9条 | 2筒 4筒 (14张)
+2026-12-08 19:39:08 [INFO] [Screenshot] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:09 [INFO] [Screenshot] 已保存: D:\MAJIANG\破解\runtime\normal-login\data\screenshots\193908_980_draw.png (1044x642)
+2026-12-08 19:39:10 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:10 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:10 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:10 [INFO] [Step 2] Vision: 14 hand tiles, 5 river, 0 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_1 hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_tong_2 hand_tong_4 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:10 [INFO] [PacketState] decoder 返回 hand_codes: 14 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:10 [INFO] [剩余牌] river=7 meld=0 hand_sizes={0: 13, 1: 13, 2: 14, 3: 13} hand_total=53 total=108 occupied=60 → remaining=48
+2026-12-08 19:39:10 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:10 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:10 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:10 [INFO] [Step 3] State: 14 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9), Tile(tong,2), Tile(tong,4)], vision_turn=True, proto_turn=True, dingque_suit=1
+2026-12-08 19:39:10 [INFO] [Step 3.5] 生成分析: hand=14张, allies_hands=[], allies=[]
+2026-12-08 19:39:10 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:10 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:10 [INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(tong,4))
+2026-12-08 19:39:10 [INFO] [NativeAdvice] received action=discard explanation_chars=232
+2026-12-08 19:39:10 [INFO] [Step 5] AI decided: Action(discard,Tile(tong,4))
+2026-12-08 19:39:10 [INFO] [Step 5] AI建议: 打4筒
+2026-12-08 19:39:10 [INFO] [Step 5] Auto: Action(discard,Tile(tong,4))
+2026-12-08 19:39:10 [INFO]          → mapped Tile(tong,4) to double_tap(902.601, 584.896)
+2026-12-08 19:39:10 [INFO] [Step 6] Execute: Action(discard,Tile(tong,4))
+2026-12-08 19:39:10 [INFO] [WindowExecutor] double_tap(902, 584)
+2026-12-08 19:39:10 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:10 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:10 [INFO] pid=76012   [我们→] type=37 len=28 card=4筒
+2026-12-08 19:39:10 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=17 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:10 [INFO] pid=76012   >>P2<<[0x0011] 出牌 4筒
+2026-12-08 19:39:10 [INFO] pid=76012          手牌: 
+2026-12-08 19:39:10 [INFO] pid=76012 1万 1万 8万 8万 8万 9万 9万 9万 | 1条 1条 7条 9条 | 2筒 (13张)
+2026-12-08 19:39:10 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=18 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:10 [INFO] pid=76012 [SendCard] player=P3, card=0xff(?), our_seat=2
+2026-12-08 19:39:10 [INFO] pid=76012   P3[0x0012] + 摸牌(隐藏)
+2026-12-08 19:39:10 [INFO] [Screenshot] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:10 [INFO] [Screenshot] 已保存: D:\MAJIANG\破解\runtime\normal-login\data\screenshots\193910_808_outcard.png (1044x642)
+2026-12-08 19:39:11 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:11 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:11 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:11 [INFO] [Step 2] Vision: 13 hand tiles, 7 river, 0 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_1 hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_tong_2 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:11 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:11 [INFO] [剩余牌] river=8 meld=0 hand_sizes={0: 13, 1: 13, 2: 13, 3: 14} hand_total=53 total=108 occupied=61 → remaining=47
+2026-12-08 19:39:11 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:11 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:11 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:11 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9), Tile(tong,2)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:11 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:39:11 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:11 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:11 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:39:11 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:39:11 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:39:11 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:39:11 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:39:12 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=19 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:12 [INFO] pid=76012   P3[0x0013] 出牌 4条
+2026-12-08 19:39:12 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=20 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:12 [INFO] pid=76012 [SendCard] player=P0, card=0xff(?), our_seat=2
+2026-12-08 19:39:12 [INFO] pid=76012   P0[0x0014] + 摸牌(隐藏)
+2026-12-08 19:39:13 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:13 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:13 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:13 [INFO] [Step 2] Vision: 13 hand tiles, 8 river, 0 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_1 hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_tong_2 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:13 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:13 [INFO] [剩余牌] river=9 meld=0 hand_sizes={0: 14, 1: 13, 2: 13, 3: 13} hand_total=53 total=108 occupied=62 → remaining=46
+2026-12-08 19:39:13 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:13 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:13 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:13 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9), Tile(tong,2)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:13 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:39:13 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:13 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:13 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:39:13 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:39:13 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:39:13 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:39:13 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:39:13 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=21 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:13 [INFO] pid=76012   P0[0x0015] 出牌 7条
+2026-12-08 19:39:13 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=22 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:13 [INFO] pid=76012 [SendCard] player=P1, card=0xff(?), our_seat=2
+2026-12-08 19:39:13 [INFO] pid=76012   P1[0x0016] + 摸牌(隐藏)
+2026-12-08 19:39:14 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:14 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:14 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:14 [INFO] [Step 2] Vision: 13 hand tiles, 9 river, 0 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_1 hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_tong_2 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:14 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:14 [INFO] [剩余牌] river=10 meld=0 hand_sizes={0: 13, 1: 14, 2: 13, 3: 13} hand_total=53 total=108 occupied=63 → remaining=45
+2026-12-08 19:39:14 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:14 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:14 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:14 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9), Tile(tong,2)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:14 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:39:14 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:14 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:14 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:39:14 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:39:14 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:39:14 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:39:14 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:39:15 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=23 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:15 [INFO] pid=76012   P1[0x0017] 出牌 7万
+2026-12-08 19:39:15 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=24 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:15 [INFO] pid=76012 [SendCard] player=P2, card=0x06(6万), our_seat=2
+2026-12-08 19:39:15 [INFO] pid=76012   [HAND-TRACK] +0x06(6万) 手牌数=14
+2026-12-08 19:39:15 [INFO] pid=76012   >>P2<<[0x0018] + 6万
+2026-12-08 19:39:15 [INFO] pid=76012          手牌: 
+2026-12-08 19:39:15 [INFO] pid=76012 1万 1万 6万 8万 8万 8万 9万 9万 9万 | 1条 1条 7条 9条 | 2筒 (14张)
+2026-12-08 19:39:15 [INFO] [Screenshot] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:15 [INFO] [Screenshot] 已保存: D:\MAJIANG\破解\runtime\normal-login\data\screenshots\193915_038_draw.png (1044x642)
+2026-12-08 19:39:15 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:15 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:15 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:15 [INFO] [Step 2] Vision: 14 hand tiles, 9 river, 0 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_1 hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_tong_2 hand_wan_1 hand_wan_1 hand_wan_6 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:15 [INFO] [PacketState] decoder 返回 hand_codes: 14 张, codes=['0x01', '0x01', '0x06', '0x08', '0x08']...
+2026-12-08 19:39:15 [INFO] [剩余牌] river=11 meld=0 hand_sizes={0: 13, 1: 13, 2: 14, 3: 13} hand_total=53 total=108 occupied=64 → remaining=44
+2026-12-08 19:39:15 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:15 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:15 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:15 [INFO] [Step 3] State: 14 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,6), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9), Tile(tong,2)], vision_turn=True, proto_turn=True, dingque_suit=1
+2026-12-08 19:39:15 [INFO] [Step 3.5] 生成分析: hand=14张, allies_hands=[], allies=[]
+2026-12-08 19:39:15 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:15 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:15 [INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(tong,2))
+2026-12-08 19:39:15 [INFO] [NativeAdvice] received action=discard explanation_chars=230
+2026-12-08 19:39:15 [INFO] [Step 5] AI decided: Action(discard,Tile(tong,2))
+2026-12-08 19:39:15 [INFO] [Step 5] AI建议: 打2筒
+2026-12-08 19:39:15 [INFO] [Step 5] Auto: Action(discard,Tile(tong,2))
+2026-12-08 19:39:15 [INFO]          → mapped Tile(tong,2) to double_tap(902.173, 586.032)
+2026-12-08 19:39:15 [INFO] [Step 6] Execute: Action(discard,Tile(tong,2))
+2026-12-08 19:39:15 [INFO] [WindowExecutor] double_tap(902, 586)
+2026-12-08 19:39:15 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:16 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:16 [INFO] pid=76012   [我们→] type=37 len=28 card=2筒
+2026-12-08 19:39:16 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=25 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:16 [INFO] pid=76012   >>P2<<[0x0019] 出牌 2筒
+2026-12-08 19:39:16 [INFO] pid=76012          手牌: 
+2026-12-08 19:39:16 [INFO] pid=76012 1万 1万 6万 8万 8万 8万 9万 9万 9万 | 1条 1条 7条 9条 (13张)
+2026-12-08 19:39:16 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=26 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:16 [INFO] pid=76012 [SendCard] player=P3, card=0xff(?), our_seat=2
+2026-12-08 19:39:16 [INFO] pid=76012   P3[0x001a] + 摸牌(隐藏)
+2026-12-08 19:39:16 [INFO] [Screenshot] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:16 [INFO] [Screenshot] 已保存: D:\MAJIANG\破解\runtime\normal-login\data\screenshots\193916_223_outcard.png (1044x642)
+2026-12-08 19:39:17 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=27 len=36 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:17 [INFO] pid=76012   P3[0x001b] 出牌 1条
+2026-12-08 19:39:17 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:17 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:17 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:17 [INFO] [Step 2] Vision: 13 hand tiles, 10 river, 0 meld, 2 buttons, 0 back, 1 turn, 0 hu, state=action_prompt | hand=[hand_tiao_1 hand_tiao_1 hand_tiao_7 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_6 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:17 [INFO] [PacketState] decoder 返回 hand_codes: 13 张, codes=['0x01', '0x01', '0x06', '0x08', '0x08']...
+2026-12-08 19:39:17 [INFO] [剩余牌] river=13 meld=0 hand_sizes={0: 13, 1: 13, 2: 13, 3: 13} hand_total=52 total=108 occupied=65 → remaining=43
+2026-12-08 19:39:17 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:17 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:17 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:17 [INFO] [Step 3] State: 13 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,6), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,1), Tile(tiao,1), Tile(tiao,7), Tile(tiao,9)], vision_turn=True, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:17 [INFO] [Step 3.5] 生成分析: hand=13张, allies_hands=[], allies=[]
+2026-12-08 19:39:17 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:17 [INFO] [Step 4] Available actions: ['peng', 'pass']
+2026-12-08 19:39:17 [INFO] [RemoteDecideState] 服务端决策: Action(peng,Tile(tiao,1))
+2026-12-08 19:39:17 [INFO] [NativeAdvice] received action=peng explanation_chars=187
+2026-12-08 19:39:17 [INFO] [Step 5] AI decided: Action(peng,Tile(tiao,1))
+2026-12-08 19:39:17 [INFO] [Step 5] AI建议: 碰
+2026-12-08 19:39:17 [INFO] [Step 5] Auto: Action(peng,Tile(tiao,1))
+2026-12-08 19:39:17 [INFO]          → mapped peng → btn_peng at (729.500, 435.520)
+2026-12-08 19:39:17 [INFO] [Step 6] Execute: Action(peng,Tile(tiao,1))
+2026-12-08 19:39:17 [INFO] [WindowExecutor] tap(729, 435)
+2026-12-08 19:39:17 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:17 [INFO] pid=76012   [GAME] type=39(0x0027) msgId=27 len=29 hdr=24 dir=SEND pid=76012
+2026-12-08 19:39:17 [INFO] pid=76012   [GAME] type=40(0x0028) msgId=28 len=55 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:17 [INFO] pid=76012   [XZDD-DUMP] showType=2 wk1=30 operateCard=0x11(1条) cardData=['0x11(1条)', '0x11(1条)', '0x11(1条)', '0x00(0)'] cardCount=[0, 0, 0, 0] yaoJiCard=0x00(0) raw[25:30]=00 00 00 00 00 bodyLen=31
+2026-12-08 19:39:17 [INFO] pid=76012   [ACTION-DEBUG] player=2 our_seat=2 showType=2 wk1=30 operateCard=0x11(1条) deleteCardNum=[17, 17, 0, 0]
+2026-12-08 19:39:17 [INFO] pid=76012   [HAND-TRACK] 碰 按deleteCardNum 移除2张(1条,1条), 剩余11张
+2026-12-08 19:39:17 [INFO] pid=76012   [HAND-DEBUG] 副露: hand_sizes[2]=13 → 实际手牌数=11, 差=-2
+2026-12-08 19:39:17 [INFO] pid=76012   >>P2<<[0x001c] 碰 1条,1条,1条 from P3
+2026-12-08 19:39:17 [INFO] pid=76012          手牌: 
+2026-12-08 19:39:17 [INFO] pid=76012 1万 1万 6万 8万 8万 8万 9万 9万 9万 | 7条 9条 (11张)
+2026-12-08 19:39:17 [INFO] pid=76012   [GAME] type=59(0x003b) msgId=513 len=32 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:17 [INFO] pid=76012   [听牌提示2] wmsg=59 共1条
+2026-12-08 19:39:17 [INFO] pid=76012   [HU-PARSE-DEBUG] wmsg=59 len=8 hex=01 02 06 18 01 00 00 00
+2026-12-08 19:39:17 [INFO] pid=76012     听 6万 → 胡 8条: 1番
+2026-12-08 19:39:17 [INFO] pid=76012   [GAME] type=300(0x012c) msgId=513 len=52 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:17 [INFO] pid=76012   [胡牌4] body(28B): 01 02 06 18 01 00 00 00 00 00 00 00 01 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00
+2026-12-08 19:39:17 [INFO] pid=76012   ==================================================
+2026-12-08 19:39:17 [INFO] pid=76012   [听牌提示4] wmsg=300 共1条
+2026-12-08 19:39:17 [INFO] pid=76012   [HU-PARSE-DEBUG] wmsg=300 len=28 hex=01 02 06 18 01 00 00 00 00 00 00 00 01 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00
+2026-12-08 19:39:17 [INFO] pid=76012   [HU-PARSE-DEBUG] count=1 @off=0
+2026-12-08 19:39:17 [INFO] pid=76012   [HU-PARSE-DEBUG] entry[0]: r=2 handCard=0x06(6万) n=1 @off=1
+2026-12-08 19:39:17 [INFO] pid=76012   [HU-PARSE-DEBUG]   huCards=['0x18(8条)'] @off=3
+2026-12-08 19:39:17 [INFO] pid=76012   [HU-PARSE-DEBUG]   fanData=[1]
+2026-12-08 19:39:17 [INFO] pid=76012   [HU-PARSE-DEBUG]   genData=[0]
+2026-12-08 19:39:17 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData=[2147483649]
+2026-12-08 19:39:17 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData2=[0]
+2026-12-08 19:39:17 [INFO] pid=76012     听 6万 → 胡 8条: 1番 0根 [平胡]
+2026-12-08 19:39:17 [INFO] pid=76012   ==================================================
+2026-12-08 19:39:18 [INFO] [Screenshot] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:18 [INFO] [Screenshot] 已保存: D:\MAJIANG\破解\runtime\normal-login\data\screenshots\193918_003_action.png (1044x642)
+2026-12-08 19:39:19 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:19 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:19 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:19 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.76 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:19 [INFO] [Step 2] Vision: 11 hand tiles, 9 river, 2 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_7 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_6 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:19 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x06', '0x08', '0x08']...
+2026-12-08 19:39:19 [INFO] [剩余牌] river=12 meld=3 hand_sizes={0: 13, 1: 13, 2: 11, 3: 13} hand_total=50 total=108 occupied=65 → remaining=43
+2026-12-08 19:39:19 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:19 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:19 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:19 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,6), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,9)], vision_turn=False, proto_turn=True, dingque_suit=1
+2026-12-08 19:39:19 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:19 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:19 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:19 [INFO] [ProtocolTurn] 已确认本家副露后出牌，hand=11 melds=1；不等待视觉回合标记
+2026-12-08 19:39:19 [INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(wan,6))
+2026-12-08 19:39:19 [INFO] [NativeAdvice] received action=discard explanation_chars=259
+2026-12-08 19:39:19 [INFO] [Step 5] AI decided: Action(discard,Tile(wan,6))
+2026-12-08 19:39:19 [INFO] [Step 5] AI建议: 打6万
+2026-12-08 19:39:19 [INFO] [Step 5] Auto: Action(discard,Tile(wan,6))
+2026-12-08 19:39:19 [INFO]          → mapped Tile(wan,6) to double_tap(362.303, 587.270)
+2026-12-08 19:39:19 [INFO] [Step 6] Execute: Action(discard,Tile(wan,6))
+2026-12-08 19:39:19 [INFO] [WindowExecutor] double_tap(362, 587)
+2026-12-08 19:39:19 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:19 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:19 [INFO] pid=76012   [我们→] type=37 len=28 card=6万
+2026-12-08 19:39:19 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=29 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:19 [INFO] pid=76012   >>P2<<[0x001d] 出牌 6万
+2026-12-08 19:39:19 [INFO] pid=76012          手牌: 
+2026-12-08 19:39:19 [INFO] pid=76012 1万 1万 8万 8万 8万 9万 9万 9万 | 7条 9条 (10张)
+2026-12-08 19:39:19 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=30 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:19 [INFO] pid=76012 [SendCard] player=P3, card=0xff(?), our_seat=2
+2026-12-08 19:39:19 [INFO] pid=76012   P3[0x001e] + 摸牌(隐藏)
+2026-12-08 19:39:19 [INFO] [Screenshot] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:19 [INFO] [Screenshot] 已保存: D:\MAJIANG\破解\runtime\normal-login\data\screenshots\193919_742_outcard.png (1044x642)
+2026-12-08 19:39:20 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:20 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:20 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:20 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.82 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:20 [INFO] [Step 2] Vision: 10 hand tiles, 9 river, 2 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_7 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:20 [INFO] [PacketState] decoder 返回 hand_codes: 10 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:20 [INFO] [剩余牌] river=13 meld=3 hand_sizes={0: 13, 1: 13, 2: 10, 3: 14} hand_total=50 total=108 occupied=66 → remaining=42
+2026-12-08 19:39:20 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:20 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:20 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:20 [INFO] [Step 3] State: 10 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,9)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:20 [INFO] [Step 3.5] 生成分析: hand=10张, allies_hands=[], allies=[]
+2026-12-08 19:39:20 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:20 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:20 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:39:20 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:39:20 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:39:20 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:39:20 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:39:20 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=31 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:20 [INFO] pid=76012   P3[0x001f] 出牌 3条
+2026-12-08 19:39:20 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=32 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:20 [INFO] pid=76012 [SendCard] player=P0, card=0xff(?), our_seat=2
+2026-12-08 19:39:20 [INFO] pid=76012   P0[0x0020] + 摸牌(隐藏)
+2026-12-08 19:39:21 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=33 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:21 [INFO] pid=76012   P0[0x0021] 出牌 4条
+2026-12-08 19:39:21 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=34 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:21 [INFO] pid=76012 [SendCard] player=P1, card=0xff(?), our_seat=2
+2026-12-08 19:39:21 [INFO] pid=76012   P1[0x0022] + 摸牌(隐藏)
+2026-12-08 19:39:21 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:21 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:21 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:21 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.85 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:21 [INFO] [Step 2] Vision: 10 hand tiles, 11 river, 2 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_7 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:21 [INFO] [PacketState] decoder 返回 hand_codes: 10 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:21 [INFO] [剩余牌] river=15 meld=3 hand_sizes={0: 13, 1: 14, 2: 10, 3: 13} hand_total=50 total=108 occupied=68 → remaining=40
+2026-12-08 19:39:21 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:21 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:21 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:21 [INFO] [Step 3] State: 10 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,9)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:21 [INFO] [Step 3.5] 生成分析: hand=10张, allies_hands=[], allies=[]
+2026-12-08 19:39:21 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:21 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:21 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:39:21 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:39:21 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:39:21 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:39:21 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:39:23 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:23 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:23 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:23 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.86 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:23 [INFO] [Step 2] Vision: 10 hand tiles, 11 river, 2 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_7 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:23 [INFO] [PacketState] decoder 返回 hand_codes: 10 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:23 [INFO] [剩余牌] river=15 meld=3 hand_sizes={0: 13, 1: 14, 2: 10, 3: 13} hand_total=50 total=108 occupied=68 → remaining=40
+2026-12-08 19:39:23 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:23 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:23 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:23 [INFO] [Step 3] State: 10 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,9)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:23 [INFO] [Step 3.5] 生成分析: hand=10张, allies_hands=[], allies=[]
+2026-12-08 19:39:23 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:23 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:23 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:39:23 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:39:23 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:39:23 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:39:23 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:39:23 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=35 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:23 [INFO] pid=76012   P1[0x0023] 出牌 6万
+2026-12-08 19:39:23 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=36 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:23 [INFO] pid=76012 [SendCard] player=P2, card=0x24(4筒), our_seat=2
+2026-12-08 19:39:23 [INFO] pid=76012   [HAND-TRACK] +0x24(4筒) 手牌数=11
+2026-12-08 19:39:23 [INFO] pid=76012   >>P2<<[0x0024] + 4筒
+2026-12-08 19:39:23 [INFO] pid=76012          手牌: 
+2026-12-08 19:39:23 [INFO] pid=76012 1万 1万 8万 8万 8万 9万 9万 9万 | 7条 9条 | 4筒 (11张)
+2026-12-08 19:39:23 [INFO] pid=76012   [GAME] type=59(0x003b) msgId=513 len=32 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:23 [INFO] pid=76012   [听牌提示2] wmsg=59 共1条
+2026-12-08 19:39:23 [INFO] pid=76012   [HU-PARSE-DEBUG] wmsg=59 len=8 hex=01 02 24 18 01 00 00 00
+2026-12-08 19:39:23 [INFO] pid=76012     听 4筒 → 胡 8条: 1番
+2026-12-08 19:39:23 [INFO] pid=76012   [GAME] type=300(0x012c) msgId=513 len=52 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:23 [INFO] pid=76012   [胡牌4] body(28B): 01 02 24 18 01 00 00 00 00 00 00 00 01 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00
+2026-12-08 19:39:23 [INFO] pid=76012   ==================================================
+2026-12-08 19:39:23 [INFO] pid=76012   [听牌提示4] wmsg=300 共1条
+2026-12-08 19:39:23 [INFO] pid=76012   [HU-PARSE-DEBUG] wmsg=300 len=28 hex=01 02 24 18 01 00 00 00 00 00 00 00 01 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00
+2026-12-08 19:39:23 [INFO] pid=76012   [HU-PARSE-DEBUG] count=1 @off=0
+2026-12-08 19:39:23 [INFO] pid=76012   [HU-PARSE-DEBUG] entry[0]: r=2 handCard=0x24(4筒) n=1 @off=1
+2026-12-08 19:39:23 [INFO] pid=76012   [HU-PARSE-DEBUG]   huCards=['0x18(8条)'] @off=3
+2026-12-08 19:39:23 [INFO] pid=76012   [HU-PARSE-DEBUG]   fanData=[1]
+2026-12-08 19:39:23 [INFO] pid=76012   [HU-PARSE-DEBUG]   genData=[0]
+2026-12-08 19:39:23 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData=[2147483649]
+2026-12-08 19:39:23 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData2=[0]
+2026-12-08 19:39:23 [INFO] pid=76012     听 4筒 → 胡 8条: 1番 0根 [平胡]
+2026-12-08 19:39:23 [INFO] pid=76012   ==================================================
+2026-12-08 19:39:23 [INFO] [Screenshot] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:23 [INFO] [Screenshot] 已保存: D:\MAJIANG\破解\runtime\normal-login\data\screenshots\193923_636_draw.png (1044x642)
+2026-12-08 19:39:24 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:24 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:24 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:24 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.84 bbox=(59, 566, 104, 630)
+2026-12-08 19:39:24 [INFO] [Step 2] Vision: 11 hand tiles, 15 river, 2 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_7 hand_tiao_9 hand_tong_4 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:24 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:24 [INFO] [剩余牌] river=16 meld=3 hand_sizes={0: 13, 1: 13, 2: 11, 3: 13} hand_total=50 total=108 occupied=69 → remaining=39
+2026-12-08 19:39:24 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:24 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:24 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:24 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,9), Tile(tong,4)], vision_turn=True, proto_turn=True, dingque_suit=1
+2026-12-08 19:39:24 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:24 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:24 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:24 [INFO] [RemoteDecideState] 服务端决策: Action(discard,Tile(tong,4))
+2026-12-08 19:39:24 [INFO] [NativeAdvice] received action=discard explanation_chars=273
+2026-12-08 19:39:24 [INFO] [Step 5] AI decided: Action(discard,Tile(tong,4))
+2026-12-08 19:39:24 [INFO] [Step 5] AI建议: 打4筒
+2026-12-08 19:39:24 [INFO] [Step 5] Auto: Action(discard,Tile(tong,4))
+2026-12-08 19:39:24 [INFO]          → mapped Tile(tong,4) to double_tap(962.147, 585.990)
+2026-12-08 19:39:24 [INFO] [Step 6] Execute: Action(discard,Tile(tong,4))
+2026-12-08 19:39:24 [INFO] [WindowExecutor] double_tap(962, 585)
+2026-12-08 19:39:24 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:24 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:24 [INFO] pid=76012   [我们→] type=37 len=28 card=4筒
+2026-12-08 19:39:24 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=37 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:24 [INFO] pid=76012   >>P2<<[0x0025] 出牌 4筒
+2026-12-08 19:39:24 [INFO] pid=76012          手牌: 
+2026-12-08 19:39:24 [INFO] pid=76012 1万 1万 8万 8万 8万 9万 9万 9万 | 7条 9条 (10张)
+2026-12-08 19:39:24 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=38 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:24 [INFO] pid=76012 [SendCard] player=P3, card=0xff(?), our_seat=2
+2026-12-08 19:39:24 [INFO] pid=76012   P3[0x0026] + 摸牌(隐藏)
+2026-12-08 19:39:24 [INFO] [Screenshot] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:24 [INFO] [Screenshot] 已保存: D:\MAJIANG\破解\runtime\normal-login\data\screenshots\193924_867_outcard.png (1044x642)
+2026-12-08 19:39:25 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=39 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:25 [INFO] pid=76012   P3[0x0027] 出牌 8筒
+2026-12-08 19:39:25 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=40 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:25 [INFO] pid=76012 [SendCard] player=P0, card=0xff(?), our_seat=2
+2026-12-08 19:39:25 [INFO] pid=76012   P0[0x0028] + 摸牌(隐藏)
+2026-12-08 19:39:26 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:26 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:26 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:26 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.80 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:26 [INFO] [Step 2] Vision: 10 hand tiles, 16 river, 2 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_7 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:26 [INFO] [PacketState] decoder 返回 hand_codes: 10 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:26 [INFO] [剩余牌] river=18 meld=3 hand_sizes={0: 14, 1: 13, 2: 10, 3: 13} hand_total=50 total=108 occupied=71 → remaining=37
+2026-12-08 19:39:26 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:26 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:26 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:26 [INFO] [Step 3] State: 10 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,9)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:26 [INFO] [Step 3.5] 生成分析: hand=10张, allies_hands=[], allies=[]
+2026-12-08 19:39:26 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:26 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:26 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:39:26 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:39:26 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:39:26 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:39:26 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:39:27 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:27 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:27 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:27 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.80 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:27 [INFO] [Step 2] Vision: 10 hand tiles, 16 river, 2 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_7 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:27 [INFO] [PacketState] decoder 返回 hand_codes: 10 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:27 [INFO] [剩余牌] river=18 meld=3 hand_sizes={0: 14, 1: 13, 2: 10, 3: 13} hand_total=50 total=108 occupied=71 → remaining=37
+2026-12-08 19:39:27 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:27 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:27 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:27 [INFO] [Step 3] State: 10 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,9)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:27 [INFO] [Step 3.5] 生成分析: hand=10张, allies_hands=[], allies=[]
+2026-12-08 19:39:27 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:27 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:27 [INFO] [RemoteDecideState] 服务端决策: Action(wait)
+2026-12-08 19:39:27 [INFO] [Step 5] AI decided: Action(wait)
+2026-12-08 19:39:27 [INFO] [Step 5] AI建议: wait
+2026-12-08 19:39:27 [INFO] [Step 5] Auto: Action(wait)
+2026-12-08 19:39:27 [INFO] [Step 6] Execute: Action(wait)
+2026-12-08 19:39:27 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=41 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:27 [INFO] pid=76012   P0[0x0029] 出牌 2条
+2026-12-08 19:39:27 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=42 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:27 [INFO] pid=76012 [SendCard] player=P1, card=0xff(?), our_seat=2
+2026-12-08 19:39:27 [INFO] pid=76012   P1[0x002a] + 摸牌(隐藏)
+2026-12-08 19:39:28 [WARNING] [Advice] 无法推送手机建议，请确认本机 VM agent 已启动: <urlopen error timed out>
+2026-12-08 19:39:28 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:28 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:28 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:28 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=43 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:28 [INFO] pid=76012   P1[0x002b] 出牌 3万
+2026-12-08 19:39:28 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=44 len=36 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:28 [INFO] pid=76012 [SendCard] player=P2, card=0x18(8条), our_seat=2
+2026-12-08 19:39:28 [INFO] pid=76012   [HAND-TRACK] +0x18(8条) 手牌数=11
+2026-12-08 19:39:28 [INFO] pid=76012   >>P2<<[0x002c] + 8条
+2026-12-08 19:39:28 [INFO] pid=76012          手牌: 
+2026-12-08 19:39:28 [INFO] pid=76012 1万 1万 8万 8万 8万 9万 9万 9万 | 7条 8条 9条 (11张)
+2026-12-08 19:39:28 [INFO] pid=76012   [GAME] type=59(0x003b) msgId=518 len=82 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:28 [INFO] pid=76012   [听牌提示2] wmsg=59 共6条
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG] wmsg=59 len=58 hex=06 02 01 01 01 00 00 00 03 08 01 08 01 00 00 00 01 00 00 00 03 09 01 09 01 00 00 00 01 00 00 00
+2026-12-08 19:39:28 [INFO] pid=76012     听 1万 → 胡 1万: 1番
+2026-12-08 19:39:28 [INFO] pid=76012     听 8万 → 胡 1万: 1番
+2026-12-08 19:39:28 [INFO] pid=76012     听 8万 → 胡 8万: 1番
+2026-12-08 19:39:28 [INFO] pid=76012     听 9万 → 胡 1万: 1番
+2026-12-08 19:39:28 [INFO] pid=76012     听 9万 → 胡 9万: 1番
+2026-12-08 19:39:28 [INFO] pid=76012     听 7条 → 胡 7条: 1番
+2026-12-08 19:39:28 [INFO] pid=76012     听 8条 → 胡 8条: 1番
+2026-12-08 19:39:28 [INFO] pid=76012     听 9条 → 胡 6条: 1番
+2026-12-08 19:39:28 [INFO] pid=76012     听 9条 → 胡 9条: 1番
+2026-12-08 19:39:28 [INFO] pid=76012   [GAME] type=300(0x012c) msgId=24184 len=88 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:28 [INFO] pid=76012   [胡牌4] compressed 64B -> decompressed 238B
+2026-12-08 19:39:28 [INFO] pid=76012   [胡牌4-dec] 06 02 01 01 01 00 00 00 00 00 00 00 01 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 03 08 01 08 01 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 01 00 00 80 00 00 00 00 01 00 00 80 00 00 00 00
+2026-12-08 19:39:28 [INFO] pid=76012   ==================================================
+2026-12-08 19:39:28 [INFO] pid=76012   [听牌提示4] wmsg=300 共6条
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG] wmsg=300 len=238 hex=06 02 01 01 01 00 00 00 00 00 00 00 01 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 03 08 01 08
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG] count=6 @off=0
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG] entry[0]: r=2 handCard=0x01(1万) n=1 @off=1
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huCards=['0x01(1万)'] @off=3
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   fanData=[1]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   genData=[0]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData=[2147483649]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData2=[0]
+2026-12-08 19:39:28 [INFO] pid=76012     听 1万 → 胡 1万: 1番 0根 [平胡]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG] entry[1]: r=3 handCard=0x08(8万) n=2 @off=28
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huCards=['0x01(1万)', '0x08(8万)'] @off=30
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   fanData=[1, 1]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   genData=[0, 0]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData=[2147483649, 2147483649]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData2=[0, 0]
+2026-12-08 19:39:28 [INFO] pid=76012     听 8万 → 胡 1万: 1番 0根 [平胡]
+2026-12-08 19:39:28 [INFO] pid=76012     听 8万 → 胡 8万: 1番 0根 [平胡]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG] entry[2]: r=3 handCard=0x09(9万) n=2 @off=80
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huCards=['0x01(1万)', '0x09(9万)'] @off=82
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   fanData=[1, 1]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   genData=[0, 0]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData=[2147483649, 2147483649]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData2=[0, 0]
+2026-12-08 19:39:28 [INFO] pid=76012     听 9万 → 胡 1万: 1番 0根 [平胡]
+2026-12-08 19:39:28 [INFO] pid=76012     听 9万 → 胡 9万: 1番 0根 [平胡]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG] entry[3]: r=2 handCard=0x17(7条) n=1 @off=132
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huCards=['0x17(7条)'] @off=134
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   fanData=[1]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   genData=[0]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData=[2147483649]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData2=[0]
+2026-12-08 19:39:28 [INFO] pid=76012     听 7条 → 胡 7条: 1番 0根 [平胡]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG] entry[4]: r=2 handCard=0x18(8条) n=1 @off=159
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huCards=['0x18(8条)'] @off=161
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   fanData=[1]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   genData=[0]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData=[2147483649]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData2=[0]
+2026-12-08 19:39:28 [INFO] pid=76012     听 8条 → 胡 8条: 1番 0根 [平胡]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG] entry[5]: r=3 handCard=0x19(9条) n=2 @off=186
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huCards=['0x16(6条)', '0x19(9条)'] @off=188
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   fanData=[1, 1]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   genData=[0, 0]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData=[2147483649, 2147483649]
+2026-12-08 19:39:28 [INFO] pid=76012   [HU-PARSE-DEBUG]   huTypeData2=[0, 0]
+2026-12-08 19:39:28 [INFO] pid=76012     听 9条 → 胡 6条: 1番 0根 [平胡]
+2026-12-08 19:39:28 [INFO] pid=76012     听 9条 → 胡 9条: 1番 0根 [平胡]
+2026-12-08 19:39:28 [INFO] pid=76012   ==================================================
+2026-12-08 19:39:28 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.86 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:28 [INFO] [Step 2] Vision: 10 hand tiles, 17 river, 2 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_7 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:28 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:28 [INFO] [剩余牌] river=20 meld=3 hand_sizes={0: 13, 1: 13, 2: 11, 3: 13} hand_total=50 total=108 occupied=73 → remaining=35
+2026-12-08 19:39:28 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:28 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:28 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:28 [INFO] [Reconcile] vision丢检补洞: hand_tiao_8 @ x=945 (packet真值, 共缺1张)
+2026-12-08 19:39:28 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=False, proto_turn=True, dingque_suit=1
+2026-12-08 19:39:28 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:28 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:28 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:28 [INFO] [ProtocolTurn] 已确认本家副露后出牌，hand=11 melds=1；不等待视觉回合标记
+2026-12-08 19:39:28 [INFO] [Screenshot] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:28 [INFO] [RemoteDecideState] 服务端决策: Action(zimo)
+2026-12-08 19:39:28 [INFO] [NativeAdvice] received action=zimo explanation_chars=249
+2026-12-08 19:39:28 [INFO] [Step 5] AI decided: Action(zimo)
+2026-12-08 19:39:28 [INFO] [Step 5] AI建议: 胡牌
+2026-12-08 19:39:28 [INFO] [Step 5] Auto: Action(zimo)
+2026-12-08 19:39:28 [INFO] [Step 6] Execute: Action(zimo)
+2026-12-08 19:39:28 [INFO] [Screenshot] 已保存: D:\MAJIANG\破解\runtime\normal-login\data\screenshots\193928_670_draw.png (1044x642)
+2026-12-08 19:39:29 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:29 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:29 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:29 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_8 conf=0.96 bbox=(612, 412, 656, 474)
+2026-12-08 19:39:29 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.81 bbox=(59, 566, 104, 630)
+2026-12-08 19:39:29 [INFO] [Step 2] Vision: 11 hand tiles, 15 river, 2 meld, 2 buttons, 0 back, 1 turn, 0 hu, state=action_prompt | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:29 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:29 [INFO] [剩余牌] river=20 meld=3 hand_sizes={0: 13, 1: 13, 2: 11, 3: 13} hand_total=50 total=108 occupied=73 → remaining=35
+2026-12-08 19:39:29 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:29 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:29 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:29 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=True, proto_turn=True, dingque_suit=1
+2026-12-08 19:39:29 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:29 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:29 [INFO] [Step 4] Available actions: ['hu', 'pass']
+2026-12-08 19:39:29 [INFO] [RemoteDecideState] 服务端决策: Action(hu)
+2026-12-08 19:39:29 [INFO] [NativeAdvice] received action=hu explanation_chars=249
+2026-12-08 19:39:29 [INFO] [Step 5] AI decided: Action(hu)
+2026-12-08 19:39:29 [INFO] [Step 5] AI建议: 胡牌
+2026-12-08 19:39:29 [INFO] [Step 5] Auto: Action(hu)
+2026-12-08 19:39:29 [INFO]          → mapped hu → btn_hu at (732.034, 437.360)
+2026-12-08 19:39:29 [INFO] [Step 6] Execute: Action(hu)
+2026-12-08 19:39:29 [INFO] [WindowExecutor] tap(732, 437)
+2026-12-08 19:39:29 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:30 [INFO] pid=76012   [GAME] type=39(0x0027) msgId=44 len=29 hdr=24 dir=SEND pid=76012
+2026-12-08 19:39:30 [INFO] pid=76012   [GAME] type=203(0x00cb) msgId=24184 len=111 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:30 [INFO] pid=76012   [胡牌] compressed 87B -> decompressed 609B
+2026-12-08 19:39:30 [INFO] pid=76012   [胡牌-dec] 04 02 00 18 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fe ff ff ff fe ff ff ff 06 00 00 00 fe ff ff ff 00 00 00 00 00 00 00 00 01 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+2026-12-08 19:39:30 [INFO] pid=76012   [DEBUG-HU] len=609 first32: 04 02 00 18 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fe ff ff ff fe ff ff ff 06 00 00 00
+2026-12-08 19:39:30 [INFO] pid=76012   [DEBUG-HU] full_hex: 04 02 00 18 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fe ff ff ff fe ff ff ff 06 00 00 00 fe ff ff ff 00 00 00 00 00 00 00 00 01 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 72 a4 ff ff ff ff ff 80 72 a4 ff ff ff ff ff 80 a8 12 01 00 00 00 00 80 72 a4 ff ff ff ff ff 95 a0 f9 00 00 00 00 00 3f 58 c5 01 00 00 00 00 40 b6 c6 01 00 00 00 00 ad 7f 25 01 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+2026-12-08 19:39:30 [INFO] pid=76012   [DEBUG-HU] found@0: actionType=4(自摸) chair=2 card=0x18(8条) bei_ok=True
+2026-12-08 19:39:30 [INFO] pid=76012   [HU-PARSE-DEBUG] parse start: best_off=0 body_len=609
+2026-12-08 19:39:30 [INFO] pid=76012   [HU-PARSE-DEBUG] byActionType @0 = 4 (自摸)
+2026-12-08 19:39:30 [INFO] pid=76012   [HU-PARSE-DEBUG] wProvideChairID @1-2 = 2 hex=02 00
+2026-12-08 19:39:30 [INFO] pid=76012   [HU-PARSE-DEBUG] byCard @3 = 0x18 (8条)
+2026-12-08 19:39:30 [INFO] pid=76012   ==================================================
+2026-12-08 19:39:30 [INFO] pid=76012   [自摸!!!] P2 自摸 8条
+2026-12-08 19:39:30 [INFO] pid=76012     P0: 无 x-2倍 分数=-6000000 根数=0 顺序=0
+2026-12-08 19:39:30 [INFO] pid=76012     P1: 无 x-2倍 分数=-6000000 根数=0 顺序=0
+2026-12-08 19:39:30 [INFO] pid=76012   >>P2: 平胡 x6倍 分数=18000000 根数=0 顺序=1
+2026-12-08 19:39:30 [INFO] pid=76012 [HuInfo] P2 确认胡牌 (byHuOrders=1, huType=0x80000001, beiShu=6)
+2026-12-08 19:39:30 [INFO] pid=76012     P3: 无 x-2倍 分数=-6000000 根数=0 顺序=0
+2026-12-08 19:39:30 [INFO] pid=76012   金币: P0=16359573 P1=29710399 P2=29800000 P3=19234733
+2026-12-08 19:39:30 [INFO] pid=76012   ==================================================
+2026-12-08 19:39:30 [INFO] pid=76012   [HuInfo] 我的胡牌: 8条 平胡 x6倍
+2026-12-08 19:39:30 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=45 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:30 [INFO] pid=76012 [SendCard] player=P3, card=0xff(?), our_seat=2
+2026-12-08 19:39:30 [INFO] pid=76012   P3[0x002d] + 摸牌(隐藏)
+2026-12-08 19:39:31 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:31 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:31 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:31 [INFO] [Step 2] Vision: 11 hand tiles, 9 river, 3 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:31 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:31 [INFO] [剩余牌] river=20 meld=3 hand_sizes={0: 13, 1: 13, 2: 11, 3: 14} hand_total=51 total=108 occupied=74 → remaining=34
+2026-12-08 19:39:31 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:31 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:31 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:31 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=True, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:31 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:31 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:31 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:31 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:31 [INFO] [Step 5] 游戏已结束或已胡牌, 跳过 AI 决策
+2026-12-08 19:39:31 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:31 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:31 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:31 [INFO] [Step 2] Vision: 11 hand tiles, 10 river, 3 meld, 0 buttons, 0 back, 0 turn, 0 hu, state=playing | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:31 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:31 [INFO] [剩余牌] river=20 meld=3 hand_sizes={0: 13, 1: 13, 2: 11, 3: 14} hand_total=51 total=108 occupied=74 → remaining=34
+2026-12-08 19:39:31 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:31 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:31 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:31 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:31 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:31 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:31 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:31 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:31 [INFO] [Step 4] Waiting for turn: 等下一帧hand=11
+2026-12-08 19:39:31 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=46 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:31 [INFO] pid=76012   P3[0x002e] 出牌 6万
+2026-12-08 19:39:31 [INFO] pid=76012   [GAME] type=36(0x0024) msgId=47 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:31 [INFO] pid=76012 [SendCard] player=P0, card=0xff(?), our_seat=2
+2026-12-08 19:39:31 [INFO] pid=76012   P0[0x002f] + 摸牌(隐藏)
+2026-12-08 19:39:31 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:32 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:32 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:32 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.85 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:32 [INFO] [Step 2] Vision: 11 hand tiles, 15 river, 2 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:32 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:32 [INFO] [剩余牌] river=21 meld=3 hand_sizes={0: 14, 1: 13, 2: 11, 3: 13} hand_total=51 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:32 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:32 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:32 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:32 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=True, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:32 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:32 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:32 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:32 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:32 [INFO] [Step 5] 游戏已结束或已胡牌, 跳过 AI 决策
+2026-12-08 19:39:32 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:32 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:32 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:32 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.85 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:32 [INFO] [Step 2] Vision: 11 hand tiles, 15 river, 2 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:32 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:32 [INFO] [剩余牌] river=21 meld=3 hand_sizes={0: 14, 1: 13, 2: 11, 3: 13} hand_total=51 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:32 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:32 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:32 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:32 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=True, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:32 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:32 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:32 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:32 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:32 [INFO] [Step 5] 游戏已结束或已胡牌, 跳过 AI 决策
+2026-12-08 19:39:32 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:32 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:32 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:32 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.84 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:32 [INFO] [Step 2] Vision: 11 hand tiles, 15 river, 2 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:32 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:32 [INFO] [剩余牌] river=21 meld=3 hand_sizes={0: 14, 1: 13, 2: 11, 3: 13} hand_total=51 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:32 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:32 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:32 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:32 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=True, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:32 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:32 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:32 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:32 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:32 [INFO] [Step 5] 游戏已结束或已胡牌, 跳过 AI 决策
+2026-12-08 19:39:32 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:32 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:32 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:32 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.84 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:32 [INFO] [Step 2] Vision: 11 hand tiles, 15 river, 2 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:32 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:32 [INFO] [剩余牌] river=21 meld=3 hand_sizes={0: 14, 1: 13, 2: 11, 3: 13} hand_total=51 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:32 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:32 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:32 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:32 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=True, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:32 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:32 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:32 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:32 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:32 [INFO] [Step 5] 游戏已结束或已胡牌, 跳过 AI 决策
+2026-12-08 19:39:32 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:32 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:32 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:32 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.82 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:32 [INFO] [Step 2] Vision: 11 hand tiles, 13 river, 2 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:32 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:32 [INFO] [剩余牌] river=21 meld=3 hand_sizes={0: 14, 1: 13, 2: 11, 3: 13} hand_total=51 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:32 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:32 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:32 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:32 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=True, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:32 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:32 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:32 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:32 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:32 [INFO] [Step 5] 游戏已结束或已胡牌, 跳过 AI 决策
+2026-12-08 19:39:32 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:32 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:32 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:32 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.82 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:32 [INFO] [Step 2] Vision: 11 hand tiles, 13 river, 2 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:32 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:32 [INFO] [剩余牌] river=21 meld=3 hand_sizes={0: 14, 1: 13, 2: 11, 3: 13} hand_total=51 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:32 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:32 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:32 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:32 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=True, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:32 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:32 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:32 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:32 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:32 [INFO] [Step 5] 游戏已结束或已胡牌, 跳过 AI 决策
+2026-12-08 19:39:32 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:32 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:32 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:32 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.82 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:32 [INFO] [Step 2] Vision: 11 hand tiles, 13 river, 2 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:32 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:32 [INFO] [剩余牌] river=21 meld=3 hand_sizes={0: 14, 1: 13, 2: 11, 3: 13} hand_total=51 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:32 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:32 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:32 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:32 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=True, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:32 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:32 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:32 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:32 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:32 [INFO] [Step 5] 游戏已结束或已胡牌, 跳过 AI 决策
+2026-12-08 19:39:32 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:32 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:32 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:32 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.82 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:32 [INFO] [Step 2] Vision: 11 hand tiles, 13 river, 2 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:32 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:32 [INFO] [剩余牌] river=21 meld=3 hand_sizes={0: 14, 1: 13, 2: 11, 3: 13} hand_total=51 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:32 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:32 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:32 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:32 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=True, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:32 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:32 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:32 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:32 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:32 [INFO] [Step 5] 游戏已结束或已胡牌, 跳过 AI 决策
+2026-12-08 19:39:32 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:32 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:32 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:32 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.82 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:32 [INFO] [Step 2] Vision: 11 hand tiles, 13 river, 2 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:32 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:32 [INFO] [剩余牌] river=21 meld=3 hand_sizes={0: 14, 1: 13, 2: 11, 3: 13} hand_total=51 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:32 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:32 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:32 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:32 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=True, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:32 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:32 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:32 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:32 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:32 [INFO] [Step 5] 游戏已结束或已胡牌, 跳过 AI 决策
+2026-12-08 19:39:32 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:32 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:32 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:32 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.82 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:32 [INFO] [Step 2] Vision: 11 hand tiles, 13 river, 2 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:32 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:32 [INFO] [剩余牌] river=21 meld=3 hand_sizes={0: 14, 1: 13, 2: 11, 3: 13} hand_total=51 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:32 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:32 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:32 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:32 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=True, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:32 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:32 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:32 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:32 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:32 [INFO] [Step 5] 游戏已结束或已胡牌, 跳过 AI 决策
+2026-12-08 19:39:33 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:33 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:33 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:33 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.82 bbox=(59, 566, 103, 630)
+2026-12-08 19:39:33 [INFO] [Step 2] Vision: 11 hand tiles, 13 river, 2 meld, 0 buttons, 0 back, 1 turn, 0 hu, state=playing_my_turn | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:33 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:33 [INFO] [剩余牌] river=21 meld=3 hand_sizes={0: 14, 1: 13, 2: 11, 3: 13} hand_total=51 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:33 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:33 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:33 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:33 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=True, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:33 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:33 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:33 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:33 [INFO] [Step 4] Available actions: ['discard']
+2026-12-08 19:39:33 [INFO] [Step 5] 游戏已结束或已胡牌, 跳过 AI 决策
+2026-12-08 19:39:33 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:33 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:33 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:33 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.90 bbox=(59, 566, 103, 629)
+2026-12-08 19:39:33 [INFO] [Step 2] Vision: 11 hand tiles, 16 river, 2 meld, 0 buttons, 0 back, 0 turn, 1 hu, state=hu | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:33 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:33 [INFO] [剩余牌] river=21 meld=3 hand_sizes={0: 14, 1: 13, 2: 11, 3: 13} hand_total=51 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:33 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:33 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:33 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:33 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:33 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:33 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:33 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:33 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:33 [INFO] [Step 4] Hu detected — game in progress, actions=[], turn=False
+2026-12-08 19:39:33 [INFO] [Step 4] Waiting for turn: 等下一帧hand=11
+2026-12-08 19:39:33 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:33 [INFO] pid=76012   [GAME] type=38(0x0026) msgId=48 len=31 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:33 [INFO] pid=76012   P0[0x0030] 出牌 1筒
+2026-12-08 19:39:33 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:33 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:33 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.89 bbox=(59, 566, 103, 629)
+2026-12-08 19:39:33 [INFO] [Step 2] Vision: 11 hand tiles, 18 river, 2 meld, 0 buttons, 0 back, 0 turn, 1 hu, state=hu | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:33 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:33 [INFO] [剩余牌] river=22 meld=3 hand_sizes={0: 13, 1: 13, 2: 11, 3: 13} hand_total=50 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:33 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:33 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:33 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:33 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:33 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:33 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:33 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:33 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:33 [INFO] [Step 4] Hu detected — game in progress, actions=[], turn=False
+2026-12-08 19:39:33 [INFO] [Step 4] Waiting for turn: 等下一帧hand=11
+2026-12-08 19:39:33 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:33 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:33 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:33 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.89 bbox=(59, 566, 103, 629)
+2026-12-08 19:39:33 [INFO] [Step 2] Vision: 11 hand tiles, 18 river, 2 meld, 0 buttons, 0 back, 0 turn, 1 hu, state=hu | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:33 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:33 [INFO] [剩余牌] river=22 meld=3 hand_sizes={0: 13, 1: 13, 2: 11, 3: 13} hand_total=50 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:33 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:33 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:33 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:33 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:33 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:33 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:33 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:33 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:33 [INFO] [Step 4] Hu detected — game in progress, actions=[], turn=False
+2026-12-08 19:39:33 [INFO] [Step 4] Waiting for turn: 等下一帧hand=11
+2026-12-08 19:39:34 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:34 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:34 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:34 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.89 bbox=(59, 566, 103, 629)
+2026-12-08 19:39:34 [INFO] [Step 2] Vision: 11 hand tiles, 18 river, 2 meld, 0 buttons, 0 back, 0 turn, 1 hu, state=hu | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:34 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:34 [INFO] [剩余牌] river=22 meld=3 hand_sizes={0: 13, 1: 13, 2: 11, 3: 13} hand_total=50 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:34 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:34 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:34 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:34 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:34 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:34 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:34 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:34 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:34 [INFO] [Step 4] Hu detected — game in progress, actions=[], turn=False
+2026-12-08 19:39:34 [WARNING] [Step 4] 手牌11张(摸后)但无回合指示, 已重试3次, 跳过
+2026-12-08 19:39:34 [INFO] [Step 5] 游戏已结束或已胡牌, 跳过 AI 决策
+2026-12-08 19:39:34 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:34 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:34 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:34 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.89 bbox=(59, 566, 103, 629)
+2026-12-08 19:39:34 [INFO] [Step 2] Vision: 11 hand tiles, 18 river, 2 meld, 0 buttons, 0 back, 0 turn, 1 hu, state=hu | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:34 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:34 [INFO] [剩余牌] river=22 meld=3 hand_sizes={0: 13, 1: 13, 2: 11, 3: 13} hand_total=50 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:34 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:34 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:34 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:34 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:34 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:34 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:34 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:34 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:34 [INFO] [Step 4] Hu detected — game in progress, actions=[], turn=False
+2026-12-08 19:39:34 [INFO] [Step 4] Waiting for turn: 等下一帧hand=11
+2026-12-08 19:39:34 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:34 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:34 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:34 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.89 bbox=(59, 566, 103, 629)
+2026-12-08 19:39:34 [INFO] [Step 2] Vision: 11 hand tiles, 19 river, 2 meld, 0 buttons, 0 back, 0 turn, 1 hu, state=hu | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:34 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:34 [INFO] [剩余牌] river=22 meld=3 hand_sizes={0: 13, 1: 13, 2: 11, 3: 13} hand_total=50 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:34 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:34 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:34 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:34 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:34 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:34 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:34 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:34 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:34 [INFO] [Step 4] Hu detected — game in progress, actions=[], turn=False
+2026-12-08 19:39:34 [INFO] [Step 4] Waiting for turn: 等下一帧hand=11
+2026-12-08 19:39:34 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:34 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:34 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:34 [WARNING] [Vision] 丢弃过小手牌误检 hand_tiao_1 conf=0.82 bbox=(59, 566, 103, 629)
+2026-12-08 19:39:34 [INFO] [Step 2] Vision: 11 hand tiles, 20 river, 2 meld, 0 buttons, 0 back, 0 turn, 1 hu, state=hu | hand=[hand_tiao_7 hand_tiao_8 hand_tiao_9 hand_wan_1 hand_wan_1 hand_wan_8 hand_wan_8 hand_wan_8 hand_wan_9 hand_wan_9 hand_wan_9]
+2026-12-08 19:39:34 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:34 [INFO] [剩余牌] river=22 meld=3 hand_sizes={0: 13, 1: 13, 2: 11, 3: 13} hand_total=50 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:34 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:34 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:34 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:34 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:34 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:34 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:34 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:34 [INFO] [Step 4] Available actions: []
+2026-12-08 19:39:34 [INFO] [Step 4] Hu detected — game in progress, actions=[], turn=False
+2026-12-08 19:39:34 [INFO] [Step 4] Waiting for turn: 等下一帧hand=11
+2026-12-08 19:39:34 [INFO] [WindowCapture] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:35 [INFO] [WindowCapture] Captured window (1044x642), hwnd=17310724, rect=(1717, 312, 2761, 954)
+2026-12-08 19:39:35 [INFO] [Step 1] Captured screen (1044x642)
+2026-12-08 19:39:35 [INFO] [Step 2] Vision: 4 hand tiles, 18 river, 2 meld, 2 buttons, 0 back, 0 turn, 1 hu, state=hu | hand=[hand_tiao_6 hand_tiao_7 hand_tiao_9 hand_wan_1]
+2026-12-08 19:39:35 [INFO] [PacketState] decoder 返回 hand_codes: 11 张, codes=['0x01', '0x01', '0x08', '0x08', '0x08']...
+2026-12-08 19:39:35 [INFO] [剩余牌] river=22 meld=3 hand_sizes={0: 13, 1: 13, 2: 11, 3: 13} hand_total=50 total=108 occupied=75 → remaining=33
+2026-12-08 19:39:35 [INFO] [PacketState] 定缺同步: dingque_suits={0: 2, 1: 0, 2: 1, 3: 2}, dingque_suit=1, our_seat=2
+2026-12-08 19:39:35 [INFO] [PacketState][换三张追踪] 换出 ['Tile(tiao,2)', 'Tile(tiao,4)', 'Tile(tiao,5)'] | change_type=2
+2026-12-08 19:39:35 [INFO] [PacketState] 在场同步: present_seats=[0, 1, 2, 3]
+2026-12-08 19:39:35 [WARNING] [Reconcile] 数牌数量不一致 vision=4 packet=11，packet 为权威不回写 (screen_state=hu)
+2026-12-08 19:39:35 [INFO] [Step 3] State: 11 tiles in hand: [Tile(wan,1), Tile(wan,1), Tile(wan,8), Tile(wan,8), Tile(wan,8), Tile(wan,9), Tile(wan,9), Tile(wan,9), Tile(tiao,7), Tile(tiao,8), Tile(tiao,9)], vision_turn=False, proto_turn=False, dingque_suit=1
+2026-12-08 19:39:35 [INFO] [UI] 胡牌检测: 已胡: 我
+2026-12-08 19:39:35 [INFO] [Step 3.5] 生成分析: hand=11张, allies_hands=[], allies=[]
+2026-12-08 19:39:35 [INFO] [分析] state.allies=[], allies_hands_keys=[]
+2026-12-08 19:39:35 [INFO] [Step 4] Available actions: ['leave', 'change_table']
+2026-12-08 19:39:35 [INFO] [Step 4] Game over detected
+2026-12-08 19:39:35 [INFO] [GameStats] 本局结束: 时长=40.1s 自动打=40.1s 胜负=win 座位=2 各家得分=[-6000000, -6000000, 18000000, -6000000] 房间类型=未知 结算=None
+2026-12-08 19:39:35 [INFO] [Step 5] Post-game: change_table -> Action(tap)
+2026-12-08 19:39:35 [INFO] [WindowExecutor] tap(652, 568)
+2026-12-08 19:39:35 [WARNING] [Collector] 上传验证数据失败(忽略): HTTP Error 400: Bad Request
+2026-12-08 19:39:35 [INFO] [WindowExecutor] 找到窗口 hwnd=17310724 (1044x642)
+2026-12-08 19:39:35 [WARNING] [Collector] 上传对局统计失败(忽略): HTTP Error 400: Bad Request
+2026-12-08 19:39:35 [INFO] pid=76012 [DecoderBridge] DeskInf payload (36B): 17 0d 00 01 02 01 01 00 01 01 01 00 00 00 00 00 01 00 01 01 01 01 01 00 00 00 00 00 00 00 00 01
+2026-12-08 19:39:35 [INFO] pid=76012   [ROOM-PROBE] 发现数字串 '300002' wmsg=4124 pid=76012 len=145B off=41 -> data\room_frames\probe_wmsg4124_76012.bin
+2026-12-08 19:39:35 [INFO] pid=76012   [GameStart-ACK] type=32, body(16B): c0 09 00 00 00 00 00 00 5d 86 13 37 6f 2b 00 00
+2026-12-08 19:39:35 [INFO] pid=76012   [GAME] type=33(0x0021) msgId=2 len=26 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:35 [INFO] pid=76012   [GAME] type=33(0x0021) msgId=3 len=26 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:35 [INFO] pid=76012   [GAME] type=33(0x0021) msgId=0 len=26 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:35 [INFO] pid=76012   [GAME] type=33(0x0021) msgId=1 len=26 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:35 [INFO] pid=76012   [GAME] type=34(0x0022) msgId=1 len=77 hdr=24 dir=RECV pid=76012
+2026-12-08 19:39:35 [INFO] pid=76012 ==================================================
+2026-12-08 19:39:35 [INFO] pid=76012   [第 10 局结束]
+2026-12-08 19:39:35 [INFO] pid=76012 ==================================================
+2026-12-08 19:39:35 [INFO] pid=76012   *** 胡牌: P2 ***
+2026-12-08 19:39:35 [INFO] pid=76012   >>P2: 摸=1条,2筒,6万,4筒,8条 (5张)  出=5筒,4筒,2筒,6万,4筒 (5张)
+2026-12-08 19:39:35 [INFO] pid=76012          副露: 碰(1条,1条,1条)
+2026-12-08 19:39:35 [INFO] pid=76012 ==================================================

@@ -1,0 +1,162 @@
+executors.window_executor WindowExecutor.execute ('self', 'action')
+235           0 RESUME                   0
+
+236           2 LOAD_FAST                1 (action)
+              4 LOAD_ATTR                0 (type)
+             24 LOAD_CONST               1 ('tap')
+             26 COMPARE_OP              40 (==)
+             30 POP_JUMP_IF_FALSE      113 (to 258)
+
+237          32 LOAD_FAST                0 (self)
+             34 LOAD_ATTR                3 (NULL|self + tap)
+             54 LOAD_FAST                1 (action)
+             56 LOAD_ATTR                4 (x)
+             76 LOAD_FAST                1 (action)
+             78 LOAD_ATTR                6 (y)
+             98 CALL                     2
+            106 STORE_FAST               2 (ok)
+
+238         108 LOAD_FAST                2 (ok)
+            110 POP_JUMP_IF_FALSE       71 (to 254)
+            112 LOAD_CONST               2 ('second_tap')
+            114 LOAD_FAST                1 (action)
+            116 LOAD_ATTR                8 (extra)
+            136 CONTAINS_OP              0
+            138 POP_JUMP_IF_FALSE       57 (to 254)
+
+239         140 LOAD_FAST                1 (action)
+            142 LOAD_ATTR                8 (extra)
+            162 LOAD_CONST               2 ('second_tap')
+            164 BINARY_SUBSCR
+            168 UNPACK_SEQUENCE          2
+            172 STORE_FAST               3 (tx)
+            174 STORE_FAST               4 (ty)
+
+240         176 LOAD_GLOBAL             11 (NULL + time)
+            186 LOAD_ATTR               12 (sleep)
+            206 LOAD_CONST               3 (0.5)
+            208 CALL                     1
+            216 POP_TOP
+
+241         218 LOAD_FAST                0 (self)
+            220 LOAD_ATTR                3 (NULL|self + tap)
+            240 LOAD_FAST                3 (tx)
+            242 LOAD_FAST                4 (ty)
+            244 CALL                     2
+            252 POP_TOP
+
+242     >>  254 LOAD_FAST                2 (ok)
+            256 RETURN_VALUE
+
+243     >>  258 LOAD_FAST                1 (action)
+            260 LOAD_ATTR                0 (type)
+            280 LOAD_CONST               4 ('double_tap')
+            282 COMPARE_OP              40 (==)
+            286 POP_JUMP_IF_FALSE       38 (to 364)
+
+244         288 LOAD_FAST                0 (self)
+            290 LOAD_ATTR               15 (NULL|self + double_tap)
+            310 LOAD_FAST                1 (action)
+            312 LOAD_ATTR                4 (x)
+            332 LOAD_FAST                1 (action)
+            334 LOAD_ATTR                6 (y)
+            354 CALL                     2
+            362 RETURN_VALUE
+
+245     >>  364 LOAD_FAST                1 (action)
+            366 LOAD_ATTR                0 (type)
+            386 LOAD_CONST               5 ('swipe')
+            388 COMPARE_OP              40 (==)
+            392 POP_JUMP_IF_FALSE       71 (to 536)
+
+246         394 LOAD_FAST                0 (self)
+            396 LOAD_ATTR               17 (NULL|self + swipe)
+
+247         416 LOAD_FAST                1 (action)
+            418 LOAD_ATTR                4 (x)
+            438 LOAD_FAST                1 (action)
+            440 LOAD_ATTR                6 (y)
+            460 LOAD_FAST                1 (action)
+            462 LOAD_ATTR               18 (x2)
+            482 LOAD_FAST                1 (action)
+            484 LOAD_ATTR               20 (y2)
+            504 LOAD_FAST                1 (action)
+            506 LOAD_ATTR               22 (duration_ms)
+
+246         526 CALL                     5
+            534 RETURN_VALUE
+
+249     >>  536 LOAD_FAST                1 (action)
+            538 LOAD_ATTR                0 (type)
+            558 LOAD_CONST               6 ('discard')
+            560 COMPARE_OP              40 (==)
+            564 POP_JUMP_IF_FALSE       67 (to 700)
+            566 LOAD_FAST                1 (action)
+            568 LOAD_ATTR               24 (tile)
+            588 POP_JUMP_IF_NONE        55 (to 700)
+
+250         590 LOAD_FAST                1 (action)
+            592 LOAD_ATTR                4 (x)
+            612 LOAD_CONST               7 (0)
+            614 COMPARE_OP              68 (>)
+            618 POP_JUMP_IF_FALSE       38 (to 696)
+            620 LOAD_FAST                0 (self)
+            622 LOAD_ATTR               15 (NULL|self + double_tap)
+            642 LOAD_FAST                1 (action)
+            644 LOAD_ATTR                4 (x)
+            664 LOAD_FAST                1 (action)
+            666 LOAD_ATTR                6 (y)
+            686 CALL                     2
+            694 RETURN_VALUE
+        >>  696 LOAD_CONST               8 (True)
+            698 RETURN_VALUE
+
+251     >>  700 LOAD_FAST                1 (action)
+            702 LOAD_ATTR                0 (type)
+            722 LOAD_CONST               9 (('hu', 'zimo', 'peng', 'gang', 'an_gang', 'pass', 'chi'))
+            724 CONTAINS_OP              0
+            726 POP_JUMP_IF_FALSE        1 (to 730)
+
+252         728 RETURN_CONST             8 (True)
+
+253     >>  730 RETURN_CONST             8 (True)
+ui.shared_state UIControl.wait_for_action ('self', 'timeout')
+109           0 RESUME                   0
+
+110           2 LOAD_FAST                0 (self)
+              4 LOAD_ATTR                0 (_lock)
+             24 BEFORE_WITH
+             26 POP_TOP
+
+111          28 LOAD_FAST                0 (self)
+             30 LOAD_ATTR                2 (_pending_action)
+             50 STORE_FAST               2 (a)
+
+112          52 LOAD_CONST               0 (None)
+             54 LOAD_FAST                0 (self)
+             56 STORE_ATTR               1 (_pending_action)
+
+113          66 LOAD_FAST                2 (a)
+
+110          68 SWAP                     2
+             70 LOAD_CONST               0 (None)
+             72 LOAD_CONST               0 (None)
+             74 LOAD_CONST               0 (None)
+             76 CALL                     2
+             84 POP_TOP
+             86 RETURN_VALUE
+        >>   88 PUSH_EXC_INFO
+             90 WITH_EXCEPT_START
+             92 POP_JUMP_IF_TRUE         1 (to 96)
+             94 RERAISE                  2
+        >>   96 POP_TOP
+             98 POP_EXCEPT
+            100 POP_TOP
+            102 POP_TOP
+            104 RETURN_CONST             0 (None)
+        >>  106 COPY                     3
+            108 POP_EXCEPT
+            110 RERAISE                  1
+ExceptionTable:
+  26 to 66 -> 88 [1] lasti
+  88 to 96 -> 106 [3] lasti

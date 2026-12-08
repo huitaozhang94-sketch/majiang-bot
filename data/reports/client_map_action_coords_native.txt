@@ -1,0 +1,4289 @@
+00000001800eb5b0 mov      qword ptr [rsp + 8], rbx
+00000001800eb5b5 push     rbp
+00000001800eb5b6 push     rsi
+00000001800eb5b7 push     rdi
+00000001800eb5b8 push     r12
+00000001800eb5ba push     r13
+00000001800eb5bc push     r14
+00000001800eb5be push     r15
+00000001800eb5c0 lea      rbp, [rsp - 0xd0]
+00000001800eb5c8 sub      rsp, 0x1f0
+00000001800eb5cf mov      rax, qword ptr [r8 + 0x10]
+00000001800eb5d3 mov      rsi, rcx
+00000001800eb5d6 mov      r15, qword ptr [rip + 0x13061b]
+00000001800eb5dd xor      ecx, ecx
+00000001800eb5df mov      rbx, qword ptr [r8]
+00000001800eb5e2 mov      r12d, ecx
+00000001800eb5e5 mov      rdx, qword ptr [r8 + 8]
+00000001800eb5e9 mov      r14d, ecx
+00000001800eb5ec mov      qword ptr [rbp - 0x18], rax
+00000001800eb5f0 mov      r13d, ecx
+00000001800eb5f3 mov      rax, qword ptr [rip + 0x11d93e]
+00000001800eb5fa mov      qword ptr [rbp + 0x120], rax
+00000001800eb601 mov      qword ptr [rbp + 0x20], rbx
+00000001800eb605 mov      qword ptr [rbp - 0x58], rdx
+00000001800eb609 mov      qword ptr [rbp + 0x38], rcx
+00000001800eb60d mov      qword ptr [rbp + 0x18], rcx
+00000001800eb611 mov      qword ptr [rbp - 0x78], rcx
+00000001800eb615 mov      qword ptr [rbp + 0x28], rcx
+00000001800eb619 mov      qword ptr [rbp - 0x10], rcx
+00000001800eb61d mov      qword ptr [rbp - 8], rcx
+00000001800eb621 mov      qword ptr [rbp], rcx
+00000001800eb625 mov      qword ptr [rbp - 0x68], rcx
+00000001800eb629 mov      qword ptr [rbp + 8], rcx
+00000001800eb62d mov      qword ptr [rbp + 0x10], rcx
+00000001800eb631 mov      qword ptr [rbp + 0x40], rcx
+00000001800eb635 mov      qword ptr [rbp + 0x48], rcx
+00000001800eb639 mov      qword ptr [rbp + 0x128], rcx
+00000001800eb640 mov      qword ptr [rbp + 0x30], rcx
+00000001800eb644 mov      qword ptr [rbp - 0x70], r15
+00000001800eb648 test     r15, r15
+00000001800eb64b je       0x1800eb679
+00000001800eb64d cmp      qword ptr [r15], 1
+00000001800eb651 jg       0x1800eb65d
+00000001800eb653 cmp      qword ptr [r15 + 0x10], rcx
+00000001800eb657 je       0x1800eb6e8
+00000001800eb65d test     r15, r15
+00000001800eb660 je       0x1800eb679
+00000001800eb662 cmp      dword ptr [r15], ecx
+00000001800eb665 jl       0x1800eb679
+00000001800eb667 sub      qword ptr [r15], 1
+00000001800eb66b jne      0x1800eb679
+00000001800eb66d mov      rax, qword ptr [r15 + 8]
+00000001800eb671 mov      rcx, r15
+00000001800eb674 call     qword ptr [rax + 0x30]
+00000001800eb677 xor      ecx, ecx
+00000001800eb679 mov      rbx, qword ptr [rip + 0x130300]
+00000001800eb680 mov      rdi, qword ptr [rip + 0x136ae9]
+00000001800eb687 test     byte ptr [rbx + 0x30], 1
+00000001800eb68b je       0x1800eb692
+00000001800eb68d mov      rax, rcx
+00000001800eb690 jmp      0x1800eb6c2
+00000001800eb692 mov      rax, qword ptr [rip + 0x12efdf]
+00000001800eb699 mov      rcx, rsi
+00000001800eb69c mov      r8, qword ptr [rip + 0x12efe5]
+00000001800eb6a3 mov      qword ptr [rbp + 0x58], rax
+00000001800eb6a7 mov      rdx, qword ptr [rdi + 0x10]
+00000001800eb6ab call     0x1801d78a0
+00000001800eb6b0 mov      edx, 1
+00000001800eb6b5 mov      qword ptr [rbp + 0x60], rax
+00000001800eb6b9 lea      rcx, [rbp + 0x58]
+00000001800eb6bd call     0x1801d8c10
+00000001800eb6c2 mov      r9d, 0x88
+00000001800eb6c8 mov      r8, rax
+00000001800eb6cb mov      rdx, rdi
+00000001800eb6ce mov      rcx, rbx
+00000001800eb6d1 call     0x1801d5620
+00000001800eb6d6 mov      rbx, qword ptr [rbp + 0x20]
+00000001800eb6da mov      r15, rax
+00000001800eb6dd mov      qword ptr [rbp - 0x70], rax
+00000001800eb6e1 mov      qword ptr [rip + 0x130510], rax
+00000001800eb6e8 lea      rdx, [r15 + 0x58]
+00000001800eb6ec mov      rcx, rsi
+00000001800eb6ef call     0x18000bf40
+00000001800eb6f4 xor      edi, edi
+00000001800eb6f6 mov      dword ptr [r15 + 0x40], edi
+00000001800eb6fa mov      eax, dword ptr [r15]
+00000001800eb6fd add      eax, 1
+00000001800eb700 je       0x1800eb705
+00000001800eb702 mov      dword ptr [r15], eax
+00000001800eb705 mov      r8, qword ptr [rip + 0x130a6c] # const[15]='state_manager'
+00000001800eb70c mov      rdx, rbx
+00000001800eb70f mov      rcx, rsi
+00000001800eb712 call     0x1801e3f90
+00000001800eb717 mov      rbx, rax
+00000001800eb71a test     rax, rax
+00000001800eb71d jne      0x1800eb73f
+00000001800eb71f mov      rax, qword ptr [rsi + 0x60]
+00000001800eb723 mov      r15, r12
+00000001800eb726 mov      r13, qword ptr [rbp - 0x70]
+00000001800eb72a mov      qword ptr [rbp + 0x120], rax
+00000001800eb731 mov      qword ptr [rsi + 0x60], rdi
+00000001800eb735 mov      edi, 0x5c2
+00000001800eb73a jmp      0x1800ef202
+00000001800eb73f mov      edi, 0x5c2
+00000001800eb744 mov      rdx, rbx
+00000001800eb747 mov      dword ptr [r15 + 0x28], edi
+00000001800eb74b mov      rcx, rsi
+00000001800eb74e mov      r8, qword ptr [rip + 0x131033] # const[209]='get_state'
+00000001800eb755 call     0x1801e37e0
+00000001800eb75a mov      r14, rax
+00000001800eb75d mov      qword ptr [rbp - 0x48], rax
+00000001800eb761 cmp      dword ptr [rbx], r12d
+00000001800eb764 jl       0x1800eb776
+00000001800eb766 sub      qword ptr [rbx], 1
+00000001800eb76a jne      0x1800eb776
+00000001800eb76c mov      rax, qword ptr [rbx + 8]
+00000001800eb770 mov      rcx, rbx
+00000001800eb773 call     qword ptr [rax + 0x30]
+00000001800eb776 test     r14, r14
+00000001800eb779 jne      0x1800eb799
+00000001800eb77b mov      rax, qword ptr [rsi + 0x60]
+00000001800eb77f mov      r15, r12
+00000001800eb782 mov      r13, qword ptr [rbp - 0x70]
+00000001800eb786 mov      r14, r12
+00000001800eb789 mov      qword ptr [rbp + 0x120], rax
+00000001800eb790 mov      qword ptr [rsi + 0x60], r12
+00000001800eb794 jmp      0x1800ef202
+00000001800eb799 mov      rcx, r14
+00000001800eb79c mov      qword ptr [rbp + 0x38], r14
+00000001800eb7a0 call     0x180005000
+00000001800eb7a5 cmp      eax, -1
+00000001800eb7a8 jne      0x1800eb7cd
+00000001800eb7aa mov      rax, qword ptr [rsi + 0x60]
+00000001800eb7ae mov      edi, 0x5c3
+00000001800eb7b3 mov      r13, qword ptr [rbp - 0x70]
+00000001800eb7b7 mov      r15, r12
+00000001800eb7ba mov      qword ptr [rbp + 0x120], rax
+00000001800eb7c1 mov      r14, r12
+00000001800eb7c4 mov      qword ptr [rsi + 0x60], r12
+00000001800eb7c8 jmp      0x1800ef202
+00000001800eb7cd xor      edi, edi
+00000001800eb7cf test     eax, eax
+00000001800eb7d1 setne    dil
+00000001800eb7d5 test     eax, eax
+00000001800eb7d7 je       0x1800eb87c
+00000001800eb7dd mov      r8, qword ptr [rip + 0x131934] # const[515]='rules'
+00000001800eb7e4 mov      rdx, r14
+00000001800eb7e7 mov      rcx, rsi
+00000001800eb7ea call     0x1801e3f90
+00000001800eb7ef mov      rbx, rax
+00000001800eb7f2 test     rax, rax
+00000001800eb7f5 jne      0x1800eb81a
+00000001800eb7f7 mov      rax, qword ptr [rsi + 0x60]
+00000001800eb7fb mov      edi, 0x5c3
+00000001800eb800 mov      r13, qword ptr [rbp - 0x70]
+00000001800eb804 mov      r15, r12
+00000001800eb807 mov      qword ptr [rbp + 0x120], rax
+00000001800eb80e mov      r14, r12
+00000001800eb811 mov      qword ptr [rsi + 0x60], r12
+00000001800eb815 jmp      0x1800ef202
+00000001800eb81a mov      rcx, rbx
+00000001800eb81d call     0x180005000
+00000001800eb822 cmp      eax, -1
+00000001800eb825 jne      0x1800eb85f
+00000001800eb827 mov      rax, qword ptr [rsi + 0x60]
+00000001800eb82b mov      qword ptr [rbp + 0x120], rax
+00000001800eb832 mov      qword ptr [rsi + 0x60], r12
+00000001800eb836 cmp      dword ptr [rbx], r12d
+00000001800eb839 jl       0x1800eb84b
+00000001800eb83b sub      qword ptr [rbx], 1
+00000001800eb83f jne      0x1800eb84b
+00000001800eb841 mov      rax, qword ptr [rbx + 8]
+00000001800eb845 mov      rcx, rbx
+00000001800eb848 call     qword ptr [rax + 0x30]
+00000001800eb84b mov      r13, qword ptr [rbp - 0x70]
+00000001800eb84f mov      edi, 0x5c3
+00000001800eb854 mov      r15, r12
+00000001800eb857 mov      r14, r12
+00000001800eb85a jmp      0x1800ef202
+00000001800eb85f xor      edi, edi
+00000001800eb861 test     eax, eax
+00000001800eb863 setne    dil
+00000001800eb867 cmp      dword ptr [rbx], r12d
+00000001800eb86a jl       0x1800eb87c
+00000001800eb86c sub      qword ptr [rbx], 1
+00000001800eb870 jne      0x1800eb87c
+00000001800eb872 mov      rax, qword ptr [rbx + 8]
+00000001800eb876 mov      rcx, rbx
+00000001800eb879 call     qword ptr [rax + 0x30]
+00000001800eb87c mov      rcx, rsi
+00000001800eb87f cmp      edi, 1
+00000001800eb882 jne      0x1800eb914
+00000001800eb888 mov      r8, qword ptr [rip + 0x131889] # const[515]='rules'
+00000001800eb88f mov      rdx, r14
+00000001800eb892 call     0x1801e3f90
+00000001800eb897 mov      rdi, rax
+00000001800eb89a test     rax, rax
+00000001800eb89d jne      0x1800eb8c2
+00000001800eb89f mov      rax, qword ptr [rsi + 0x60]
+00000001800eb8a3 mov      edi, 0x5c3
+00000001800eb8a8 mov      r13, qword ptr [rbp - 0x70]
+00000001800eb8ac mov      r15, r12
+00000001800eb8af mov      qword ptr [rbp + 0x120], rax
+00000001800eb8b6 mov      r14, r12
+00000001800eb8b9 mov      qword ptr [rsi + 0x60], r12
+00000001800eb8bd jmp      0x1800ef202
+00000001800eb8c2 mov      r8, qword ptr [rip + 0x131857] # const[516]='tile_definitions'
+00000001800eb8c9 mov      rdx, rdi
+00000001800eb8cc mov      rcx, rsi
+00000001800eb8cf call     0x1801e3f90
+00000001800eb8d4 mov      rbx, rax
+00000001800eb8d7 cmp      dword ptr [rdi], r12d
+00000001800eb8da jl       0x1800eb8ec
+00000001800eb8dc sub      qword ptr [rdi], 1
+00000001800eb8e0 jne      0x1800eb8ec
+00000001800eb8e2 mov      rax, qword ptr [rdi + 8]
+00000001800eb8e6 mov      rcx, rdi
+00000001800eb8e9 call     qword ptr [rax + 0x30]
+00000001800eb8ec test     rbx, rbx
+00000001800eb8ef jne      0x1800eb91c
+00000001800eb8f1 mov      rax, qword ptr [rsi + 0x60]
+00000001800eb8f5 mov      edi, 0x5c3
+00000001800eb8fa mov      r13, qword ptr [rbp - 0x70]
+00000001800eb8fe mov      r15, r12
+00000001800eb901 mov      qword ptr [rbp + 0x120], rax
+00000001800eb908 mov      r14, r12
+00000001800eb90b mov      qword ptr [rsi + 0x60], r12
+00000001800eb90f jmp      0x1800ef202
+00000001800eb914 call     0x1801d8b80
+00000001800eb919 mov      rbx, rax
+00000001800eb91c mov      rcx, rbx
+00000001800eb91f mov      qword ptr [rbp + 0x18], rbx
+00000001800eb923 call     0x180005000
+00000001800eb928 cmp      eax, -1
+00000001800eb92b jne      0x1800eb950
+00000001800eb92d mov      rax, qword ptr [rsi + 0x60]
+00000001800eb931 mov      edi, 0x5c4
+00000001800eb936 mov      r13, qword ptr [rbp - 0x70]
+00000001800eb93a mov      r15, r12
+00000001800eb93d mov      qword ptr [rbp + 0x120], rax
+00000001800eb944 mov      r14, r12
+00000001800eb947 mov      qword ptr [rsi + 0x60], r12
+00000001800eb94b jmp      0x1800ef202
+00000001800eb950 test     eax, eax
+00000001800eb952 jne      0x1800eb9cc
+00000001800eb954 mov      r8, qword ptr [rip + 0x130815] # const[14]='vision'
+00000001800eb95b mov      rcx, rsi
+00000001800eb95e mov      rdx, qword ptr [rbp + 0x20]
+00000001800eb962 call     0x1801e3f90
+00000001800eb967 mov      r14, rax
+00000001800eb96a mov      edi, 0x5c5
+00000001800eb96f test     rax, rax
+00000001800eb972 je       0x1800eb77b
+00000001800eb978 mov      dword ptr [r15 + 0x28], edi
+00000001800eb97c mov      rdx, rax
+00000001800eb97f mov      r8, qword ptr [rip + 0x1317a2] # const[517]='get_tile_mapping'
+00000001800eb986 mov      rcx, rsi
+00000001800eb989 call     0x1801e37e0
+00000001800eb98e mov      r15, rax
+00000001800eb991 cmp      dword ptr [r14], r12d
+00000001800eb994 jl       0x1800eb9a6
+00000001800eb996 sub      qword ptr [r14], 1
+00000001800eb99a jne      0x1800eb9a6
+00000001800eb99c mov      rax, qword ptr [r14 + 8]
+00000001800eb9a0 mov      rcx, r14
+00000001800eb9a3 call     qword ptr [rax + 0x30]
+00000001800eb9a6 test     r15, r15
+00000001800eb9a9 je       0x1800eb77b
+00000001800eb9af mov      qword ptr [rbp + 0x18], r15
+00000001800eb9b3 cmp      dword ptr [rbx], r12d
+00000001800eb9b6 jl       0x1800eb9c8
+00000001800eb9b8 sub      qword ptr [rbx], 1
+00000001800eb9bc jne      0x1800eb9c8
+00000001800eb9be mov      rax, qword ptr [rbx + 8]
+00000001800eb9c2 mov      rcx, rbx
+00000001800eb9c5 call     qword ptr [rax + 0x30]
+00000001800eb9c8 mov      r15, qword ptr [rbp - 0x70]
+00000001800eb9cc mov      r14, qword ptr [rbp - 0x58]
+00000001800eb9d0 mov      rcx, rsi
+00000001800eb9d3 mov      r8, qword ptr [rip + 0x13150e] # const[445]='type'
+00000001800eb9da mov      rdx, r14
+00000001800eb9dd call     0x1801e3f90
+00000001800eb9e2 mov      rbx, rax
+00000001800eb9e5 test     rax, rax
+00000001800eb9e8 jne      0x1800eba0d
+00000001800eb9ea mov      rax, qword ptr [rsi + 0x60]
+00000001800eb9ee mov      edi, 0x5c7
+00000001800eb9f3 mov      r13, qword ptr [rbp - 0x70]
+00000001800eb9f7 mov      r15, r12
+00000001800eb9fa mov      qword ptr [rbp + 0x120], rax
+00000001800eba01 mov      r14, r12
+00000001800eba04 mov      qword ptr [rsi + 0x60], r12
+00000001800eba08 jmp      0x1800ef202
+00000001800eba0d mov      rdx, qword ptr [rip + 0x1315bc] # const[474]='discard'
+00000001800eba14 mov      rcx, rbx
+00000001800eba17 call     0x1801e9140
+00000001800eba1c mov      edi, eax
+00000001800eba1e cmp      dword ptr [rbx], r12d
+00000001800eba21 jl       0x1800eba33
+00000001800eba23 sub      qword ptr [rbx], 1
+00000001800eba27 jne      0x1800eba33
+00000001800eba29 mov      rax, qword ptr [rbx + 8]
+00000001800eba2d mov      rcx, rbx
+00000001800eba30 call     qword ptr [rax + 0x30]
+00000001800eba33 cmp      edi, -1
+00000001800eba36 je       0x1800eb9ea
+00000001800eba38 cmp      edi, 1
+00000001800eba3b jne      0x1800ec932
+00000001800eba41 mov      r8, qword ptr [rip + 0x1315a8] # const[478]='tile'
+00000001800eba48 mov      rdx, r14
+00000001800eba4b mov      rcx, rsi
+00000001800eba4e call     0x1801e3f90
+00000001800eba53 mov      rcx, rax
+00000001800eba56 test     rax, rax
+00000001800eba59 je       0x1800eb9ea
+00000001800eba5b xor      edi, edi
+00000001800eba5d cmp      rax, qword ptr [rip + 0x108e2c]
+00000001800eba64 setne    dil
+00000001800eba68 cmp      dword ptr [rax], r12d
+00000001800eba6b jl       0x1800eba7a
+00000001800eba6d sub      qword ptr [rax], 1
+00000001800eba71 jne      0x1800eba7a
+00000001800eba73 mov      rax, qword ptr [rax + 8]
+00000001800eba77 call     qword ptr [rax + 0x30]
+00000001800eba7a cmp      edi, 1
+00000001800eba7d jne      0x1800ec932
+00000001800eba83 mov      r8, qword ptr [rip + 0x130ba6] # const[166]='x'
+00000001800eba8a mov      rdx, r14
+00000001800eba8d mov      rcx, rsi
+00000001800eba90 call     0x1801e3f90
+00000001800eba95 mov      rbx, rax
+00000001800eba98 test     rax, rax
+00000001800eba9b jne      0x1800ebac0
+00000001800eba9d lea      rdx, [rbp + 0x120]
+00000001800ebaa4 mov      rcx, rsi
+00000001800ebaa7 call     0x18000bd70
+00000001800ebaac mov      r13, qword ptr [rbp - 0x70]
+00000001800ebab0 mov      edi, 0x5c7
+00000001800ebab5 mov      r15, r12
+00000001800ebab8 mov      r14, r12
+00000001800ebabb jmp      0x1800ef202
+00000001800ebac0 mov      rdx, qword ptr [rip + 0x12eb69]
+00000001800ebac7 mov      rcx, rbx
+00000001800ebaca call     0x1801e95f0
+00000001800ebacf mov      edi, eax
+00000001800ebad1 cmp      dword ptr [rbx], r12d
+00000001800ebad4 jl       0x1800ebae6
+00000001800ebad6 sub      qword ptr [rbx], 1
+00000001800ebada jne      0x1800ebae6
+00000001800ebadc mov      rax, qword ptr [rbx + 8]
+00000001800ebae0 mov      rcx, rbx
+00000001800ebae3 call     qword ptr [rax + 0x30]
+00000001800ebae6 cmp      edi, -1
+00000001800ebae9 jne      0x1800ebb0e
+00000001800ebaeb lea      rdx, [rbp + 0x120]
+00000001800ebaf2 mov      rcx, rsi
+00000001800ebaf5 call     0x18000bd70
+00000001800ebafa mov      r13, qword ptr [rbp - 0x70]
+00000001800ebafe mov      edi, 0x5c7
+00000001800ebb03 mov      r15, r12
+00000001800ebb06 mov      r14, r12
+00000001800ebb09 jmp      0x1800ef202
+00000001800ebb0e cmp      edi, 1
+00000001800ebb11 jne      0x1800ec932
+00000001800ebb17 mov      r8, qword ptr [rip + 0x130ba2] # const[184]='turn_indicators'
+00000001800ebb1e mov      rcx, rsi
+00000001800ebb21 mov      rdx, qword ptr [rbp - 0x18]
+00000001800ebb25 call     0x1801e3f90
+00000001800ebb2a mov      rbx, rax
+00000001800ebb2d test     rax, rax
+00000001800ebb30 jne      0x1800ebb3c
+00000001800ebb32 mov      edi, 0x5cd
+00000001800ebb37 jmp      0x1800eb77b
+00000001800ebb3c mov      rcx, rbx
+00000001800ebb3f call     0x180005000
+00000001800ebb44 mov      edi, eax
+00000001800ebb46 cmp      dword ptr [rbx], r12d
+00000001800ebb49 jl       0x1800ebb5b
+00000001800ebb4b sub      qword ptr [rbx], 1
+00000001800ebb4f jne      0x1800ebb5b
+00000001800ebb51 mov      rax, qword ptr [rbx + 8]
+00000001800ebb55 mov      rcx, rbx
+00000001800ebb58 call     qword ptr [rax + 0x30]
+00000001800ebb5b cmp      edi, -1
+00000001800ebb5e jne      0x1800ebb83
+00000001800ebb60 lea      rdx, [rbp + 0x120]
+00000001800ebb67 mov      rcx, rsi
+00000001800ebb6a call     0x18000bd70
+00000001800ebb6f mov      r13, qword ptr [rbp - 0x70]
+00000001800ebb73 mov      edi, 0x5cd
+00000001800ebb78 mov      r15, r12
+00000001800ebb7b mov      r14, r12
+00000001800ebb7e jmp      0x1800ef202
+00000001800ebb83 test     edi, edi
+00000001800ebb85 sete     al
+00000001800ebb88 test     edi, edi
+00000001800ebb8a jne      0x1800ebc38
+00000001800ebb90 mov      rax, qword ptr [rbp - 0x18]
+00000001800ebb94 lea      r9, [rbp + 0x68]
+00000001800ebb98 mov      rdx, qword ptr [rbp + 0x20]
+00000001800ebb9c mov      edi, 0x5ce
+00000001800ebba1 mov      dword ptr [r15 + 0x28], edi
+00000001800ebba5 mov      rcx, rsi
+00000001800ebba8 mov      r8, qword ptr [rip + 0x131731] # const[572]='_hand_display_sorted'
+00000001800ebbaf mov      qword ptr [rbp + 0x68], rax
+00000001800ebbb3 mov      rax, qword ptr [rbp + 0x18]
+00000001800ebbb7 mov      qword ptr [rbp + 0x70], rax
+00000001800ebbbb call     0x1801e3a90
+00000001800ebbc0 mov      rbx, rax
+00000001800ebbc3 test     rax, rax
+00000001800ebbc6 jne      0x1800ebbe6
+00000001800ebbc8 lea      rdx, [rbp + 0x120]
+00000001800ebbcf mov      rcx, rsi
+00000001800ebbd2 call     0x18000bd70
+00000001800ebbd7 mov      r13, qword ptr [rbp - 0x70]
+00000001800ebbdb mov      r15, r12
+00000001800ebbde mov      r14, r12
+00000001800ebbe1 jmp      0x1800ef202
+00000001800ebbe6 mov      rcx, rbx
+00000001800ebbe9 call     0x180005000
+00000001800ebbee mov      r14d, eax
+00000001800ebbf1 cmp      dword ptr [rbx], r12d
+00000001800ebbf4 jl       0x1800ebc0a
+00000001800ebbf6 sub      qword ptr [rbx], 1
+00000001800ebbfa jne      0x1800ebc0a
+00000001800ebbfc mov      rcx, rbx
+00000001800ebbff call     0x18000bd20
+00000001800ebc04 mov      rcx, rbx
+00000001800ebc07 call     qword ptr [rax + 0x30]
+00000001800ebc0a cmp      r14d, -1
+00000001800ebc0e jne      0x1800ebc2e
+00000001800ebc10 lea      rdx, [rbp + 0x120]
+00000001800ebc17 mov      rcx, rsi
+00000001800ebc1a call     0x18000bd70
+00000001800ebc1f mov      r13, qword ptr [rbp - 0x70]
+00000001800ebc23 mov      r15, r12
+00000001800ebc26 mov      r14, r12
+00000001800ebc29 jmp      0x1800ef202
+00000001800ebc2e test     r14d, r14d
+00000001800ebc31 mov      r14, qword ptr [rbp - 0x58]
+00000001800ebc35 sete     al
+00000001800ebc38 mov      rcx, rsi
+00000001800ebc3b test     al, al
+00000001800ebc3d je       0x1800ebcf0
+00000001800ebc43 call     0x1800197e0
+00000001800ebc48 mov      rcx, rsi
+00000001800ebc4b test     rax, rax
+00000001800ebc4e jne      0x1800ebc77
+00000001800ebc50 mov      r8, qword ptr [rip + 0x1307f9] # const[106]='logger'
+00000001800ebc57 lea      rdx, [rbp + 0x120]
+00000001800ebc5e call     0x1801dab50
+00000001800ebc63 mov      r13, qword ptr [rbp - 0x70]
+00000001800ebc67 mov      edi, 0x5cf
+00000001800ebc6c mov      r15, r12
+00000001800ebc6f mov      r14, r12
+00000001800ebc72 jmp      0x1800ef202
+00000001800ebc77 mov      edi, 0x5cf
+00000001800ebc7c mov      rdx, rax
+00000001800ebc7f mov      dword ptr [r15 + 0x28], edi
+00000001800ebc83 mov      r9, qword ptr [rip + 0x13165e] # const[573]=('T', ['[MapCoords] 无回合指示且手牌显示乱序(发牌/理牌过渡帧), 本帧不映射出牌坐标, 等稳定帧重试'])
+00000001800ebc8a mov      r8, qword ptr [rip + 0x1307d7] # const[109]='warning'
+00000001800ebc91 mov      r9, qword ptr [r9 + 0x18]
+00000001800ebc95 call     0x1801e3930
+00000001800ebc9a mov      rbx, rax
+00000001800ebc9d test     rax, rax
+00000001800ebca0 jne      0x1800ebcc0
+00000001800ebca2 lea      rdx, [rbp + 0x120]
+00000001800ebca9 mov      rcx, rsi
+00000001800ebcac call     0x18000bd70
+00000001800ebcb1 mov      r13, qword ptr [rbp - 0x70]
+00000001800ebcb5 mov      r15, r12
+00000001800ebcb8 mov      r14, r12
+00000001800ebcbb jmp      0x1800ef202
+00000001800ebcc0 cmp      dword ptr [rax], r12d
+00000001800ebcc3 jl       0x1800ebcd9
+00000001800ebcc5 sub      qword ptr [rax], 1
+00000001800ebcc9 jne      0x1800ebcd9
+00000001800ebccb mov      rcx, rbx
+00000001800ebcce call     0x18000bd20
+00000001800ebcd3 mov      rcx, rbx
+00000001800ebcd6 call     qword ptr [rax + 0x30]
+00000001800ebcd9 mov      eax, dword ptr [r14]
+00000001800ebcdc mov      rbx, r14
+00000001800ebcdf add      eax, 1
+00000001800ebce2 je       0x1800ec656
+00000001800ebce8 mov      dword ptr [r14], eax
+00000001800ebceb jmp      0x1800ec656
+00000001800ebcf0 mov      r8, qword ptr [rip + 0x130971] # const[173]='hand_tiles'
+00000001800ebcf7 mov      rdx, qword ptr [rbp - 0x18]
+00000001800ebcfb call     0x1801e3f90
+00000001800ebd00 mov      rbx, rax
+00000001800ebd03 mov      rcx, rsi
+00000001800ebd06 test     rax, rax
+00000001800ebd09 jne      0x1800ebd2b
+00000001800ebd0b lea      rdx, [rbp + 0x120]
+00000001800ebd12 call     0x18000bd70
+00000001800ebd17 mov      r13, qword ptr [rbp - 0x70]
+00000001800ebd1b mov      edi, 0x5d3
+00000001800ebd20 mov      r15, r12
+00000001800ebd23 mov      r14, r12
+00000001800ebd26 jmp      0x1800ef202
+00000001800ebd2b mov      rdx, rbx
+00000001800ebd2e call     0x1800051b0
+00000001800ebd33 mov      r13, rax
+00000001800ebd36 mov      qword ptr [rbp - 0x30], rax
+00000001800ebd3a cmp      dword ptr [rbx], r12d
+00000001800ebd3d jl       0x1800ebd53
+00000001800ebd3f sub      qword ptr [rbx], 1
+00000001800ebd43 jne      0x1800ebd53
+00000001800ebd45 mov      rcx, rbx
+00000001800ebd48 call     0x18000bd20
+00000001800ebd4d mov      rcx, rbx
+00000001800ebd50 call     qword ptr [rax + 0x30]
+00000001800ebd53 test     r13, r13
+00000001800ebd56 jne      0x1800ebd7b
+00000001800ebd58 lea      rdx, [rbp + 0x120]
+00000001800ebd5f mov      rcx, rsi
+00000001800ebd62 call     0x18000bd70
+00000001800ebd67 mov      r13, qword ptr [rbp - 0x70]
+00000001800ebd6b mov      edi, 0x5d3
+00000001800ebd70 mov      r15, r12
+00000001800ebd73 mov      r14, r12
+00000001800ebd76 jmp      0x1800ef202
+00000001800ebd7b mov      rcx, r13
+00000001800ebd7e xor      ebx, ebx
+00000001800ebd80 call     0x1800174e0
+00000001800ebd85 mov      qword ptr [rbp - 0x50], rax
+00000001800ebd89 mov      r12, rax
+00000001800ebd8c test     rax, rax
+00000001800ebd8f je       0x1800ec8d6
+00000001800ebd95 mov      edi, 0x5d4
+00000001800ebd9a nop      word ptr [rax + rax]
+00000001800ebda0 mov      rcx, qword ptr [rbp - 0x78]
+00000001800ebda4 mov      r14, rcx
+00000001800ebda7 test     rbx, rbx
+00000001800ebdaa je       0x1800ebdc4
+00000001800ebdac cmp      dword ptr [rbx], 0
+00000001800ebdaf jl       0x1800ebdc4
+00000001800ebdb1 sub      qword ptr [rbx], 1
+00000001800ebdb5 jne      0x1800ebdc4
+00000001800ebdb7 mov      rax, qword ptr [rbx + 8]
+00000001800ebdbb mov      rcx, rbx
+00000001800ebdbe call     qword ptr [rax + 0x30]
+00000001800ebdc1 mov      rcx, r14
+00000001800ebdc4 mov      eax, dword ptr [r12]
+00000001800ebdc8 mov      qword ptr [rbp - 0x78], r12
+00000001800ebdcc add      eax, 1
+00000001800ebdcf je       0x1800ebdd5
+00000001800ebdd1 mov      dword ptr [r12], eax
+00000001800ebdd5 test     rcx, rcx
+00000001800ebdd8 je       0x1800ebded
+00000001800ebdda cmp      dword ptr [r14], 0
+00000001800ebdde jl       0x1800ebded
+00000001800ebde0 sub      qword ptr [r14], 1
+00000001800ebde4 jne      0x1800ebded
+00000001800ebde6 mov      rax, qword ptr [rcx + 8]
+00000001800ebdea call     qword ptr [rax + 0x30]
+00000001800ebded mov      rax, qword ptr [rbp + 0x18]
+00000001800ebdf1 mov      rcx, rsi
+00000001800ebdf4 test     rax, rax
+00000001800ebdf7 je       0x1800ec8af
+00000001800ebdfd mov      r8, qword ptr [rip + 0x12e97c]
+00000001800ebe04 mov      rdx, rax
+00000001800ebe07 call     0x1801e3f90
+00000001800ebe0c mov      rbx, rax
+00000001800ebe0f mov      rcx, rsi
+00000001800ebe12 test     rax, rax
+00000001800ebe15 je       0x1800ec89e
+00000001800ebe1b mov      r8, qword ptr [rip + 0x1308ee] # const[194]='label'
+00000001800ebe22 mov      rdx, r12
+00000001800ebe25 call     0x1801e3f90
+00000001800ebe2a mov      r14, rax
+00000001800ebe2d mov      rcx, rsi
+00000001800ebe30 test     rax, rax
+00000001800ebe33 je       0x1800ec86c
+00000001800ebe39 mov      r8, rax
+00000001800ebe3c mov      dword ptr [r15 + 0x28], edi
+00000001800ebe40 mov      rdx, rbx
+00000001800ebe43 call     0x1801ddc60
+00000001800ebe48 cmp      dword ptr [rbx], 0
+00000001800ebe4b mov      r15, rax
+00000001800ebe4e mov      qword ptr [rbp - 0x60], rax
+00000001800ebe52 jl       0x1800ebe64
+00000001800ebe54 sub      qword ptr [rbx], 1
+00000001800ebe58 jne      0x1800ebe64
+00000001800ebe5a mov      rax, qword ptr [rbx + 8]
+00000001800ebe5e mov      rcx, rbx
+00000001800ebe61 call     qword ptr [rax + 0x30]
+00000001800ebe64 cmp      dword ptr [r14], 0
+00000001800ebe68 jl       0x1800ebe7a
+00000001800ebe6a sub      qword ptr [r14], 1
+00000001800ebe6e jne      0x1800ebe7a
+00000001800ebe70 mov      rax, qword ptr [r14 + 8]
+00000001800ebe74 mov      rcx, r14
+00000001800ebe77 call     qword ptr [rax + 0x30]
+00000001800ebe7a test     r15, r15
+00000001800ebe7d je       0x1800ec55f
+00000001800ebe83 mov      rcx, qword ptr [rbp + 0x28]
+00000001800ebe87 mov      qword ptr [rbp + 0x28], r15
+00000001800ebe8b test     rcx, rcx
+00000001800ebe8e je       0x1800ebea2
+00000001800ebe90 cmp      dword ptr [rcx], 0
+00000001800ebe93 jl       0x1800ebea2
+00000001800ebe95 sub      qword ptr [rcx], 1
+00000001800ebe99 jne      0x1800ebea2
+00000001800ebe9b mov      rax, qword ptr [rcx + 8]
+00000001800ebe9f call     qword ptr [rax + 0x30]
+00000001800ebea2 mov      rcx, r15
+00000001800ebea5 call     0x180005000
+00000001800ebeaa cmp      eax, -1
+00000001800ebead je       0x1800ec853
+00000001800ebeb3 xor      r14d, r14d
+00000001800ebeb6 test     eax, eax
+00000001800ebeb8 setne    r14b
+00000001800ebebc test     eax, eax
+00000001800ebebe je       0x1800ebf18
+00000001800ebec0 mov      rax, qword ptr [rbp - 0x58]
+00000001800ebec4 mov      rcx, rsi
+00000001800ebec7 test     rax, rax
+00000001800ebeca je       0x1800ebf52
+00000001800ebed0 mov      r8, qword ptr [rip + 0x131119] # const[478]='tile'
+00000001800ebed7 mov      rdx, rax
+00000001800ebeda call     0x1801e3f90
+00000001800ebedf mov      rbx, rax
+00000001800ebee2 test     rax, rax
+00000001800ebee5 je       0x1800ec853
+00000001800ebeeb mov      rdx, rax
+00000001800ebeee mov      rcx, r15
+00000001800ebef1 call     0x1801e8da0
+00000001800ebef6 cmp      dword ptr [rbx], 0
+00000001800ebef9 mov      r14d, eax
+00000001800ebefc jl       0x1800ebf0e
+00000001800ebefe sub      qword ptr [rbx], 1
+00000001800ebf02 jne      0x1800ebf0e
+00000001800ebf04 mov      rax, qword ptr [rbx + 8]
+00000001800ebf08 mov      rcx, rbx
+00000001800ebf0b call     qword ptr [rax + 0x30]
+00000001800ebf0e cmp      r14d, -1
+00000001800ebf12 je       0x1800ec853
+00000001800ebf18 mov      rcx, rsi
+00000001800ebf1b cmp      r14d, 1
+00000001800ebf1f je       0x1800ebf7e
+00000001800ebf21 call     0x1800016f0
+00000001800ebf26 test     al, al
+00000001800ebf28 je       0x1800ec9c7
+00000001800ebf2e mov      rcx, r13
+00000001800ebf31 mov      rbx, r12
+00000001800ebf34 call     0x1800174e0
+00000001800ebf39 mov      qword ptr [rbp - 0x50], rax
+00000001800ebf3d mov      r12, rax
+00000001800ebf40 test     rax, rax
+00000001800ebf43 je       0x1800ec8d6
+00000001800ebf49 mov      r15, qword ptr [rbp - 0x70]
+00000001800ebf4d jmp      0x1800ebda0
+00000001800ebf52 mov      r8, qword ptr [rip + 0x130faf] # const[449]='action'
+00000001800ebf59 lea      rdx, [rbp + 0x120]
+00000001800ebf60 call     0x1801d8ca0
+00000001800ebf65 mov      rdx, qword ptr [rbp + 0x120]
+00000001800ebf6c mov      rcx, rsi
+00000001800ebf6f call     0x1800013a0
+00000001800ebf74 mov      edi, 0x5d5
+00000001800ebf79 jmp      0x1800ec9db
+00000001800ebf7e mov      r8, qword ptr [rip + 0x13077b] # const[192]='bbox'
+00000001800ebf85 mov      rdx, r12
+00000001800ebf88 call     0x1801e3f90
+00000001800ebf8d mov      rbx, rax
+00000001800ebf90 test     rax, rax
+00000001800ebf93 jne      0x1800ebfa1
+00000001800ebf95 lea      rdx, [rbp + 0x120]
+00000001800ebf9c mov      rcx, rsi
+00000001800ebf9f jmp      0x1800ebfd4
+00000001800ebfa1 mov      rcx, rbx
+00000001800ebfa4 call     0x1800052d0
+00000001800ebfa9 cmp      dword ptr [rbx], 0
+00000001800ebfac mov      r14, rax
+00000001800ebfaf jl       0x1800ebfc5
+00000001800ebfb1 sub      qword ptr [rbx], 1
+00000001800ebfb5 jne      0x1800ebfc5
+00000001800ebfb7 mov      rcx, rbx
+00000001800ebfba call     0x18000bd20
+00000001800ebfbf mov      rcx, rbx
+00000001800ebfc2 call     qword ptr [rax + 0x30]
+00000001800ebfc5 lea      rdx, [rbp + 0x120]
+00000001800ebfcc mov      rcx, rsi
+00000001800ebfcf test     r14, r14
+00000001800ebfd2 jne      0x1800ebffd
+00000001800ebfd4 call     0x18000bd70
+00000001800ebfd9 mov      rbx, qword ptr [rbp + 0x120]
+00000001800ebfe0 lea      rcx, [rbp + 0x120]
+00000001800ebfe7 mov      edi, 0x5d6
+00000001800ebfec call     0x180017100
+00000001800ebff1 mov      qword ptr [rbp + 0x120], rbx
+00000001800ebff8 jmp      0x1800ec9db
+00000001800ebffd xor      edi, edi
+00000001800ebfff mov      dword ptr [rsp + 0x20], 4
+00000001800ec007 xor      r9d, r9d
+00000001800ec00a mov      qword ptr [rbp - 0x38], rdi
+00000001800ec00e mov      r8, r14
+00000001800ec011 xor      r13d, r13d
+00000001800ec014 xor      r12d, r12d
+00000001800ec017 call     0x180017580
+00000001800ec01c mov      r15, rax
+00000001800ec01f test     rax, rax
+00000001800ec022 je       0x1800ec0c7
+00000001800ec028 mov      r9d, 1
+00000001800ec02e mov      dword ptr [rsp + 0x20], 4
+00000001800ec036 mov      r8, r14
+00000001800ec039 lea      rdx, [rbp + 0x120]
+00000001800ec040 mov      rcx, rsi
+00000001800ec043 call     0x180017580
+00000001800ec048 mov      rbx, rax
+00000001800ec04b test     rax, rax
+00000001800ec04e je       0x1800ec0c7
+00000001800ec050 mov      r9d, 2
+00000001800ec056 mov      dword ptr [rsp + 0x20], 4
+00000001800ec05e mov      r8, r14
+00000001800ec061 lea      rdx, [rbp + 0x120]
+00000001800ec068 mov      rcx, rsi
+00000001800ec06b mov      r13, rax
+00000001800ec06e call     0x180017580
+00000001800ec073 test     rax, rax
+00000001800ec076 je       0x1800ec0c7
+00000001800ec078 mov      r9d, 3
+00000001800ec07e mov      dword ptr [rsp + 0x20], 4
+00000001800ec086 mov      r8, r14
+00000001800ec089 lea      rdx, [rbp + 0x120]
+00000001800ec090 mov      rcx, rsi
+00000001800ec093 mov      r12, rax
+00000001800ec096 call     0x180017580
+00000001800ec09b test     rax, rax
+00000001800ec09e je       0x1800ec0c7
+00000001800ec0a0 mov      r9d, 4
+00000001800ec0a6 mov      qword ptr [rbp - 0x38], rax
+00000001800ec0aa mov      r8, r14
+00000001800ec0ad lea      rdx, [rbp + 0x120]
+00000001800ec0b4 mov      rcx, rsi
+00000001800ec0b7 mov      rdi, rax
+00000001800ec0ba call     0x1800176a0
+00000001800ec0bf test     al, al
+00000001800ec0c1 jne      0x1800ec19c
+00000001800ec0c7 mov      edi, 0x5d6
+00000001800ec0cc mov      rbx, qword ptr [rbp + 0x120]
+00000001800ec0d3 lea      rcx, [rbp + 0x120]
+00000001800ec0da call     0x180017100
+00000001800ec0df cmp      dword ptr [r14], 0
+00000001800ec0e3 jl       0x1800ec0f9
+00000001800ec0e5 sub      qword ptr [r14], 1
+00000001800ec0e9 jne      0x1800ec0f9
+00000001800ec0eb mov      rcx, r14
+00000001800ec0ee call     0x18000bd20
+00000001800ec0f3 mov      rcx, r14
+00000001800ec0f6 call     qword ptr [rax + 0x30]
+00000001800ec0f9 mov      qword ptr [rbp + 0x120], rbx
+00000001800ec100 lea      rcx, [rbp + 0x120]
+00000001800ec107 call     0x180017100
+00000001800ec10c test     r15, r15
+00000001800ec10f je       0x1800ec12b
+00000001800ec111 cmp      dword ptr [r15], 0
+00000001800ec115 jl       0x1800ec12b
+00000001800ec117 sub      qword ptr [r15], 1
+00000001800ec11b jne      0x1800ec12b
+00000001800ec11d mov      rcx, r15
+00000001800ec120 call     0x18000bd20
+00000001800ec125 mov      rcx, r15
+00000001800ec128 call     qword ptr [rax + 0x30]
+00000001800ec12b mov      r14, qword ptr [rbp - 0x38]
+00000001800ec12f test     r13, r13
+00000001800ec132 je       0x1800ec150
+00000001800ec134 cmp      dword ptr [r13], 0
+00000001800ec139 jl       0x1800ec150
+00000001800ec13b sub      qword ptr [r13], 1
+00000001800ec140 jne      0x1800ec150
+00000001800ec142 mov      rcx, r13
+00000001800ec145 call     0x18000bd20
+00000001800ec14a mov      rcx, r13
+00000001800ec14d call     qword ptr [rax + 0x30]
+00000001800ec150 test     r12, r12
+00000001800ec153 je       0x1800ec171
+00000001800ec155 cmp      dword ptr [r12], 0
+00000001800ec15a jl       0x1800ec171
+00000001800ec15c sub      qword ptr [r12], 1
+00000001800ec161 jne      0x1800ec171
+00000001800ec163 mov      rcx, r12
+00000001800ec166 call     0x18000bd20
+00000001800ec16b mov      rcx, r12
+00000001800ec16e call     qword ptr [rax + 0x30]
+00000001800ec171 test     r14, r14
+00000001800ec174 je       0x1800ec190
+00000001800ec176 cmp      dword ptr [r14], 0
+00000001800ec17a jl       0x1800ec190
+00000001800ec17c sub      qword ptr [r14], 1
+00000001800ec180 jne      0x1800ec190
+00000001800ec182 mov      rcx, r14
+00000001800ec185 call     0x18000bd20
+00000001800ec18a mov      rcx, r14
+00000001800ec18d call     qword ptr [rax + 0x30]
+00000001800ec190 mov      qword ptr [rbp + 0x120], rbx
+00000001800ec197 jmp      0x1800ec9db
+00000001800ec19c cmp      dword ptr [r14], 0
+00000001800ec1a0 jl       0x1800ec1b6
+00000001800ec1a2 sub      qword ptr [r14], 1
+00000001800ec1a6 jne      0x1800ec1b6
+00000001800ec1a8 mov      rcx, r14
+00000001800ec1ab call     0x18000bd20
+00000001800ec1b0 mov      rcx, r14
+00000001800ec1b3 call     qword ptr [rax + 0x30]
+00000001800ec1b6 mov      ecx, dword ptr [r15]
+00000001800ec1b9 mov      qword ptr [rbp - 0x10], r15
+00000001800ec1bd lea      eax, [rcx + 1]
+00000001800ec1c0 test     eax, eax
+00000001800ec1c2 je       0x1800ec1c9
+00000001800ec1c4 mov      dword ptr [r15], eax
+00000001800ec1c7 jmp      0x1800ec1cb
+00000001800ec1c9 mov      eax, ecx
+00000001800ec1cb test     eax, eax
+00000001800ec1cd js       0x1800ec1e3
+00000001800ec1cf sub      qword ptr [r15], 1
+00000001800ec1d3 jne      0x1800ec1e3
+00000001800ec1d5 mov      rcx, r15
+00000001800ec1d8 call     0x18000bd20
+00000001800ec1dd mov      rcx, r15
+00000001800ec1e0 call     qword ptr [rax + 0x30]
+00000001800ec1e3 mov      ecx, dword ptr [rbx]
+00000001800ec1e5 mov      qword ptr [rbp - 8], r13
+00000001800ec1e9 lea      eax, [rcx + 1]
+00000001800ec1ec test     eax, eax
+00000001800ec1ee je       0x1800ec1f4
+00000001800ec1f0 mov      dword ptr [rbx], eax
+00000001800ec1f2 jmp      0x1800ec1f6
+00000001800ec1f4 mov      eax, ecx
+00000001800ec1f6 test     eax, eax
+00000001800ec1f8 js       0x1800ec20e
+00000001800ec1fa sub      qword ptr [rbx], 1
+00000001800ec1fe jne      0x1800ec20e
+00000001800ec200 mov      rcx, r13
+00000001800ec203 call     0x18000bd20
+00000001800ec208 mov      rcx, r13
+00000001800ec20b call     qword ptr [rax + 0x30]
+00000001800ec20e mov      ecx, dword ptr [r12]
+00000001800ec212 mov      qword ptr [rbp], r12
+00000001800ec216 lea      eax, [rcx + 1]
+00000001800ec219 test     eax, eax
+00000001800ec21b je       0x1800ec223
+00000001800ec21d mov      dword ptr [r12], eax
+00000001800ec221 jmp      0x1800ec225
+00000001800ec223 mov      eax, ecx
+00000001800ec225 test     eax, eax
+00000001800ec227 js       0x1800ec23e
+00000001800ec229 sub      qword ptr [r12], 1
+00000001800ec22e jne      0x1800ec23e
+00000001800ec230 mov      rcx, r12
+00000001800ec233 call     0x18000bd20
+00000001800ec238 mov      rcx, r12
+00000001800ec23b call     qword ptr [rax + 0x30]
+00000001800ec23e mov      ecx, dword ptr [rdi]
+00000001800ec240 mov      qword ptr [rbp - 0x68], rdi
+00000001800ec244 lea      eax, [rcx + 1]
+00000001800ec247 test     eax, eax
+00000001800ec249 je       0x1800ec24f
+00000001800ec24b mov      dword ptr [rdi], eax
+00000001800ec24d jmp      0x1800ec251
+00000001800ec24f mov      eax, ecx
+00000001800ec251 test     eax, eax
+00000001800ec253 js       0x1800ec269
+00000001800ec255 sub      qword ptr [rdi], 1
+00000001800ec259 jne      0x1800ec269
+00000001800ec25b mov      rcx, rdi
+00000001800ec25e call     0x18000bd20
+00000001800ec263 mov      rcx, rdi
+00000001800ec266 call     qword ptr [rax + 0x30]
+00000001800ec269 mov      rdx, r12
+00000001800ec26c mov      rcx, r15
+00000001800ec26f call     0x1801e6000
+00000001800ec274 mov      rbx, rax
+00000001800ec277 test     rax, rax
+00000001800ec27a jne      0x1800ec295
+00000001800ec27c lea      rdx, [rbp + 0x120]
+00000001800ec283 mov      rcx, rsi
+00000001800ec286 call     0x18000bd70
+00000001800ec28b mov      edi, 0x5d7
+00000001800ec290 jmp      0x1800ec9db
+00000001800ec295 mov      rdx, qword ptr [rip + 0x13051c] # const[215]=2
+00000001800ec29c mov      rcx, rbx
+00000001800ec29f call     0x1801e7840
+00000001800ec2a4 cmp      dword ptr [rbx], 0
+00000001800ec2a7 mov      r15, rax
+00000001800ec2aa mov      qword ptr [rbp - 0x28], rax
+00000001800ec2ae jl       0x1800ec2c4
+00000001800ec2b0 sub      qword ptr [rbx], 1
+00000001800ec2b4 jne      0x1800ec2c4
+00000001800ec2b6 mov      rcx, rbx
+00000001800ec2b9 call     0x18000bd20
+00000001800ec2be mov      rcx, rbx
+00000001800ec2c1 call     qword ptr [rax + 0x30]
+00000001800ec2c4 test     r15, r15
+00000001800ec2c7 je       0x1800ec27c
+00000001800ec2c9 mov      rdx, rdi
+00000001800ec2cc mov      qword ptr [rbp + 8], r15
+00000001800ec2d0 mov      rcx, r13
+00000001800ec2d3 call     0x1801e6000
+00000001800ec2d8 mov      rbx, rax
+00000001800ec2db test     rax, rax
+00000001800ec2de jne      0x1800ec2f9
+00000001800ec2e0 lea      rdx, [rbp + 0x120]
+00000001800ec2e7 mov      rcx, rsi
+00000001800ec2ea call     0x18000bd70
+00000001800ec2ef mov      edi, 0x5d8
+00000001800ec2f4 jmp      0x1800ec9db
+00000001800ec2f9 mov      rdx, qword ptr [rip + 0x1304b8] # const[215]=2
+00000001800ec300 mov      rcx, rbx
+00000001800ec303 call     0x1801e7840
+00000001800ec308 cmp      dword ptr [rbx], 0
+00000001800ec30b mov      r12, rax
+00000001800ec30e jl       0x1800ec324
+00000001800ec310 sub      qword ptr [rbx], 1
+00000001800ec314 jne      0x1800ec324
+00000001800ec316 mov      rcx, rbx
+00000001800ec319 call     0x18000bd20
+00000001800ec31e mov      rcx, rbx
+00000001800ec321 call     qword ptr [rax + 0x30]
+00000001800ec324 mov      rcx, rsi
+00000001800ec327 test     r12, r12
+00000001800ec32a jne      0x1800ec342
+00000001800ec32c lea      rdx, [rbp + 0x120]
+00000001800ec333 call     0x18000bd70
+00000001800ec338 mov      edi, 0x5d8
+00000001800ec33d jmp      0x1800ec9db
+00000001800ec342 mov      qword ptr [rbp + 0x10], r12
+00000001800ec346 call     0x1800197e0
+00000001800ec34b mov      rcx, rsi
+00000001800ec34e test     rax, rax
+00000001800ec351 jne      0x1800ec370
+00000001800ec353 mov      r8, qword ptr [rip + 0x1300f6] # const[106]='logger'
+00000001800ec35a lea      rdx, [rbp + 0x120]
+00000001800ec361 call     0x1801dab50
+00000001800ec366 mov      edi, 0x5d9
+00000001800ec36b jmp      0x1800ec9db
+00000001800ec370 mov      r8, qword ptr [rip + 0x1300e1] # const[107]='info'
+00000001800ec377 mov      rdx, rax
+00000001800ec37a call     0x1801e3f90
+00000001800ec37f mov      r14, rax
+00000001800ec382 mov      rcx, rsi
+00000001800ec385 test     rax, rax
+00000001800ec388 jne      0x1800ec3a0
+00000001800ec38a lea      rdx, [rbp + 0x120]
+00000001800ec391 call     0x18000bd70
+00000001800ec396 mov      edi, 0x5d9
+00000001800ec39b jmp      0x1800ec9db
+00000001800ec3a0 mov      rdi, qword ptr [rip + 0x130f49] # const[574]='         → mapped '
+00000001800ec3a7 mov      edx, 7
+00000001800ec3ac call     0x1801dbd60
+00000001800ec3b1 mov      rbx, rax
+00000001800ec3b4 mov      eax, dword ptr [rdi]
+00000001800ec3b6 add      eax, 1
+00000001800ec3b9 je       0x1800ec3bd
+00000001800ec3bb mov      dword ptr [rdi], eax
+00000001800ec3bd mov      r8, rdi
+00000001800ec3c0 xor      edx, edx
+00000001800ec3c2 mov      rcx, rbx
+00000001800ec3c5 call     0x18000bd60
+00000001800ec3ca mov      r8, qword ptr [rip + 0x12e297]
+00000001800ec3d1 mov      rcx, rsi
+00000001800ec3d4 mov      rdx, qword ptr [rbp - 0x60]
+00000001800ec3d8 call     0x1801dc7f0
+00000001800ec3dd test     rax, rax
+00000001800ec3e0 je       0x1800ec472
+00000001800ec3e6 mov      r8, rax
+00000001800ec3e9 mov      edx, 1
+00000001800ec3ee mov      rcx, rbx
+00000001800ec3f1 call     0x18000bd60
+00000001800ec3f6 mov      r8, qword ptr [rip + 0x130efb] # const[575]=' to double_tap('
+00000001800ec3fd mov      eax, dword ptr [r8]
+00000001800ec400 add      eax, 1
+00000001800ec403 je       0x1800ec408
+00000001800ec405 mov      dword ptr [r8], eax
+00000001800ec408 mov      edx, 2
+00000001800ec40d mov      rcx, rbx
+00000001800ec410 call     0x18000bd60
+00000001800ec415 mov      r8, qword ptr [rip + 0x13030c] # const[197]='.3f'
+00000001800ec41c mov      rdx, r15
+00000001800ec41f mov      rcx, rsi
+00000001800ec422 call     0x1801dc7f0
+00000001800ec427 test     rax, rax
+00000001800ec42a je       0x1800ec472
+00000001800ec42c mov      r8, rax
+00000001800ec42f mov      edx, 3
+00000001800ec434 mov      rcx, rbx
+00000001800ec437 call     0x18000bd60
+00000001800ec43c mov      r8, qword ptr [rip + 0x13062d] # const[302]=', '
+00000001800ec443 mov      eax, dword ptr [r8]
+00000001800ec446 add      eax, 1
+00000001800ec449 je       0x1800ec44e
+00000001800ec44b mov      dword ptr [r8], eax
+00000001800ec44e mov      edx, 4
+00000001800ec453 mov      rcx, rbx
+00000001800ec456 call     0x18000bd60
+00000001800ec45b mov      r8, qword ptr [rip + 0x1302c6] # const[197]='.3f'
+00000001800ec462 mov      rdx, r12
+00000001800ec465 mov      rcx, rsi
+00000001800ec468 call     0x1801dc7f0
+00000001800ec46d test     rax, rax
+00000001800ec470 jne      0x1800ec4ad
+00000001800ec472 mov      edi, 0x5d9
+00000001800ec477 lea      rdx, [rbp + 0x120]
+00000001800ec47e mov      rcx, rsi
+00000001800ec481 call     0x18000bd70
+00000001800ec486 cmp      dword ptr [r14], 0
+00000001800ec48a jl       0x1800ec878
+00000001800ec490 sub      qword ptr [r14], 1
+00000001800ec494 jne      0x1800ec878
+00000001800ec49a mov      rcx, r14
+00000001800ec49d call     0x18000bd20
+00000001800ec4a2 mov      rcx, r14
+00000001800ec4a5 call     qword ptr [rax + 0x30]
+00000001800ec4a8 jmp      0x1800ec878
+00000001800ec4ad mov      r8, rax
+00000001800ec4b0 mov      edx, 5
+00000001800ec4b5 mov      rcx, rbx
+00000001800ec4b8 call     0x18000bd60
+00000001800ec4bd mov      r8, qword ptr [rip + 0x12fc9c] # const[12]=')'
+00000001800ec4c4 mov      eax, dword ptr [r8]
+00000001800ec4c7 add      eax, 1
+00000001800ec4ca je       0x1800ec4cf
+00000001800ec4cc mov      dword ptr [r8], eax
+00000001800ec4cf mov      edx, 6
+00000001800ec4d4 mov      rcx, rbx
+00000001800ec4d7 call     0x18000bd60
+00000001800ec4dc mov      rcx, qword ptr [rip + 0x12e185]
+00000001800ec4e3 mov      rdx, rbx
+00000001800ec4e6 call     qword ptr [rip + 0x10823c]
+00000001800ec4ec cmp      dword ptr [rbx], 0
+00000001800ec4ef mov      r15, rax
+00000001800ec4f2 jl       0x1800ec508
+00000001800ec4f4 sub      qword ptr [rbx], 1
+00000001800ec4f8 jne      0x1800ec508
+00000001800ec4fa mov      rcx, rbx
+00000001800ec4fd call     0x18000bd20
+00000001800ec502 mov      rcx, rbx
+00000001800ec505 call     qword ptr [rax + 0x30]
+00000001800ec508 mov      r13, qword ptr [rbp - 0x70]
+00000001800ec50c mov      edi, 0x5d9
+00000001800ec511 mov      r8, r15
+00000001800ec514 mov      rdx, r14
+00000001800ec517 mov      rcx, rsi
+00000001800ec51a mov      dword ptr [r13 + 0x28], edi
+00000001800ec51e call     0x1801ddc60
+00000001800ec523 cmp      dword ptr [r14], 0
+00000001800ec527 mov      rbx, rax
+00000001800ec52a jl       0x1800ec540
+00000001800ec52c sub      qword ptr [r14], 1
+00000001800ec530 jne      0x1800ec540
+00000001800ec532 mov      rcx, r14
+00000001800ec535 call     0x18000bd20
+00000001800ec53a mov      rcx, r14
+00000001800ec53d call     qword ptr [rax + 0x30]
+00000001800ec540 cmp      dword ptr [r15], 0
+00000001800ec544 jl       0x1800ec55a
+00000001800ec546 sub      qword ptr [r15], 1
+00000001800ec54a jne      0x1800ec55a
+00000001800ec54c mov      rcx, r15
+00000001800ec54f call     0x18000bd20
+00000001800ec554 mov      rcx, r15
+00000001800ec557 call     qword ptr [rax + 0x30]
+00000001800ec55a test     rbx, rbx
+00000001800ec55d jne      0x1800ec573
+00000001800ec55f lea      rdx, [rbp + 0x120]
+00000001800ec566 mov      rcx, rsi
+00000001800ec569 call     0x18000bd70
+00000001800ec56e jmp      0x1800ec9db
+00000001800ec573 cmp      dword ptr [rbx], 0
+00000001800ec576 jl       0x1800ec58c
+00000001800ec578 sub      qword ptr [rbx], 1
+00000001800ec57c jne      0x1800ec58c
+00000001800ec57e mov      rcx, rbx
+00000001800ec581 call     0x18000bd20
+00000001800ec586 mov      rcx, rbx
+00000001800ec589 call     qword ptr [rax + 0x30]
+00000001800ec58c mov      rcx, rsi
+00000001800ec58f call     0x180018200
+00000001800ec594 mov      rdx, rax
+00000001800ec597 mov      rcx, rsi
+00000001800ec59a test     rax, rax
+00000001800ec59d jne      0x1800ec5bc
+00000001800ec59f mov      r8, qword ptr [rip + 0x130d5a] # const[576]='Action'
+00000001800ec5a6 lea      rdx, [rbp + 0x120]
+00000001800ec5ad call     0x1801dab50
+00000001800ec5b2 mov      edi, 0x5da
+00000001800ec5b7 jmp      0x1800ec9db
+00000001800ec5bc mov      rax, qword ptr [rbp - 0x28]
+00000001800ec5c0 lea      r9, [rbp + 0x78]
+00000001800ec5c4 mov      edi, 0x5da
+00000001800ec5c9 mov      dword ptr [r13 + 0x28], edi
+00000001800ec5cd mov      r8, qword ptr [rip + 0x130d34] # const[577]=('T', ['double_tap'])
+00000001800ec5d4 mov      qword ptr [rbp + 0x78], rax
+00000001800ec5d8 mov      rax, qword ptr [rip + 0x130d31] # const[578]=('T', ['x', 'y'])
+00000001800ec5df mov      qword ptr [rsp + 0x20], rax
+00000001800ec5e4 mov      qword ptr [rbp + 0x80], r12
+00000001800ec5eb call     0x1801e2fd0
+00000001800ec5f0 mov      rbx, rax
+00000001800ec5f3 test     rax, rax
+00000001800ec5f6 jne      0x1800ec60c
+00000001800ec5f8 lea      rdx, [rbp + 0x120]
+00000001800ec5ff mov      rcx, rsi
+00000001800ec602 call     0x18000bd70
+00000001800ec607 jmp      0x1800ec9db
+00000001800ec60c mov      rdi, qword ptr [rbp - 0x50]
+00000001800ec610 cmp      dword ptr [rdi], 0
+00000001800ec613 jl       0x1800ec629
+00000001800ec615 sub      qword ptr [rdi], 1
+00000001800ec619 jne      0x1800ec629
+00000001800ec61b mov      rcx, rdi
+00000001800ec61e call     0x18000bd20
+00000001800ec623 mov      rcx, rdi
+00000001800ec626 call     qword ptr [rax + 0x30]
+00000001800ec629 mov      r14, qword ptr [rbp - 0x30]
+00000001800ec62d cmp      dword ptr [r14], 0
+00000001800ec631 jl       0x1800ec647
+00000001800ec633 sub      qword ptr [r14], 1
+00000001800ec637 jne      0x1800ec647
+00000001800ec639 mov      rcx, r14
+00000001800ec63c call     0x18000bd20
+00000001800ec641 mov      rcx, r14
+00000001800ec644 call     qword ptr [rax + 0x30]
+00000001800ec647 mov      r13, qword ptr [rbp + 0x128]
+00000001800ec64e mov      r14, qword ptr [rbp - 0x58]
+00000001800ec652 mov      r12, qword ptr [rbp - 0x78]
+00000001800ec656 mov      rcx, rsi
+00000001800ec659 call     0x1800017a0
+00000001800ec65e mov      rax, qword ptr [rbp - 0x48]
+00000001800ec662 cmp      dword ptr [rax], 0
+00000001800ec665 jl       0x1800ec67d
+00000001800ec667 sub      qword ptr [rax], 1
+00000001800ec66b jne      0x1800ec67d
+00000001800ec66d mov      rcx, qword ptr [rbp + 0x38]
+00000001800ec671 call     0x18000bd20
+00000001800ec676 mov      rcx, qword ptr [rbp + 0x38]
+00000001800ec67a call     qword ptr [rax + 0x30]
+00000001800ec67d mov      rcx, qword ptr [rbp + 0x18]
+00000001800ec681 test     rcx, rcx
+00000001800ec684 je       0x1800ec698
+00000001800ec686 cmp      dword ptr [rcx], 0
+00000001800ec689 jl       0x1800ec698
+00000001800ec68b sub      qword ptr [rcx], 1
+00000001800ec68f jne      0x1800ec698
+00000001800ec691 mov      rax, qword ptr [rcx + 8]
+00000001800ec695 call     qword ptr [rax + 0x30]
+00000001800ec698 test     r12, r12
+00000001800ec69b je       0x1800ec6b6
+00000001800ec69d cmp      dword ptr [r12], 0
+00000001800ec6a2 jl       0x1800ec6b6
+00000001800ec6a4 sub      qword ptr [r12], 1
+00000001800ec6a9 jne      0x1800ec6b6
+00000001800ec6ab mov      rax, qword ptr [r12 + 8]
+00000001800ec6b0 mov      rcx, r12
+00000001800ec6b3 call     qword ptr [rax + 0x30]
+00000001800ec6b6 mov      rcx, qword ptr [rbp + 0x28]
+00000001800ec6ba test     rcx, rcx
+00000001800ec6bd je       0x1800ec6d1
+00000001800ec6bf cmp      dword ptr [rcx], 0
+00000001800ec6c2 jl       0x1800ec6d1
+00000001800ec6c4 sub      qword ptr [rcx], 1
+00000001800ec6c8 jne      0x1800ec6d1
+00000001800ec6ca mov      rax, qword ptr [rcx + 8]
+00000001800ec6ce call     qword ptr [rax + 0x30]
+00000001800ec6d1 mov      rcx, qword ptr [rbp - 0x10]
+00000001800ec6d5 test     rcx, rcx
+00000001800ec6d8 je       0x1800ec6ec
+00000001800ec6da cmp      dword ptr [rcx], 0
+00000001800ec6dd jl       0x1800ec6ec
+00000001800ec6df sub      qword ptr [rcx], 1
+00000001800ec6e3 jne      0x1800ec6ec
+00000001800ec6e5 mov      rax, qword ptr [rcx + 8]
+00000001800ec6e9 call     qword ptr [rax + 0x30]
+00000001800ec6ec mov      rcx, qword ptr [rbp - 8]
+00000001800ec6f0 test     rcx, rcx
+00000001800ec6f3 je       0x1800ec707
+00000001800ec6f5 cmp      dword ptr [rcx], 0
+00000001800ec6f8 jl       0x1800ec707
+00000001800ec6fa sub      qword ptr [rcx], 1
+00000001800ec6fe jne      0x1800ec707
+00000001800ec700 mov      rax, qword ptr [rcx + 8]
+00000001800ec704 call     qword ptr [rax + 0x30]
+00000001800ec707 mov      rcx, qword ptr [rbp]
+00000001800ec70b test     rcx, rcx
+00000001800ec70e je       0x1800ec722
+00000001800ec710 cmp      dword ptr [rcx], 0
+00000001800ec713 jl       0x1800ec722
+00000001800ec715 sub      qword ptr [rcx], 1
+00000001800ec719 jne      0x1800ec722
+00000001800ec71b mov      rax, qword ptr [rcx + 8]
+00000001800ec71f call     qword ptr [rax + 0x30]
+00000001800ec722 mov      rcx, qword ptr [rbp - 0x68]
+00000001800ec726 test     rcx, rcx
+00000001800ec729 je       0x1800ec73d
+00000001800ec72b cmp      dword ptr [rcx], 0
+00000001800ec72e jl       0x1800ec73d
+00000001800ec730 sub      qword ptr [rcx], 1
+00000001800ec734 jne      0x1800ec73d
+00000001800ec736 mov      rax, qword ptr [rcx + 8]
+00000001800ec73a call     qword ptr [rax + 0x30]
+00000001800ec73d mov      rcx, qword ptr [rbp + 8]
+00000001800ec741 test     rcx, rcx
+00000001800ec744 je       0x1800ec758
+00000001800ec746 cmp      dword ptr [rcx], 0
+00000001800ec749 jl       0x1800ec758
+00000001800ec74b sub      qword ptr [rcx], 1
+00000001800ec74f jne      0x1800ec758
+00000001800ec751 mov      rax, qword ptr [rcx + 8]
+00000001800ec755 call     qword ptr [rax + 0x30]
+00000001800ec758 mov      rcx, qword ptr [rbp + 0x10]
+00000001800ec75c test     rcx, rcx
+00000001800ec75f je       0x1800ec773
+00000001800ec761 cmp      dword ptr [rcx], 0
+00000001800ec764 jl       0x1800ec773
+00000001800ec766 sub      qword ptr [rcx], 1
+00000001800ec76a jne      0x1800ec773
+00000001800ec76c mov      rax, qword ptr [rcx + 8]
+00000001800ec770 call     qword ptr [rax + 0x30]
+00000001800ec773 mov      rcx, qword ptr [rbp + 0x40]
+00000001800ec777 test     rcx, rcx
+00000001800ec77a je       0x1800ec78e
+00000001800ec77c cmp      dword ptr [rcx], 0
+00000001800ec77f jl       0x1800ec78e
+00000001800ec781 sub      qword ptr [rcx], 1
+00000001800ec785 jne      0x1800ec78e
+00000001800ec787 mov      rax, qword ptr [rcx + 8]
+00000001800ec78b call     qword ptr [rax + 0x30]
+00000001800ec78e mov      rcx, qword ptr [rbp + 0x48]
+00000001800ec792 test     rcx, rcx
+00000001800ec795 je       0x1800ec7a9
+00000001800ec797 cmp      dword ptr [rcx], 0
+00000001800ec79a jl       0x1800ec7a9
+00000001800ec79c sub      qword ptr [rcx], 1
+00000001800ec7a0 jne      0x1800ec7a9
+00000001800ec7a2 mov      rax, qword ptr [rcx + 8]
+00000001800ec7a6 call     qword ptr [rax + 0x30]
+00000001800ec7a9 test     r13, r13
+00000001800ec7ac je       0x1800ec7c6
+00000001800ec7ae cmp      dword ptr [r13], 0
+00000001800ec7b3 jl       0x1800ec7c6
+00000001800ec7b5 sub      qword ptr [r13], 1
+00000001800ec7ba jne      0x1800ec7c6
+00000001800ec7bc mov      rax, qword ptr [r13 + 8]
+00000001800ec7c0 mov      rcx, r13
+00000001800ec7c3 call     qword ptr [rax + 0x30]
+00000001800ec7c6 mov      rcx, qword ptr [rbp + 0x30]
+00000001800ec7ca test     rcx, rcx
+00000001800ec7cd je       0x1800ec7e1
+00000001800ec7cf cmp      dword ptr [rcx], 0
+00000001800ec7d2 jl       0x1800ec7e1
+00000001800ec7d4 sub      qword ptr [rcx], 1
+00000001800ec7d8 jne      0x1800ec7e1
+00000001800ec7da mov      rax, qword ptr [rcx + 8]
+00000001800ec7de call     qword ptr [rax + 0x30]
+00000001800ec7e1 mov      rdi, qword ptr [rbp + 0x20]
+00000001800ec7e5 cmp      dword ptr [rdi], 0
+00000001800ec7e8 jl       0x1800ec7fe
+00000001800ec7ea sub      qword ptr [rdi], 1
+00000001800ec7ee jne      0x1800ec7fe
+00000001800ec7f0 mov      rcx, rdi
+00000001800ec7f3 call     0x18000bd20
+00000001800ec7f8 mov      rcx, rdi
+00000001800ec7fb call     qword ptr [rax + 0x30]
+00000001800ec7fe cmp      dword ptr [r14], 0
+00000001800ec802 jl       0x1800ec818
+00000001800ec804 sub      qword ptr [r14], 1
+00000001800ec808 jne      0x1800ec818
+00000001800ec80a mov      rcx, r14
+00000001800ec80d call     0x18000bd20
+00000001800ec812 mov      rcx, r14
+00000001800ec815 call     qword ptr [rax + 0x30]
+00000001800ec818 mov      rdi, qword ptr [rbp - 0x18]
+00000001800ec81c cmp      dword ptr [rdi], 0
+00000001800ec81f jl       0x1800ec835
+00000001800ec821 sub      qword ptr [rdi], 1
+00000001800ec825 jne      0x1800ec835
+00000001800ec827 mov      rcx, rdi
+00000001800ec82a call     0x18000bd20
+00000001800ec82f mov      rcx, rdi
+00000001800ec832 call     qword ptr [rax + 0x30]
+00000001800ec835 mov      rax, rbx
+00000001800ec838 mov      rbx, qword ptr [rsp + 0x230]
+00000001800ec840 add      rsp, 0x1f0
+00000001800ec847 pop      r15
+00000001800ec849 pop      r14
+00000001800ec84b pop      r13
+00000001800ec84d pop      r12
+00000001800ec84f pop      rdi
+00000001800ec850 pop      rsi
+00000001800ec851 pop      rbp
+00000001800ec852 ret      
+00000001800ec853 lea      rdx, [rbp + 0x120]
+00000001800ec85a mov      rcx, rsi
+00000001800ec85d call     0x18000bd70
+00000001800ec862 mov      edi, 0x5d5
+00000001800ec867 jmp      0x1800ec9db
+00000001800ec86c lea      rdx, [rbp + 0x120]
+00000001800ec873 call     0x18000bd70
+00000001800ec878 cmp      dword ptr [rbx], 0
+00000001800ec87b jl       0x1800ec9db
+00000001800ec881 sub      qword ptr [rbx], 1
+00000001800ec885 jne      0x1800ec9db
+00000001800ec88b mov      rcx, rbx
+00000001800ec88e call     0x18000bd20
+00000001800ec893 mov      rcx, rbx
+00000001800ec896 call     qword ptr [rax + 0x30]
+00000001800ec899 jmp      0x1800ec9db
+00000001800ec89e lea      rdx, [rbp + 0x120]
+00000001800ec8a5 call     0x18000bd70
+00000001800ec8aa jmp      0x1800ec9db
+00000001800ec8af mov      r8, qword ptr [rip + 0x1308d2] # const[529]='tile_defs'
+00000001800ec8b6 lea      rdx, [rbp + 0x120]
+00000001800ec8bd call     0x1801d8ca0
+00000001800ec8c2 mov      rdx, qword ptr [rbp + 0x120]
+00000001800ec8c9 mov      rcx, rsi
+00000001800ec8cc call     0x1800013a0
+00000001800ec8d1 jmp      0x1800ec9db
+00000001800ec8d6 mov      rcx, rsi
+00000001800ec8d9 call     0x1800170e0
+00000001800ec8de test     al, al
+00000001800ec8e0 je       0x1800ec9c7
+00000001800ec8e6 mov      r12, qword ptr [rbp - 0x78]
+00000001800ec8ea test     r12, r12
+00000001800ec8ed je       0x1800ec90b
+00000001800ec8ef cmp      dword ptr [r12], 0
+00000001800ec8f4 jl       0x1800ec90b
+00000001800ec8f6 sub      qword ptr [r12], 1
+00000001800ec8fb jne      0x1800ec90b
+00000001800ec8fd mov      rcx, r12
+00000001800ec900 call     0x18000bd20
+00000001800ec905 mov      rcx, r12
+00000001800ec908 call     qword ptr [rax + 0x30]
+00000001800ec90b cmp      dword ptr [r13], 0
+00000001800ec910 jl       0x1800ec927
+00000001800ec912 sub      qword ptr [r13], 1
+00000001800ec917 jne      0x1800ec927
+00000001800ec919 mov      rcx, r13
+00000001800ec91c call     0x18000bd20
+00000001800ec921 mov      rcx, r13
+00000001800ec924 call     qword ptr [rax + 0x30]
+00000001800ec927 mov      r13, qword ptr [rbp + 0x128]
+00000001800ec92e mov      r14, qword ptr [rbp - 0x58]
+00000001800ec932 test     r14, r14
+00000001800ec935 jne      0x1800eca6a
+00000001800ec93b mov      rdx, qword ptr [rip + 0x1305c6] # const[449]='action'
+00000001800ec942 lea      rcx, [rip + 0x120d77]
+00000001800ec949 call     qword ptr [rip + 0x107dc9]
+00000001800ec94f mov      r8, qword ptr [rip + 0x1078f2]
+00000001800ec956 lea      rdx, [rbp + 0x120]
+00000001800ec95d mov      r9, rax
+00000001800ec960 mov      rcx, rsi
+00000001800ec963 mov      r8, qword ptr [r8]
+00000001800ec966 call     0x1801c8280
+00000001800ec96b mov      rdi, qword ptr [rsi + 0xf8]
+00000001800ec972 test     rdi, rdi
+00000001800ec975 je       0x1800eca4e
+00000001800ec97b cmp      rdi, qword ptr [rip + 0x107f0e]
+00000001800ec982 je       0x1800eca4e
+00000001800ec988 mov      rbx, qword ptr [rbp + 0x120]
+00000001800ec98f cmp      rdi, rbx
+00000001800ec992 je       0x1800eca4e
+00000001800ec998 mov      rax, qword ptr [rdi + 0x30]
+00000001800ec99c mov      rcx, rdi
+00000001800ec99f test     rax, rax
+00000001800ec9a2 je       0x1800eca43
+00000001800ec9a8 nop      dword ptr [rax + rax]
+00000001800ec9b0 cmp      rax, rbx
+00000001800ec9b3 je       0x1800eca3e
+00000001800ec9b9 mov      rcx, rax
+00000001800ec9bc mov      rax, qword ptr [rax + 0x30]
+00000001800ec9c0 test     rax, rax
+00000001800ec9c3 jne      0x1800ec9b0
+00000001800ec9c5 jmp      0x1800eca43
+00000001800ec9c7 lea      rdx, [rbp + 0x120]
+00000001800ec9ce mov      rcx, rsi
+00000001800ec9d1 call     0x18000bd70
+00000001800ec9d6 mov      edi, 0x5d3
+00000001800ec9db mov      rbx, qword ptr [rbp + 0x120]
+00000001800ec9e2 lea      rcx, [rbp + 0x120]
+00000001800ec9e9 call     0x180017100
+00000001800ec9ee mov      r12, qword ptr [rbp - 0x78]
+00000001800ec9f2 test     r12, r12
+00000001800ec9f5 je       0x1800eca10
+00000001800ec9f7 cmp      dword ptr [r12], 0
+00000001800ec9fc jl       0x1800eca10
+00000001800ec9fe sub      qword ptr [r12], 1
+00000001800eca03 jne      0x1800eca10
+00000001800eca05 mov      rax, qword ptr [r12 + 8]
+00000001800eca0a mov      rcx, r12
+00000001800eca0d call     qword ptr [rax + 0x30]
+00000001800eca10 mov      r14, qword ptr [rbp - 0x30]
+00000001800eca14 cmp      dword ptr [r14], 0
+00000001800eca18 jl       0x1800eca2e
+00000001800eca1a sub      qword ptr [r14], 1
+00000001800eca1e jne      0x1800eca2e
+00000001800eca20 mov      rcx, r14
+00000001800eca23 call     0x18000bd20
+00000001800eca28 mov      rcx, r14
+00000001800eca2b call     qword ptr [rax + 0x30]
+00000001800eca2e mov      r13, qword ptr [rbp - 0x70]
+00000001800eca32 mov      qword ptr [rbp + 0x120], rbx
+00000001800eca39 jmp      0x1800ef1f7
+00000001800eca3e call     0x1800172d0
+00000001800eca43 mov      rdx, rdi
+00000001800eca46 mov      rcx, rbx
+00000001800eca49 call     0x1800172a0
+00000001800eca4e mov      r15, qword ptr [rbp + 0x128]
+00000001800eca55 mov      edi, 0x5dc
+00000001800eca5a mov      r13, qword ptr [rbp - 0x70]
+00000001800eca5e mov      r14, r15
+00000001800eca61 mov      r12, qword ptr [rbp - 0x78]
+00000001800eca65 jmp      0x1800ef202
+00000001800eca6a mov      r8, qword ptr [rip + 0x130477] # const[445]='type'
+00000001800eca71 mov      rdx, r14
+00000001800eca74 mov      rcx, rsi
+00000001800eca77 call     0x1801e3f90
+00000001800eca7c mov      rbx, rax
+00000001800eca7f test     rax, rax
+00000001800eca82 jne      0x1800ecaaf
+00000001800eca84 lea      rdx, [rbp + 0x120]
+00000001800eca8b mov      rcx, rsi
+00000001800eca8e call     0x18000bd70
+00000001800eca93 mov      r15, qword ptr [rbp + 0x128]
+00000001800eca9a mov      edi, 0x5dc
+00000001800eca9f mov      r13, qword ptr [rbp - 0x70]
+00000001800ecaa3 mov      r14, r15
+00000001800ecaa6 mov      r12, qword ptr [rbp - 0x78]
+00000001800ecaaa jmp      0x1800ef202
+00000001800ecaaf mov      rcx, qword ptr [rip + 0x130862] # const[579]=('T', ['hu', 'zimo', 'peng', 'chi', 'pass', 'guo', 'tang', 'huanpai', 'dingquewan', 'dingquetong', 'dingquetiao', 'leave', 'change_table', 'next_round', 'continue', 'join'])
+00000001800ecab6 mov      rdx, rbx
+00000001800ecab9 call     qword ptr [rip + 0x107c91]
+00000001800ecabf cmp      dword ptr [rbx], 0
+00000001800ecac2 mov      edi, eax
+00000001800ecac4 jl       0x1800ecad6
+00000001800ecac6 sub      qword ptr [rbx], 1
+00000001800ecaca jne      0x1800ecad6
+00000001800ecacc mov      rax, qword ptr [rbx + 8]
+00000001800ecad0 mov      rcx, rbx
+00000001800ecad3 call     qword ptr [rax + 0x30]
+00000001800ecad6 cmp      edi, -1
+00000001800ecad9 je       0x1800eca84
+00000001800ecadb cmp      edi, 1
+00000001800ecade jne      0x1800ee1a1
+00000001800ecae4 mov      rdx, qword ptr [rip + 0x130835] # const[580]=('D', ['hu', 'peng', 'chi', 'guo', 'pass', 'zimo', 'tang', 'huanpai', 'dingquewan', 'dingquetong', 'dingquetiao', 'leave', 'change_table', 'next_round', 'continue', 'join', 'btn_hu', 'btn_peng', 'btn_chi', 'btn_guo', 'btn_guo', 'btn_zimo', 'btn_tang', 'btn_huanpai', 'btn_dingquewan', 'btn_dingquetong', 'btn_dingquetiao', 'btn_leave', 'btn_change_table', 'btn_next_round', 'btn_continue', 'btn_join'])
+00000001800ecaeb mov      rcx, rsi
+00000001800ecaee call     0x1801d7da0
+00000001800ecaf3 mov      r8, qword ptr [rip + 0x1303ee] # const[445]='type'
+00000001800ecafa mov      rdx, r14
+00000001800ecafd mov      rcx, rsi
+00000001800ecb00 mov      qword ptr [rbp + 0x40], rax
+00000001800ecb04 mov      rdi, rax
+00000001800ecb07 call     0x1801e3f90
+00000001800ecb0c mov      rbx, rax
+00000001800ecb0f mov      rcx, rsi
+00000001800ecb12 test     rax, rax
+00000001800ecb15 jne      0x1800ecb3f
+00000001800ecb17 lea      rdx, [rbp + 0x120]
+00000001800ecb1e call     0x18000bd70
+00000001800ecb23 mov      r15, qword ptr [rbp + 0x128]
+00000001800ecb2a mov      edi, 0x5ed
+00000001800ecb2f mov      r13, qword ptr [rbp - 0x70]
+00000001800ecb33 mov      r14, r15
+00000001800ecb36 mov      r12, qword ptr [rbp - 0x78]
+00000001800ecb3a jmp      0x1800ef202
+00000001800ecb3f mov      r8, rbx
+00000001800ecb42 mov      rdx, rdi
+00000001800ecb45 call     0x1801d7b00
+00000001800ecb4a mov      qword ptr [rbp - 0x30], rax
+00000001800ecb4e mov      r15, rax
+00000001800ecb51 test     rax, rax
+00000001800ecb54 jne      0x1800ecb6c
+00000001800ecb56 mov      rcx, rsi
+00000001800ecb59 call     0x180016fc0
+00000001800ecb5e test     al, al
+00000001800ecb60 cmove    r15, qword ptr [rip + 0x107d28]
+00000001800ecb68 mov      qword ptr [rbp - 0x30], r15
+00000001800ecb6c cmp      dword ptr [rbx], 0
+00000001800ecb6f jl       0x1800ecb85
+00000001800ecb71 sub      qword ptr [rbx], 1
+00000001800ecb75 jne      0x1800ecb85
+00000001800ecb77 mov      rcx, rbx
+00000001800ecb7a call     0x18000bd20
+00000001800ecb7f mov      rcx, rbx
+00000001800ecb82 call     qword ptr [rax + 0x30]
+00000001800ecb85 test     r15, r15
+00000001800ecb88 jne      0x1800ecbb5
+00000001800ecb8a lea      rdx, [rbp + 0x120]
+00000001800ecb91 mov      rcx, rsi
+00000001800ecb94 call     0x18000bd70
+00000001800ecb99 mov      r15, qword ptr [rbp + 0x128]
+00000001800ecba0 mov      edi, 0x5ed
+00000001800ecba5 mov      r13, qword ptr [rbp - 0x70]
+00000001800ecba9 mov      r14, r15
+00000001800ecbac mov      r12, qword ptr [rbp - 0x78]
+00000001800ecbb0 jmp      0x1800ef202
+00000001800ecbb5 mov      rcx, r15
+00000001800ecbb8 mov      qword ptr [rbp + 0x48], r15
+00000001800ecbbc call     0x180005000
+00000001800ecbc1 cmp      eax, -1
+00000001800ecbc4 jne      0x1800ecbf1
+00000001800ecbc6 lea      rdx, [rbp + 0x120]
+00000001800ecbcd mov      rcx, rsi
+00000001800ecbd0 call     0x18000bd70
+00000001800ecbd5 mov      r15, qword ptr [rbp + 0x128]
+00000001800ecbdc mov      edi, 0x5ee
+00000001800ecbe1 mov      r13, qword ptr [rbp - 0x70]
+00000001800ecbe5 mov      r14, r15
+00000001800ecbe8 mov      r12, qword ptr [rbp - 0x78]
+00000001800ecbec jmp      0x1800ef202
+00000001800ecbf1 test     eax, eax
+00000001800ecbf3 je       0x1800ee1a1
+00000001800ecbf9 mov      r8, qword ptr [rip + 0x12faa0] # const[180]='buttons'
+00000001800ecc00 mov      rcx, rsi
+00000001800ecc03 mov      rdx, qword ptr [rbp - 0x18]
+00000001800ecc07 call     0x1801e3f90
+00000001800ecc0c mov      rbx, rax
+00000001800ecc0f mov      rcx, rsi
+00000001800ecc12 test     rax, rax
+00000001800ecc15 jne      0x1800ecc3f
+00000001800ecc17 lea      rdx, [rbp + 0x120]
+00000001800ecc1e call     0x18000bd70
+00000001800ecc23 mov      r15, qword ptr [rbp + 0x128]
+00000001800ecc2a mov      edi, 0x5ef
+00000001800ecc2f mov      r13, qword ptr [rbp - 0x70]
+00000001800ecc33 mov      r14, r15
+00000001800ecc36 mov      r12, qword ptr [rbp - 0x78]
+00000001800ecc3a jmp      0x1800ef202
+00000001800ecc3f mov      rdx, rbx
+00000001800ecc42 call     0x1800051b0
+00000001800ecc47 cmp      dword ptr [rbx], 0
+00000001800ecc4a mov      r12, rax
+00000001800ecc4d mov      qword ptr [rbp - 0x40], rax
+00000001800ecc51 jl       0x1800ecc67
+00000001800ecc53 sub      qword ptr [rbx], 1
+00000001800ecc57 jne      0x1800ecc67
+00000001800ecc59 mov      rcx, rbx
+00000001800ecc5c call     0x18000bd20
+00000001800ecc61 mov      rcx, rbx
+00000001800ecc64 call     qword ptr [rax + 0x30]
+00000001800ecc67 test     r12, r12
+00000001800ecc6a jne      0x1800ecc97
+00000001800ecc6c lea      rdx, [rbp + 0x120]
+00000001800ecc73 mov      rcx, rsi
+00000001800ecc76 call     0x18000bd70
+00000001800ecc7b mov      r15, qword ptr [rbp + 0x128]
+00000001800ecc82 mov      edi, 0x5ef
+00000001800ecc87 mov      r13, qword ptr [rbp - 0x70]
+00000001800ecc8b mov      r14, r15
+00000001800ecc8e mov      r12, qword ptr [rbp - 0x78]
+00000001800ecc92 jmp      0x1800ef202
+00000001800ecc97 mov      rcx, r12
+00000001800ecc9a xor      ebx, ebx
+00000001800ecc9c call     0x1800174e0
+00000001800ecca1 mov      qword ptr [rbp - 0x20], rax
+00000001800ecca5 mov      r14, rax
+00000001800ecca8 test     rax, rax
+00000001800eccab je       0x1800ecd89
+00000001800eccb1 mov      rdi, r13
+00000001800eccb4 test     rbx, rbx
+00000001800eccb7 je       0x1800eccd2
+00000001800eccb9 cmp      dword ptr [rbx], 0
+00000001800eccbc jl       0x1800eccd2
+00000001800eccbe sub      qword ptr [rbx], 1
+00000001800eccc2 jne      0x1800eccd2
+00000001800eccc4 mov      rcx, rbx
+00000001800eccc7 call     0x18000bd20
+00000001800ecccc mov      rcx, rbx
+00000001800ecccf call     qword ptr [rax + 0x30]
+00000001800eccd2 mov      eax, dword ptr [r14]
+00000001800eccd5 mov      rbx, r13
+00000001800eccd8 mov      qword ptr [rbp + 0x128], r14
+00000001800eccdf mov      r13, r14
+00000001800ecce2 add      eax, 1
+00000001800ecce5 je       0x1800eccea
+00000001800ecce7 mov      dword ptr [r14], eax
+00000001800eccea test     rbx, rbx
+00000001800ecced je       0x1800ecd08
+00000001800eccef cmp      dword ptr [rdi], 0
+00000001800eccf2 jl       0x1800ecd08
+00000001800eccf4 sub      qword ptr [rdi], 1
+00000001800eccf8 jne      0x1800ecd08
+00000001800eccfa mov      rcx, rbx
+00000001800eccfd call     0x18000bd20
+00000001800ecd02 mov      rcx, rbx
+00000001800ecd05 call     qword ptr [rax + 0x30]
+00000001800ecd08 mov      r8, qword ptr [rip + 0x12da79]
+00000001800ecd0f mov      rdx, r14
+00000001800ecd12 mov      rcx, rsi
+00000001800ecd15 call     0x1801e3f90
+00000001800ecd1a mov      rbx, rax
+00000001800ecd1d test     rax, rax
+00000001800ecd20 je       0x1800ed586
+00000001800ecd26 mov      rdx, r15
+00000001800ecd29 mov      rcx, rax
+00000001800ecd2c call     0x1801e8da0
+00000001800ecd31 cmp      dword ptr [rbx], 0
+00000001800ecd34 mov      edi, eax
+00000001800ecd36 jl       0x1800ecd4c
+00000001800ecd38 sub      qword ptr [rbx], 1
+00000001800ecd3c jne      0x1800ecd4c
+00000001800ecd3e mov      rcx, rbx
+00000001800ecd41 call     0x18000bd20
+00000001800ecd46 mov      rcx, rbx
+00000001800ecd49 call     qword ptr [rax + 0x30]
+00000001800ecd4c mov      rcx, rsi
+00000001800ecd4f cmp      edi, -1
+00000001800ecd52 je       0x1800ed570
+00000001800ecd58 cmp      edi, 1
+00000001800ecd5b je       0x1800ece15
+00000001800ecd61 call     0x1800016f0
+00000001800ecd66 test     al, al
+00000001800ecd68 je       0x1800ee931
+00000001800ecd6e mov      rcx, r12
+00000001800ecd71 mov      rbx, r14
+00000001800ecd74 call     0x1800174e0
+00000001800ecd79 mov      qword ptr [rbp - 0x20], rax
+00000001800ecd7d mov      r14, rax
+00000001800ecd80 test     rax, rax
+00000001800ecd83 jne      0x1800eccb1
+00000001800ecd89 mov      rcx, rsi
+00000001800ecd8c call     0x1800170e0
+00000001800ecd91 test     al, al
+00000001800ecd93 je       0x1800ee931
+00000001800ecd99 test     r13, r13
+00000001800ecd9c je       0x1800ecdba
+00000001800ecd9e cmp      dword ptr [r13], 0
+00000001800ecda3 jl       0x1800ecdba
+00000001800ecda5 sub      qword ptr [r13], 1
+00000001800ecdaa jne      0x1800ecdba
+00000001800ecdac mov      rcx, r13
+00000001800ecdaf call     0x18000bd20
+00000001800ecdb4 mov      rcx, r13
+00000001800ecdb7 call     qword ptr [rax + 0x30]
+00000001800ecdba cmp      dword ptr [r12], 0
+00000001800ecdbf jl       0x1800ecdd6
+00000001800ecdc1 sub      qword ptr [r12], 1
+00000001800ecdc6 jne      0x1800ecdd6
+00000001800ecdc8 mov      rcx, r12
+00000001800ecdcb call     0x18000bd20
+00000001800ecdd0 mov      rcx, r12
+00000001800ecdd3 call     qword ptr [rax + 0x30]
+00000001800ecdd6 mov      r14, qword ptr [rbp - 0x58]
+00000001800ecdda mov      rcx, rsi
+00000001800ecddd mov      r8, qword ptr [rip + 0x130104] # const[445]='type'
+00000001800ecde4 mov      rdx, r14
+00000001800ecde7 call     0x1801e3f90
+00000001800ecdec mov      rbx, rax
+00000001800ecdef test     rax, rax
+00000001800ecdf2 jne      0x1800ed59f
+00000001800ecdf8 lea      rdx, [rbp + 0x120]
+00000001800ecdff mov      rcx, rsi
+00000001800ece02 call     0x18000bd70
+00000001800ece07 mov      edi, 0x5fc
+00000001800ece0c mov      r13, qword ptr [rbp - 0x70]
+00000001800ece10 jmp      0x1800ef1f3
+00000001800ece15 mov      r8, qword ptr [rip + 0x12f8e4] # const[192]='bbox'
+00000001800ece1c mov      rdx, r14
+00000001800ece1f call     0x1801e3f90
+00000001800ece24 mov      rbx, rax
+00000001800ece27 test     rax, rax
+00000001800ece2a jne      0x1800ece38
+00000001800ece2c lea      rdx, [rbp + 0x120]
+00000001800ece33 mov      rcx, rsi
+00000001800ece36 jmp      0x1800ece6b
+00000001800ece38 mov      rcx, rbx
+00000001800ece3b call     0x1800052d0
+00000001800ece40 cmp      dword ptr [rbx], 0
+00000001800ece43 mov      r14, rax
+00000001800ece46 jl       0x1800ece5c
+00000001800ece48 sub      qword ptr [rbx], 1
+00000001800ece4c jne      0x1800ece5c
+00000001800ece4e mov      rcx, rbx
+00000001800ece51 call     0x18000bd20
+00000001800ece56 mov      rcx, rbx
+00000001800ece59 call     qword ptr [rax + 0x30]
+00000001800ece5c lea      rdx, [rbp + 0x120]
+00000001800ece63 mov      rcx, rsi
+00000001800ece66 test     r14, r14
+00000001800ece69 jne      0x1800ece94
+00000001800ece6b call     0x18000bd70
+00000001800ece70 mov      rbx, qword ptr [rbp + 0x120]
+00000001800ece77 lea      rcx, [rbp + 0x120]
+00000001800ece7e mov      edi, 0x5f1
+00000001800ece83 call     0x180017100
+00000001800ece88 mov      qword ptr [rbp + 0x120], rbx
+00000001800ece8f jmp      0x1800ee945
+00000001800ece94 xor      edi, edi
+00000001800ece96 mov      dword ptr [rsp + 0x20], 4
+00000001800ece9e xor      r9d, r9d
+00000001800ecea1 mov      qword ptr [rbp - 0x38], rdi
+00000001800ecea5 mov      r8, r14
+00000001800ecea8 xor      r13d, r13d
+00000001800eceab xor      r12d, r12d
+00000001800eceae call     0x180017580
+00000001800eceb3 mov      r15, rax
+00000001800eceb6 test     rax, rax
+00000001800eceb9 je       0x1800ecf5e
+00000001800ecebf mov      r9d, 1
+00000001800ecec5 mov      dword ptr [rsp + 0x20], 4
+00000001800ececd mov      r8, r14
+00000001800eced0 lea      rdx, [rbp + 0x120]
+00000001800eced7 mov      rcx, rsi
+00000001800eceda call     0x180017580
+00000001800ecedf mov      rbx, rax
+00000001800ecee2 test     rax, rax
+00000001800ecee5 je       0x1800ecf5e
+00000001800ecee7 mov      r9d, 2
+00000001800eceed mov      dword ptr [rsp + 0x20], 4
+00000001800ecef5 mov      r8, r14
+00000001800ecef8 lea      rdx, [rbp + 0x120]
+00000001800eceff mov      rcx, rsi
+00000001800ecf02 mov      r13, rax
+00000001800ecf05 call     0x180017580
+00000001800ecf0a test     rax, rax
+00000001800ecf0d je       0x1800ecf5e
+00000001800ecf0f mov      r9d, 3
+00000001800ecf15 mov      dword ptr [rsp + 0x20], 4
+00000001800ecf1d mov      r8, r14
+00000001800ecf20 lea      rdx, [rbp + 0x120]
+00000001800ecf27 mov      rcx, rsi
+00000001800ecf2a mov      r12, rax
+00000001800ecf2d call     0x180017580
+00000001800ecf32 test     rax, rax
+00000001800ecf35 je       0x1800ecf5e
+00000001800ecf37 mov      r9d, 4
+00000001800ecf3d mov      qword ptr [rbp - 0x38], rax
+00000001800ecf41 mov      r8, r14
+00000001800ecf44 lea      rdx, [rbp + 0x120]
+00000001800ecf4b mov      rcx, rsi
+00000001800ecf4e mov      rdi, rax
+00000001800ecf51 call     0x1800176a0
+00000001800ecf56 test     al, al
+00000001800ecf58 jne      0x1800ed033
+00000001800ecf5e mov      edi, 0x5f1
+00000001800ecf63 mov      rbx, qword ptr [rbp + 0x120]
+00000001800ecf6a lea      rcx, [rbp + 0x120]
+00000001800ecf71 call     0x180017100
+00000001800ecf76 cmp      dword ptr [r14], 0
+00000001800ecf7a jl       0x1800ecf90
+00000001800ecf7c sub      qword ptr [r14], 1
+00000001800ecf80 jne      0x1800ecf90
+00000001800ecf82 mov      rcx, r14
+00000001800ecf85 call     0x18000bd20
+00000001800ecf8a mov      rcx, r14
+00000001800ecf8d call     qword ptr [rax + 0x30]
+00000001800ecf90 mov      qword ptr [rbp + 0x120], rbx
+00000001800ecf97 lea      rcx, [rbp + 0x120]
+00000001800ecf9e call     0x180017100
+00000001800ecfa3 test     r15, r15
+00000001800ecfa6 je       0x1800ecfc2
+00000001800ecfa8 cmp      dword ptr [r15], 0
+00000001800ecfac jl       0x1800ecfc2
+00000001800ecfae sub      qword ptr [r15], 1
+00000001800ecfb2 jne      0x1800ecfc2
+00000001800ecfb4 mov      rcx, r15
+00000001800ecfb7 call     0x18000bd20
+00000001800ecfbc mov      rcx, r15
+00000001800ecfbf call     qword ptr [rax + 0x30]
+00000001800ecfc2 mov      r14, qword ptr [rbp - 0x38]
+00000001800ecfc6 test     r13, r13
+00000001800ecfc9 je       0x1800ecfe7
+00000001800ecfcb cmp      dword ptr [r13], 0
+00000001800ecfd0 jl       0x1800ecfe7
+00000001800ecfd2 sub      qword ptr [r13], 1
+00000001800ecfd7 jne      0x1800ecfe7
+00000001800ecfd9 mov      rcx, r13
+00000001800ecfdc call     0x18000bd20
+00000001800ecfe1 mov      rcx, r13
+00000001800ecfe4 call     qword ptr [rax + 0x30]
+00000001800ecfe7 test     r12, r12
+00000001800ecfea je       0x1800ed008
+00000001800ecfec cmp      dword ptr [r12], 0
+00000001800ecff1 jl       0x1800ed008
+00000001800ecff3 sub      qword ptr [r12], 1
+00000001800ecff8 jne      0x1800ed008
+00000001800ecffa mov      rcx, r12
+00000001800ecffd call     0x18000bd20
+00000001800ed002 mov      rcx, r12
+00000001800ed005 call     qword ptr [rax + 0x30]
+00000001800ed008 test     r14, r14
+00000001800ed00b je       0x1800ed027
+00000001800ed00d cmp      dword ptr [r14], 0
+00000001800ed011 jl       0x1800ed027
+00000001800ed013 sub      qword ptr [r14], 1
+00000001800ed017 jne      0x1800ed027
+00000001800ed019 mov      rcx, r14
+00000001800ed01c call     0x18000bd20
+00000001800ed021 mov      rcx, r14
+00000001800ed024 call     qword ptr [rax + 0x30]
+00000001800ed027 mov      qword ptr [rbp + 0x120], rbx
+00000001800ed02e jmp      0x1800ee945
+00000001800ed033 cmp      dword ptr [r14], 0
+00000001800ed037 jl       0x1800ed04d
+00000001800ed039 sub      qword ptr [r14], 1
+00000001800ed03d jne      0x1800ed04d
+00000001800ed03f mov      rcx, r14
+00000001800ed042 call     0x18000bd20
+00000001800ed047 mov      rcx, r14
+00000001800ed04a call     qword ptr [rax + 0x30]
+00000001800ed04d mov      ecx, dword ptr [r15]
+00000001800ed050 mov      qword ptr [rbp - 0x10], r15
+00000001800ed054 lea      eax, [rcx + 1]
+00000001800ed057 test     eax, eax
+00000001800ed059 je       0x1800ed060
+00000001800ed05b mov      dword ptr [r15], eax
+00000001800ed05e jmp      0x1800ed062
+00000001800ed060 mov      eax, ecx
+00000001800ed062 test     eax, eax
+00000001800ed064 js       0x1800ed07a
+00000001800ed066 sub      qword ptr [r15], 1
+00000001800ed06a jne      0x1800ed07a
+00000001800ed06c mov      rcx, r15
+00000001800ed06f call     0x18000bd20
+00000001800ed074 mov      rcx, r15
+00000001800ed077 call     qword ptr [rax + 0x30]
+00000001800ed07a mov      ecx, dword ptr [rbx]
+00000001800ed07c mov      qword ptr [rbp - 8], r13
+00000001800ed080 lea      eax, [rcx + 1]
+00000001800ed083 test     eax, eax
+00000001800ed085 je       0x1800ed08b
+00000001800ed087 mov      dword ptr [rbx], eax
+00000001800ed089 jmp      0x1800ed08d
+00000001800ed08b mov      eax, ecx
+00000001800ed08d test     eax, eax
+00000001800ed08f js       0x1800ed0a5
+00000001800ed091 sub      qword ptr [rbx], 1
+00000001800ed095 jne      0x1800ed0a5
+00000001800ed097 mov      rcx, r13
+00000001800ed09a call     0x18000bd20
+00000001800ed09f mov      rcx, r13
+00000001800ed0a2 call     qword ptr [rax + 0x30]
+00000001800ed0a5 mov      ecx, dword ptr [r12]
+00000001800ed0a9 mov      qword ptr [rbp], r12
+00000001800ed0ad lea      eax, [rcx + 1]
+00000001800ed0b0 test     eax, eax
+00000001800ed0b2 je       0x1800ed0ba
+00000001800ed0b4 mov      dword ptr [r12], eax
+00000001800ed0b8 jmp      0x1800ed0bc
+00000001800ed0ba mov      eax, ecx
+00000001800ed0bc test     eax, eax
+00000001800ed0be js       0x1800ed0d5
+00000001800ed0c0 sub      qword ptr [r12], 1
+00000001800ed0c5 jne      0x1800ed0d5
+00000001800ed0c7 mov      rcx, r12
+00000001800ed0ca call     0x18000bd20
+00000001800ed0cf mov      rcx, r12
+00000001800ed0d2 call     qword ptr [rax + 0x30]
+00000001800ed0d5 mov      ecx, dword ptr [rdi]
+00000001800ed0d7 mov      qword ptr [rbp - 0x68], rdi
+00000001800ed0db lea      eax, [rcx + 1]
+00000001800ed0de test     eax, eax
+00000001800ed0e0 je       0x1800ed0e6
+00000001800ed0e2 mov      dword ptr [rdi], eax
+00000001800ed0e4 jmp      0x1800ed0e8
+00000001800ed0e6 mov      eax, ecx
+00000001800ed0e8 test     eax, eax
+00000001800ed0ea js       0x1800ed100
+00000001800ed0ec sub      qword ptr [rdi], 1
+00000001800ed0f0 jne      0x1800ed100
+00000001800ed0f2 mov      rcx, rdi
+00000001800ed0f5 call     0x18000bd20
+00000001800ed0fa mov      rcx, rdi
+00000001800ed0fd call     qword ptr [rax + 0x30]
+00000001800ed100 mov      rdx, r12
+00000001800ed103 mov      rcx, r15
+00000001800ed106 call     0x1801e6000
+00000001800ed10b mov      rbx, rax
+00000001800ed10e test     rax, rax
+00000001800ed111 jne      0x1800ed12c
+00000001800ed113 lea      rdx, [rbp + 0x120]
+00000001800ed11a mov      rcx, rsi
+00000001800ed11d call     0x18000bd70
+00000001800ed122 mov      edi, 0x5f2
+00000001800ed127 jmp      0x1800ee945
+00000001800ed12c mov      rdx, qword ptr [rip + 0x12f685] # const[215]=2
+00000001800ed133 mov      rcx, rbx
+00000001800ed136 call     0x1801e7840
+00000001800ed13b cmp      dword ptr [rbx], 0
+00000001800ed13e mov      qword ptr [rbp - 0x50], rax
+00000001800ed142 jl       0x1800ed15c
+00000001800ed144 sub      qword ptr [rbx], 1
+00000001800ed148 jne      0x1800ed15c
+00000001800ed14a mov      rcx, rbx
+00000001800ed14d call     0x18000bd20
+00000001800ed152 mov      rcx, rbx
+00000001800ed155 call     qword ptr [rax + 0x30]
+00000001800ed158 mov      rax, qword ptr [rbp - 0x50]
+00000001800ed15c test     rax, rax
+00000001800ed15f je       0x1800ed113
+00000001800ed161 mov      rdx, rdi
+00000001800ed164 mov      qword ptr [rbp + 8], rax
+00000001800ed168 mov      rcx, r13
+00000001800ed16b call     0x1801e6000
+00000001800ed170 mov      rbx, rax
+00000001800ed173 test     rax, rax
+00000001800ed176 jne      0x1800ed191
+00000001800ed178 lea      rdx, [rbp + 0x120]
+00000001800ed17f mov      rcx, rsi
+00000001800ed182 call     0x18000bd70
+00000001800ed187 mov      edi, 0x5f3
+00000001800ed18c jmp      0x1800ee945
+00000001800ed191 mov      rdx, qword ptr [rip + 0x12f620] # const[215]=2
+00000001800ed198 mov      rcx, rbx
+00000001800ed19b call     0x1801e7840
+00000001800ed1a0 cmp      dword ptr [rbx], 0
+00000001800ed1a3 mov      r12, rax
+00000001800ed1a6 jl       0x1800ed1bc
+00000001800ed1a8 sub      qword ptr [rbx], 1
+00000001800ed1ac jne      0x1800ed1bc
+00000001800ed1ae mov      rcx, rbx
+00000001800ed1b1 call     0x18000bd20
+00000001800ed1b6 mov      rcx, rbx
+00000001800ed1b9 call     qword ptr [rax + 0x30]
+00000001800ed1bc mov      rcx, rsi
+00000001800ed1bf test     r12, r12
+00000001800ed1c2 jne      0x1800ed1da
+00000001800ed1c4 lea      rdx, [rbp + 0x120]
+00000001800ed1cb call     0x18000bd70
+00000001800ed1d0 mov      edi, 0x5f3
+00000001800ed1d5 jmp      0x1800ee945
+00000001800ed1da mov      qword ptr [rbp + 0x10], r12
+00000001800ed1de call     0x1800197e0
+00000001800ed1e3 mov      rcx, rsi
+00000001800ed1e6 test     rax, rax
+00000001800ed1e9 jne      0x1800ed208
+00000001800ed1eb mov      r8, qword ptr [rip + 0x12f25e] # const[106]='logger'
+00000001800ed1f2 lea      rdx, [rbp + 0x120]
+00000001800ed1f9 call     0x1801dab50
+00000001800ed1fe mov      edi, 0x5f4
+00000001800ed203 jmp      0x1800ee945
+00000001800ed208 mov      r8, qword ptr [rip + 0x12f249] # const[107]='info'
+00000001800ed20f mov      rdx, rax
+00000001800ed212 call     0x1801e3f90
+00000001800ed217 mov      r14, rax
+00000001800ed21a mov      rcx, rsi
+00000001800ed21d test     rax, rax
+00000001800ed220 jne      0x1800ed238
+00000001800ed222 lea      rdx, [rbp + 0x120]
+00000001800ed229 call     0x18000bd70
+00000001800ed22e mov      edi, 0x5f4
+00000001800ed233 jmp      0x1800ee945
+00000001800ed238 mov      rdi, qword ptr [rip + 0x1300b1] # const[574]='         → mapped '
+00000001800ed23f mov      edx, 9
+00000001800ed244 call     0x1801dbd60
+00000001800ed249 mov      ecx, dword ptr [rdi]
+00000001800ed24b mov      rbx, rax
+00000001800ed24e add      ecx, 1
+00000001800ed251 je       0x1800ed255
+00000001800ed253 mov      dword ptr [rdi], ecx
+00000001800ed255 mov      r8, rdi
+00000001800ed258 xor      edx, edx
+00000001800ed25a mov      rcx, rbx
+00000001800ed25d call     0x18000bd60
+00000001800ed262 mov      r8, qword ptr [rip + 0x12fc7f] # const[445]='type'
+00000001800ed269 mov      rcx, rsi
+00000001800ed26c mov      rdx, qword ptr [rbp - 0x58]
+00000001800ed270 call     0x1801e3f90
+00000001800ed275 mov      rdi, rax
+00000001800ed278 mov      rcx, rsi
+00000001800ed27b test     rax, rax
+00000001800ed27e je       0x1800ed396
+00000001800ed284 mov      r8, qword ptr [rip + 0x12d3dd]
+00000001800ed28b mov      rdx, rax
+00000001800ed28e call     0x1801dc7f0
+00000001800ed293 cmp      dword ptr [rdi], 0
+00000001800ed296 mov      r15, rax
+00000001800ed299 jl       0x1800ed2af
+00000001800ed29b sub      qword ptr [rdi], 1
+00000001800ed29f jne      0x1800ed2af
+00000001800ed2a1 mov      rcx, rdi
+00000001800ed2a4 call     0x18000bd20
+00000001800ed2a9 mov      rcx, rdi
+00000001800ed2ac call     qword ptr [rax + 0x30]
+00000001800ed2af test     r15, r15
+00000001800ed2b2 je       0x1800ed393
+00000001800ed2b8 mov      r8, r15
+00000001800ed2bb mov      edx, 1
+00000001800ed2c0 mov      rcx, rbx
+00000001800ed2c3 call     0x18000bd60
+00000001800ed2c8 mov      r8, qword ptr [rip + 0x130059] # const[581]=' → '
+00000001800ed2cf mov      eax, dword ptr [r8]
+00000001800ed2d2 add      eax, 1
+00000001800ed2d5 je       0x1800ed2da
+00000001800ed2d7 mov      dword ptr [r8], eax
+00000001800ed2da mov      edx, 2
+00000001800ed2df mov      rcx, rbx
+00000001800ed2e2 call     0x18000bd60
+00000001800ed2e7 mov      r8, qword ptr [rip + 0x12d37a]
+00000001800ed2ee mov      rcx, rsi
+00000001800ed2f1 mov      rdx, qword ptr [rbp - 0x30]
+00000001800ed2f5 call     0x1801dc7f0
+00000001800ed2fa test     rax, rax
+00000001800ed2fd je       0x1800ed393
+00000001800ed303 mov      r8, rax
+00000001800ed306 mov      edx, 3
+00000001800ed30b mov      rcx, rbx
+00000001800ed30e call     0x18000bd60
+00000001800ed313 mov      r8, qword ptr [rip + 0x12fe5e] # const[527]=' at ('
+00000001800ed31a mov      eax, dword ptr [r8]
+00000001800ed31d add      eax, 1
+00000001800ed320 je       0x1800ed325
+00000001800ed322 mov      dword ptr [r8], eax
+00000001800ed325 mov      edx, 4
+00000001800ed32a mov      rcx, rbx
+00000001800ed32d call     0x18000bd60
+00000001800ed332 mov      r13, qword ptr [rbp - 0x50]
+00000001800ed336 mov      rcx, rsi
+00000001800ed339 mov      r8, qword ptr [rip + 0x12f3e8] # const[197]='.3f'
+00000001800ed340 mov      rdx, r13
+00000001800ed343 call     0x1801dc7f0
+00000001800ed348 test     rax, rax
+00000001800ed34b je       0x1800ed393
+00000001800ed34d mov      r8, rax
+00000001800ed350 mov      edx, 5
+00000001800ed355 mov      rcx, rbx
+00000001800ed358 call     0x18000bd60
+00000001800ed35d mov      r8, qword ptr [rip + 0x12f70c] # const[302]=', '
+00000001800ed364 mov      eax, dword ptr [r8]
+00000001800ed367 add      eax, 1
+00000001800ed36a je       0x1800ed36f
+00000001800ed36c mov      dword ptr [r8], eax
+00000001800ed36f mov      edx, 6
+00000001800ed374 mov      rcx, rbx
+00000001800ed377 call     0x18000bd60
+00000001800ed37c mov      r8, qword ptr [rip + 0x12f3a5] # const[197]='.3f'
+00000001800ed383 mov      rdx, r12
+00000001800ed386 mov      rcx, rsi
+00000001800ed389 call     0x1801dc7f0
+00000001800ed38e test     rax, rax
+00000001800ed391 jne      0x1800ed3e7
+00000001800ed393 mov      rcx, rsi
+00000001800ed396 mov      edi, 0x5f4
+00000001800ed39b lea      rdx, [rbp + 0x120]
+00000001800ed3a2 call     0x18000bd70
+00000001800ed3a7 cmp      dword ptr [r14], 0
+00000001800ed3ab jl       0x1800ed3c1
+00000001800ed3ad sub      qword ptr [r14], 1
+00000001800ed3b1 jne      0x1800ed3c1
+00000001800ed3b3 mov      rcx, r14
+00000001800ed3b6 call     0x18000bd20
+00000001800ed3bb mov      rcx, r14
+00000001800ed3be call     qword ptr [rax + 0x30]
+00000001800ed3c1 cmp      dword ptr [rbx], 0
+00000001800ed3c4 jl       0x1800ee945
+00000001800ed3ca sub      qword ptr [rbx], 1
+00000001800ed3ce jne      0x1800ee945
+00000001800ed3d4 mov      rcx, rbx
+00000001800ed3d7 call     0x18000bd20
+00000001800ed3dc mov      rcx, rbx
+00000001800ed3df call     qword ptr [rax + 0x30]
+00000001800ed3e2 jmp      0x1800ee945
+00000001800ed3e7 mov      r8, rax
+00000001800ed3ea mov      edx, 7
+00000001800ed3ef mov      rcx, rbx
+00000001800ed3f2 call     0x18000bd60
+00000001800ed3f7 mov      r8, qword ptr [rip + 0x12ed62] # const[12]=')'
+00000001800ed3fe mov      eax, dword ptr [r8]
+00000001800ed401 add      eax, 1
+00000001800ed404 je       0x1800ed409
+00000001800ed406 mov      dword ptr [r8], eax
+00000001800ed409 mov      edx, 8
+00000001800ed40e mov      rcx, rbx
+00000001800ed411 call     0x18000bd60
+00000001800ed416 mov      rcx, qword ptr [rip + 0x12d24b]
+00000001800ed41d mov      rdx, rbx
+00000001800ed420 call     qword ptr [rip + 0x107302]
+00000001800ed426 cmp      dword ptr [rbx], 0
+00000001800ed429 mov      r15, rax
+00000001800ed42c jl       0x1800ed442
+00000001800ed42e sub      qword ptr [rbx], 1
+00000001800ed432 jne      0x1800ed442
+00000001800ed434 mov      rcx, rbx
+00000001800ed437 call     0x18000bd20
+00000001800ed43c mov      rcx, rbx
+00000001800ed43f call     qword ptr [rax + 0x30]
+00000001800ed442 mov      rax, qword ptr [rbp - 0x70]
+00000001800ed446 mov      edi, 0x5f4
+00000001800ed44b mov      r8, r15
+00000001800ed44e mov      rdx, r14
+00000001800ed451 mov      rcx, rsi
+00000001800ed454 mov      dword ptr [rax + 0x28], edi
+00000001800ed457 call     0x1801ddc60
+00000001800ed45c cmp      dword ptr [r14], 0
+00000001800ed460 mov      rbx, rax
+00000001800ed463 jl       0x1800ed479
+00000001800ed465 sub      qword ptr [r14], 1
+00000001800ed469 jne      0x1800ed479
+00000001800ed46b mov      rcx, r14
+00000001800ed46e call     0x18000bd20
+00000001800ed473 mov      rcx, r14
+00000001800ed476 call     qword ptr [rax + 0x30]
+00000001800ed479 cmp      dword ptr [r15], 0
+00000001800ed47d jl       0x1800ed493
+00000001800ed47f sub      qword ptr [r15], 1
+00000001800ed483 jne      0x1800ed493
+00000001800ed485 mov      rcx, r15
+00000001800ed488 call     0x18000bd20
+00000001800ed48d mov      rcx, r15
+00000001800ed490 call     qword ptr [rax + 0x30]
+00000001800ed493 test     rbx, rbx
+00000001800ed496 jne      0x1800ed4ac
+00000001800ed498 lea      rdx, [rbp + 0x120]
+00000001800ed49f mov      rcx, rsi
+00000001800ed4a2 call     0x18000bd70
+00000001800ed4a7 jmp      0x1800ee945
+00000001800ed4ac cmp      dword ptr [rbx], 0
+00000001800ed4af jl       0x1800ed4c5
+00000001800ed4b1 sub      qword ptr [rbx], 1
+00000001800ed4b5 jne      0x1800ed4c5
+00000001800ed4b7 mov      rcx, rbx
+00000001800ed4ba call     0x18000bd20
+00000001800ed4bf mov      rcx, rbx
+00000001800ed4c2 call     qword ptr [rax + 0x30]
+00000001800ed4c5 mov      rcx, rsi
+00000001800ed4c8 call     0x180018200
+00000001800ed4cd mov      rdx, rax
+00000001800ed4d0 mov      rcx, rsi
+00000001800ed4d3 test     rax, rax
+00000001800ed4d6 jne      0x1800ed4f5
+00000001800ed4d8 mov      r8, qword ptr [rip + 0x12fe21] # const[576]='Action'
+00000001800ed4df lea      rdx, [rbp + 0x120]
+00000001800ed4e6 call     0x1801dab50
+00000001800ed4eb mov      edi, 0x5f5
+00000001800ed4f0 jmp      0x1800ee945
+00000001800ed4f5 mov      rax, qword ptr [rbp - 0x70]
+00000001800ed4f9 lea      r9, [rbp + 0x88]
+00000001800ed500 mov      edi, 0x5f5
+00000001800ed505 mov      dword ptr [rax + 0x28], edi
+00000001800ed508 mov      rax, qword ptr [rip + 0x12fe01] # const[578]=('T', ['x', 'y'])
+00000001800ed50f mov      r8, qword ptr [rip + 0x12fe1a] # const[582]=('T', ['tap'])
+00000001800ed516 mov      qword ptr [rsp + 0x20], rax
+00000001800ed51b mov      qword ptr [rbp + 0x88], r13
+00000001800ed522 mov      qword ptr [rbp + 0x90], r12
+00000001800ed529 call     0x1801e2fd0
+00000001800ed52e mov      rbx, rax
+00000001800ed531 test     rax, rax
+00000001800ed534 jne      0x1800ed54a
+00000001800ed536 lea      rdx, [rbp + 0x120]
+00000001800ed53d mov      rcx, rsi
+00000001800ed540 call     0x18000bd70
+00000001800ed545 jmp      0x1800ee945
+00000001800ed54a mov      rdi, qword ptr [rbp - 0x20]
+00000001800ed54e cmp      dword ptr [rdi], 0
+00000001800ed551 jl       0x1800ed567
+00000001800ed553 sub      qword ptr [rdi], 1
+00000001800ed557 jne      0x1800ed567
+00000001800ed559 mov      rcx, rdi
+00000001800ed55c call     0x18000bd20
+00000001800ed561 mov      rcx, rdi
+00000001800ed564 call     qword ptr [rax + 0x30]
+00000001800ed567 mov      r14, qword ptr [rbp - 0x40]
+00000001800ed56b jmp      0x1800ec62d
+00000001800ed570 lea      rdx, [rbp + 0x120]
+00000001800ed577 call     0x18000bd70
+00000001800ed57c mov      edi, 0x5f0
+00000001800ed581 jmp      0x1800ee945
+00000001800ed586 lea      rdx, [rbp + 0x120]
+00000001800ed58d mov      rcx, rsi
+00000001800ed590 call     0x18000bd70
+00000001800ed595 mov      edi, 0x5f0
+00000001800ed59a jmp      0x1800ee945
+00000001800ed59f mov      rcx, qword ptr [rip + 0x12fa62] # const[481]=('T', ['hu', 'zimo'])
+00000001800ed5a6 mov      rdx, rbx
+00000001800ed5a9 call     qword ptr [rip + 0x1071a1]
+00000001800ed5af cmp      dword ptr [rbx], 0
+00000001800ed5b2 mov      edi, eax
+00000001800ed5b4 jl       0x1800ed5ca
+00000001800ed5b6 sub      qword ptr [rbx], 1
+00000001800ed5ba jne      0x1800ed5ca
+00000001800ed5bc mov      rcx, rbx
+00000001800ed5bf call     0x18000bd20
+00000001800ed5c4 mov      rcx, rbx
+00000001800ed5c7 call     qword ptr [rax + 0x30]
+00000001800ed5ca cmp      edi, -1
+00000001800ed5cd je       0x1800ecdf8
+00000001800ed5d3 cmp      edi, 1
+00000001800ed5d6 jne      0x1800ed7b5
+00000001800ed5dc mov      r8, qword ptr [rip + 0x12f0bd] # const[180]='buttons'
+00000001800ed5e3 mov      rcx, rsi
+00000001800ed5e6 mov      rdx, qword ptr [rbp - 0x18]
+00000001800ed5ea call     0x1801e3f90
+00000001800ed5ef mov      rbx, rax
+00000001800ed5f2 mov      rcx, rsi
+00000001800ed5f5 test     rax, rax
+00000001800ed5f8 jne      0x1800ed614
+00000001800ed5fa lea      rdx, [rbp + 0x120]
+00000001800ed601 call     0x18000bd70
+00000001800ed606 mov      r13, qword ptr [rbp - 0x70]
+00000001800ed60a mov      edi, 0x5fd
+00000001800ed60f jmp      0x1800ef1f3
+00000001800ed614 mov      rdx, rbx
+00000001800ed617 call     0x1800051b0
+00000001800ed61c cmp      dword ptr [rbx], 0
+00000001800ed61f mov      r12, rax
+00000001800ed622 mov      qword ptr [rbp - 0x40], rax
+00000001800ed626 jl       0x1800ed63c
+00000001800ed628 sub      qword ptr [rbx], 1
+00000001800ed62c jne      0x1800ed63c
+00000001800ed62e mov      rcx, rbx
+00000001800ed631 call     0x18000bd20
+00000001800ed636 mov      rcx, rbx
+00000001800ed639 call     qword ptr [rax + 0x30]
+00000001800ed63c test     r12, r12
+00000001800ed63f jne      0x1800ed65e
+00000001800ed641 lea      rdx, [rbp + 0x120]
+00000001800ed648 mov      rcx, rsi
+00000001800ed64b call     0x18000bd70
+00000001800ed650 mov      r13, qword ptr [rbp - 0x70]
+00000001800ed654 mov      edi, 0x5fd
+00000001800ed659 jmp      0x1800ef1f3
+00000001800ed65e xor      r15d, r15d
+00000001800ed661 mov      rcx, r12
+00000001800ed664 mov      qword ptr [rbp - 0x50], r15
+00000001800ed668 call     0x1800174e0
+00000001800ed66d mov      qword ptr [rbp - 0x30], rax
+00000001800ed671 mov      r14, rax
+00000001800ed674 test     rax, rax
+00000001800ed677 je       0x1800ed766
+00000001800ed67d nop      dword ptr [rax]
+00000001800ed680 mov      rdi, r15
+00000001800ed683 mov      qword ptr [rbp - 0x50], r14
+00000001800ed687 mov      rax, r15
+00000001800ed68a mov      rbx, r13
+00000001800ed68d mov      r15, r14
+00000001800ed690 test     rdi, rdi
+00000001800ed693 je       0x1800ed6ae
+00000001800ed695 cmp      dword ptr [rax], 0
+00000001800ed698 jl       0x1800ed6ae
+00000001800ed69a sub      qword ptr [rax], 1
+00000001800ed69e jne      0x1800ed6ae
+00000001800ed6a0 mov      rcx, rdi
+00000001800ed6a3 call     0x18000bd20
+00000001800ed6a8 mov      rcx, rdi
+00000001800ed6ab call     qword ptr [rax + 0x30]
+00000001800ed6ae mov      eax, dword ptr [r14]
+00000001800ed6b1 mov      rdi, r13
+00000001800ed6b4 mov      qword ptr [rbp + 0x128], r14
+00000001800ed6bb mov      r13, r14
+00000001800ed6be add      eax, 1
+00000001800ed6c1 je       0x1800ed6c6
+00000001800ed6c3 mov      dword ptr [r14], eax
+00000001800ed6c6 test     rdi, rdi
+00000001800ed6c9 je       0x1800ed6e4
+00000001800ed6cb cmp      dword ptr [rbx], 0
+00000001800ed6ce jl       0x1800ed6e4
+00000001800ed6d0 sub      qword ptr [rbx], 1
+00000001800ed6d4 jne      0x1800ed6e4
+00000001800ed6d6 mov      rcx, rdi
+00000001800ed6d9 call     0x18000bd20
+00000001800ed6de mov      rcx, rdi
+00000001800ed6e1 call     qword ptr [rax + 0x30]
+00000001800ed6e4 mov      r8, qword ptr [rip + 0x12d09d]
+00000001800ed6eb mov      rdx, r14
+00000001800ed6ee mov      rcx, rsi
+00000001800ed6f1 call     0x1801e3f90
+00000001800ed6f6 mov      rbx, rax
+00000001800ed6f9 test     rax, rax
+00000001800ed6fc je       0x1800edeff
+00000001800ed702 mov      rdx, qword ptr [rip + 0x12fc2f] # const[583]='btn_tang'
+00000001800ed709 mov      rcx, rax
+00000001800ed70c call     0x1801e9140
+00000001800ed711 cmp      dword ptr [rbx], 0
+00000001800ed714 mov      edi, eax
+00000001800ed716 jl       0x1800ed72c
+00000001800ed718 sub      qword ptr [rbx], 1
+00000001800ed71c jne      0x1800ed72c
+00000001800ed71e mov      rcx, rbx
+00000001800ed721 call     0x18000bd20
+00000001800ed726 mov      rcx, rbx
+00000001800ed729 call     qword ptr [rax + 0x30]
+00000001800ed72c mov      rcx, rsi
+00000001800ed72f cmp      edi, -1
+00000001800ed732 je       0x1800edeec
+00000001800ed738 cmp      edi, 1
+00000001800ed73b je       0x1800ed7f0
+00000001800ed741 call     0x1800016f0
+00000001800ed746 test     al, al
+00000001800ed748 je       0x1800edf15
+00000001800ed74e mov      rcx, r12
+00000001800ed751 call     0x1800174e0
+00000001800ed756 mov      qword ptr [rbp - 0x30], rax
+00000001800ed75a mov      r14, rax
+00000001800ed75d test     rax, rax
+00000001800ed760 jne      0x1800ed680
+00000001800ed766 mov      rcx, rsi
+00000001800ed769 call     0x1800170e0
+00000001800ed76e test     al, al
+00000001800ed770 je       0x1800edf15
+00000001800ed776 test     r15, r15
+00000001800ed779 je       0x1800ed795
+00000001800ed77b cmp      dword ptr [r15], 0
+00000001800ed77f jl       0x1800ed795
+00000001800ed781 sub      qword ptr [r15], 1
+00000001800ed785 jne      0x1800ed795
+00000001800ed787 mov      rcx, r15
+00000001800ed78a call     0x18000bd20
+00000001800ed78f mov      rcx, r15
+00000001800ed792 call     qword ptr [rax + 0x30]
+00000001800ed795 cmp      dword ptr [r12], 0
+00000001800ed79a jl       0x1800ed7b1
+00000001800ed79c sub      qword ptr [r12], 1
+00000001800ed7a1 jne      0x1800ed7b1
+00000001800ed7a3 mov      rcx, r12
+00000001800ed7a6 call     0x18000bd20
+00000001800ed7ab mov      rcx, r12
+00000001800ed7ae call     qword ptr [rax + 0x30]
+00000001800ed7b1 mov      r14, qword ptr [rbp - 0x58]
+00000001800ed7b5 mov      r8, qword ptr [rip + 0x12f72c] # const[445]='type'
+00000001800ed7bc mov      rdx, r14
+00000001800ed7bf mov      rcx, rsi
+00000001800ed7c2 call     0x1801e3f90
+00000001800ed7c7 mov      rbx, rax
+00000001800ed7ca test     rax, rax
+00000001800ed7cd jne      0x1800edf8d
+00000001800ed7d3 lea      rdx, [rbp + 0x120]
+00000001800ed7da mov      rcx, rsi
+00000001800ed7dd call     0x18000bd70
+00000001800ed7e2 mov      r13, qword ptr [rbp - 0x70]
+00000001800ed7e6 mov      edi, 0x609
+00000001800ed7eb jmp      0x1800ef1f3
+00000001800ed7f0 mov      r8, qword ptr [rip + 0x12ef09] # const[192]='bbox'
+00000001800ed7f7 mov      rdx, r14
+00000001800ed7fa call     0x1801e3f90
+00000001800ed7ff mov      rbx, rax
+00000001800ed802 test     rax, rax
+00000001800ed805 jne      0x1800ed813
+00000001800ed807 lea      rdx, [rbp + 0x120]
+00000001800ed80e mov      rcx, rsi
+00000001800ed811 jmp      0x1800ed846
+00000001800ed813 mov      rcx, rbx
+00000001800ed816 call     0x1800052d0
+00000001800ed81b cmp      dword ptr [rbx], 0
+00000001800ed81e mov      r14, rax
+00000001800ed821 jl       0x1800ed837
+00000001800ed823 sub      qword ptr [rbx], 1
+00000001800ed827 jne      0x1800ed837
+00000001800ed829 mov      rcx, rbx
+00000001800ed82c call     0x18000bd20
+00000001800ed831 mov      rcx, rbx
+00000001800ed834 call     qword ptr [rax + 0x30]
+00000001800ed837 lea      rdx, [rbp + 0x120]
+00000001800ed83e mov      rcx, rsi
+00000001800ed841 test     r14, r14
+00000001800ed844 jne      0x1800ed86f
+00000001800ed846 call     0x18000bd70
+00000001800ed84b mov      rbx, qword ptr [rbp + 0x120]
+00000001800ed852 lea      rcx, [rbp + 0x120]
+00000001800ed859 mov      edi, 0x5ff
+00000001800ed85e call     0x180017100
+00000001800ed863 mov      qword ptr [rbp + 0x120], rbx
+00000001800ed86a jmp      0x1800edf29
+00000001800ed86f xor      edi, edi
+00000001800ed871 mov      dword ptr [rsp + 0x20], 4
+00000001800ed879 xor      r9d, r9d
+00000001800ed87c mov      qword ptr [rbp - 0x38], rdi
+00000001800ed880 mov      r8, r14
+00000001800ed883 xor      r13d, r13d
+00000001800ed886 xor      r12d, r12d
+00000001800ed889 call     0x180017580
+00000001800ed88e mov      r15, rax
+00000001800ed891 test     rax, rax
+00000001800ed894 je       0x1800ed939
+00000001800ed89a mov      r9d, 1
+00000001800ed8a0 mov      dword ptr [rsp + 0x20], 4
+00000001800ed8a8 mov      r8, r14
+00000001800ed8ab lea      rdx, [rbp + 0x120]
+00000001800ed8b2 mov      rcx, rsi
+00000001800ed8b5 call     0x180017580
+00000001800ed8ba mov      rbx, rax
+00000001800ed8bd test     rax, rax
+00000001800ed8c0 je       0x1800ed939
+00000001800ed8c2 mov      r9d, 2
+00000001800ed8c8 mov      dword ptr [rsp + 0x20], 4
+00000001800ed8d0 mov      r8, r14
+00000001800ed8d3 lea      rdx, [rbp + 0x120]
+00000001800ed8da mov      rcx, rsi
+00000001800ed8dd mov      r13, rax
+00000001800ed8e0 call     0x180017580
+00000001800ed8e5 test     rax, rax
+00000001800ed8e8 je       0x1800ed939
+00000001800ed8ea mov      r9d, 3
+00000001800ed8f0 mov      dword ptr [rsp + 0x20], 4
+00000001800ed8f8 mov      r8, r14
+00000001800ed8fb lea      rdx, [rbp + 0x120]
+00000001800ed902 mov      rcx, rsi
+00000001800ed905 mov      r12, rax
+00000001800ed908 call     0x180017580
+00000001800ed90d test     rax, rax
+00000001800ed910 je       0x1800ed939
+00000001800ed912 mov      r9d, 4
+00000001800ed918 mov      qword ptr [rbp - 0x38], rax
+00000001800ed91c mov      r8, r14
+00000001800ed91f lea      rdx, [rbp + 0x120]
+00000001800ed926 mov      rcx, rsi
+00000001800ed929 mov      rdi, rax
+00000001800ed92c call     0x1800176a0
+00000001800ed931 test     al, al
+00000001800ed933 jne      0x1800eda0e
+00000001800ed939 mov      edi, 0x5ff
+00000001800ed93e mov      rbx, qword ptr [rbp + 0x120]
+00000001800ed945 lea      rcx, [rbp + 0x120]
+00000001800ed94c call     0x180017100
+00000001800ed951 cmp      dword ptr [r14], 0
+00000001800ed955 jl       0x1800ed96b
+00000001800ed957 sub      qword ptr [r14], 1
+00000001800ed95b jne      0x1800ed96b
+00000001800ed95d mov      rcx, r14
+00000001800ed960 call     0x18000bd20
+00000001800ed965 mov      rcx, r14
+00000001800ed968 call     qword ptr [rax + 0x30]
+00000001800ed96b mov      qword ptr [rbp + 0x120], rbx
+00000001800ed972 lea      rcx, [rbp + 0x120]
+00000001800ed979 call     0x180017100
+00000001800ed97e test     r15, r15
+00000001800ed981 je       0x1800ed99d
+00000001800ed983 cmp      dword ptr [r15], 0
+00000001800ed987 jl       0x1800ed99d
+00000001800ed989 sub      qword ptr [r15], 1
+00000001800ed98d jne      0x1800ed99d
+00000001800ed98f mov      rcx, r15
+00000001800ed992 call     0x18000bd20
+00000001800ed997 mov      rcx, r15
+00000001800ed99a call     qword ptr [rax + 0x30]
+00000001800ed99d mov      r14, qword ptr [rbp - 0x38]
+00000001800ed9a1 test     r13, r13
+00000001800ed9a4 je       0x1800ed9c2
+00000001800ed9a6 cmp      dword ptr [r13], 0
+00000001800ed9ab jl       0x1800ed9c2
+00000001800ed9ad sub      qword ptr [r13], 1
+00000001800ed9b2 jne      0x1800ed9c2
+00000001800ed9b4 mov      rcx, r13
+00000001800ed9b7 call     0x18000bd20
+00000001800ed9bc mov      rcx, r13
+00000001800ed9bf call     qword ptr [rax + 0x30]
+00000001800ed9c2 test     r12, r12
+00000001800ed9c5 je       0x1800ed9e3
+00000001800ed9c7 cmp      dword ptr [r12], 0
+00000001800ed9cc jl       0x1800ed9e3
+00000001800ed9ce sub      qword ptr [r12], 1
+00000001800ed9d3 jne      0x1800ed9e3
+00000001800ed9d5 mov      rcx, r12
+00000001800ed9d8 call     0x18000bd20
+00000001800ed9dd mov      rcx, r12
+00000001800ed9e0 call     qword ptr [rax + 0x30]
+00000001800ed9e3 test     r14, r14
+00000001800ed9e6 je       0x1800eda02
+00000001800ed9e8 cmp      dword ptr [r14], 0
+00000001800ed9ec jl       0x1800eda02
+00000001800ed9ee sub      qword ptr [r14], 1
+00000001800ed9f2 jne      0x1800eda02
+00000001800ed9f4 mov      rcx, r14
+00000001800ed9f7 call     0x18000bd20
+00000001800ed9fc mov      rcx, r14
+00000001800ed9ff call     qword ptr [rax + 0x30]
+00000001800eda02 mov      qword ptr [rbp + 0x120], rbx
+00000001800eda09 jmp      0x1800edf29
+00000001800eda0e cmp      dword ptr [r14], 0
+00000001800eda12 jl       0x1800eda28
+00000001800eda14 sub      qword ptr [r14], 1
+00000001800eda18 jne      0x1800eda28
+00000001800eda1a mov      rcx, r14
+00000001800eda1d call     0x18000bd20
+00000001800eda22 mov      rcx, r14
+00000001800eda25 call     qword ptr [rax + 0x30]
+00000001800eda28 mov      ecx, dword ptr [r15]
+00000001800eda2b mov      qword ptr [rbp - 0x10], r15
+00000001800eda2f lea      eax, [rcx + 1]
+00000001800eda32 test     eax, eax
+00000001800eda34 je       0x1800eda3b
+00000001800eda36 mov      dword ptr [r15], eax
+00000001800eda39 jmp      0x1800eda3d
+00000001800eda3b mov      eax, ecx
+00000001800eda3d test     eax, eax
+00000001800eda3f js       0x1800eda55
+00000001800eda41 sub      qword ptr [r15], 1
+00000001800eda45 jne      0x1800eda55
+00000001800eda47 mov      rcx, r15
+00000001800eda4a call     0x18000bd20
+00000001800eda4f mov      rcx, r15
+00000001800eda52 call     qword ptr [rax + 0x30]
+00000001800eda55 mov      ecx, dword ptr [rbx]
+00000001800eda57 mov      qword ptr [rbp - 8], r13
+00000001800eda5b lea      eax, [rcx + 1]
+00000001800eda5e test     eax, eax
+00000001800eda60 je       0x1800eda66
+00000001800eda62 mov      dword ptr [rbx], eax
+00000001800eda64 jmp      0x1800eda68
+00000001800eda66 mov      eax, ecx
+00000001800eda68 test     eax, eax
+00000001800eda6a js       0x1800eda80
+00000001800eda6c sub      qword ptr [rbx], 1
+00000001800eda70 jne      0x1800eda80
+00000001800eda72 mov      rcx, r13
+00000001800eda75 call     0x18000bd20
+00000001800eda7a mov      rcx, r13
+00000001800eda7d call     qword ptr [rax + 0x30]
+00000001800eda80 mov      ecx, dword ptr [r12]
+00000001800eda84 mov      qword ptr [rbp], r12
+00000001800eda88 lea      eax, [rcx + 1]
+00000001800eda8b test     eax, eax
+00000001800eda8d je       0x1800eda95
+00000001800eda8f mov      dword ptr [r12], eax
+00000001800eda93 jmp      0x1800eda97
+00000001800eda95 mov      eax, ecx
+00000001800eda97 test     eax, eax
+00000001800eda99 js       0x1800edab0
+00000001800eda9b sub      qword ptr [r12], 1
+00000001800edaa0 jne      0x1800edab0
+00000001800edaa2 mov      rcx, r12
+00000001800edaa5 call     0x18000bd20
+00000001800edaaa mov      rcx, r12
+00000001800edaad call     qword ptr [rax + 0x30]
+00000001800edab0 mov      ecx, dword ptr [rdi]
+00000001800edab2 mov      qword ptr [rbp - 0x68], rdi
+00000001800edab6 lea      eax, [rcx + 1]
+00000001800edab9 test     eax, eax
+00000001800edabb je       0x1800edac1
+00000001800edabd mov      dword ptr [rdi], eax
+00000001800edabf jmp      0x1800edac3
+00000001800edac1 mov      eax, ecx
+00000001800edac3 test     eax, eax
+00000001800edac5 js       0x1800edadb
+00000001800edac7 sub      qword ptr [rdi], 1
+00000001800edacb jne      0x1800edadb
+00000001800edacd mov      rcx, rdi
+00000001800edad0 call     0x18000bd20
+00000001800edad5 mov      rcx, rdi
+00000001800edad8 call     qword ptr [rax + 0x30]
+00000001800edadb mov      rdx, r12
+00000001800edade mov      rcx, r15
+00000001800edae1 call     0x1801e6000
+00000001800edae6 mov      rbx, rax
+00000001800edae9 test     rax, rax
+00000001800edaec jne      0x1800edb07
+00000001800edaee lea      rdx, [rbp + 0x120]
+00000001800edaf5 mov      rcx, rsi
+00000001800edaf8 call     0x18000bd70
+00000001800edafd mov      edi, 0x600
+00000001800edb02 jmp      0x1800edf29
+00000001800edb07 mov      rdx, qword ptr [rip + 0x12ecaa] # const[215]=2
+00000001800edb0e mov      rcx, rbx
+00000001800edb11 call     0x1801e7840
+00000001800edb16 cmp      dword ptr [rbx], 0
+00000001800edb19 mov      qword ptr [rbp - 0x20], rax
+00000001800edb1d jl       0x1800edb37
+00000001800edb1f sub      qword ptr [rbx], 1
+00000001800edb23 jne      0x1800edb37
+00000001800edb25 mov      rcx, rbx
+00000001800edb28 call     0x18000bd20
+00000001800edb2d mov      rcx, rbx
+00000001800edb30 call     qword ptr [rax + 0x30]
+00000001800edb33 mov      rax, qword ptr [rbp - 0x20]
+00000001800edb37 test     rax, rax
+00000001800edb3a je       0x1800edaee
+00000001800edb3c mov      rdx, rdi
+00000001800edb3f mov      qword ptr [rbp + 8], rax
+00000001800edb43 mov      rcx, r13
+00000001800edb46 call     0x1801e6000
+00000001800edb4b mov      rbx, rax
+00000001800edb4e test     rax, rax
+00000001800edb51 jne      0x1800edb6c
+00000001800edb53 lea      rdx, [rbp + 0x120]
+00000001800edb5a mov      rcx, rsi
+00000001800edb5d call     0x18000bd70
+00000001800edb62 mov      edi, 0x601
+00000001800edb67 jmp      0x1800edf29
+00000001800edb6c mov      rdx, qword ptr [rip + 0x12ec45] # const[215]=2
+00000001800edb73 mov      rcx, rbx
+00000001800edb76 call     0x1801e7840
+00000001800edb7b cmp      dword ptr [rbx], 0
+00000001800edb7e mov      r12, rax
+00000001800edb81 jl       0x1800edb97
+00000001800edb83 sub      qword ptr [rbx], 1
+00000001800edb87 jne      0x1800edb97
+00000001800edb89 mov      rcx, rbx
+00000001800edb8c call     0x18000bd20
+00000001800edb91 mov      rcx, rbx
+00000001800edb94 call     qword ptr [rax + 0x30]
+00000001800edb97 mov      rcx, rsi
+00000001800edb9a test     r12, r12
+00000001800edb9d jne      0x1800edbb5
+00000001800edb9f lea      rdx, [rbp + 0x120]
+00000001800edba6 call     0x18000bd70
+00000001800edbab mov      edi, 0x601
+00000001800edbb0 jmp      0x1800edf29
+00000001800edbb5 mov      qword ptr [rbp + 0x10], r12
+00000001800edbb9 call     0x1800197e0
+00000001800edbbe mov      rcx, rsi
+00000001800edbc1 test     rax, rax
+00000001800edbc4 jne      0x1800edbe3
+00000001800edbc6 mov      r8, qword ptr [rip + 0x12e883] # const[106]='logger'
+00000001800edbcd lea      rdx, [rbp + 0x120]
+00000001800edbd4 call     0x1801dab50
+00000001800edbd9 mov      edi, 0x602
+00000001800edbde jmp      0x1800edf29
+00000001800edbe3 mov      r8, qword ptr [rip + 0x12e86e] # const[107]='info'
+00000001800edbea mov      rdx, rax
+00000001800edbed call     0x1801e3f90
+00000001800edbf2 mov      r14, rax
+00000001800edbf5 mov      rcx, rsi
+00000001800edbf8 test     rax, rax
+00000001800edbfb jne      0x1800edc13
+00000001800edbfd lea      rdx, [rbp + 0x120]
+00000001800edc04 call     0x18000bd70
+00000001800edc09 mov      edi, 0x602
+00000001800edc0e jmp      0x1800edf29
+00000001800edc13 mov      rdi, qword ptr [rip + 0x12f6d6] # const[574]='         → mapped '
+00000001800edc1a mov      edx, 7
+00000001800edc1f call     0x1801dbd60
+00000001800edc24 mov      ecx, dword ptr [rdi]
+00000001800edc26 mov      rbx, rax
+00000001800edc29 add      ecx, 1
+00000001800edc2c je       0x1800edc30
+00000001800edc2e mov      dword ptr [rdi], ecx
+00000001800edc30 mov      r8, rdi
+00000001800edc33 xor      edx, edx
+00000001800edc35 mov      rcx, rbx
+00000001800edc38 call     0x18000bd60
+00000001800edc3d mov      r8, qword ptr [rip + 0x12f2a4] # const[445]='type'
+00000001800edc44 mov      rcx, rsi
+00000001800edc47 mov      rdx, qword ptr [rbp - 0x58]
+00000001800edc4b call     0x1801e3f90
+00000001800edc50 mov      rdi, rax
+00000001800edc53 mov      rcx, rsi
+00000001800edc56 test     rax, rax
+00000001800edc59 jne      0x1800edc65
+00000001800edc5b mov      edi, 0x603
+00000001800edc60 jmp      0x1800edd37
+00000001800edc65 mov      r8, qword ptr [rip + 0x12c9fc]
+00000001800edc6c mov      rdx, rdi
+00000001800edc6f call     0x1801dc7f0
+00000001800edc74 cmp      dword ptr [rdi], 0
+00000001800edc77 mov      r15, rax
+00000001800edc7a jl       0x1800edc90
+00000001800edc7c sub      qword ptr [rdi], 1
+00000001800edc80 jne      0x1800edc90
+00000001800edc82 mov      rcx, rdi
+00000001800edc85 call     0x18000bd20
+00000001800edc8a mov      rcx, rdi
+00000001800edc8d call     qword ptr [rax + 0x30]
+00000001800edc90 test     r15, r15
+00000001800edc93 jne      0x1800edc9f
+00000001800edc95 mov      edi, 0x603
+00000001800edc9a jmp      0x1800edd34
+00000001800edc9f mov      r8, r15
+00000001800edca2 mov      edx, 1
+00000001800edca7 mov      rcx, rbx
+00000001800edcaa call     0x18000bd60
+00000001800edcaf mov      r8, qword ptr [rip + 0x12f68a] # const[584]=' → btn_tang(未纠正残留兜底) at ('
+00000001800edcb6 mov      eax, dword ptr [r8]
+00000001800edcb9 add      eax, 1
+00000001800edcbc je       0x1800edcc1
+00000001800edcbe mov      dword ptr [r8], eax
+00000001800edcc1 mov      edx, 2
+00000001800edcc6 mov      rcx, rbx
+00000001800edcc9 call     0x18000bd60
+00000001800edcce mov      r13, qword ptr [rbp - 0x20]
+00000001800edcd2 mov      rcx, rsi
+00000001800edcd5 mov      r8, qword ptr [rip + 0x12ea4c] # const[197]='.3f'
+00000001800edcdc mov      rdx, r13
+00000001800edcdf call     0x1801dc7f0
+00000001800edce4 test     rax, rax
+00000001800edce7 je       0x1800edd2f
+00000001800edce9 mov      r8, rax
+00000001800edcec mov      edx, 3
+00000001800edcf1 mov      rcx, rbx
+00000001800edcf4 call     0x18000bd60
+00000001800edcf9 mov      r8, qword ptr [rip + 0x12ed70] # const[302]=', '
+00000001800edd00 mov      eax, dword ptr [r8]
+00000001800edd03 add      eax, 1
+00000001800edd06 je       0x1800edd0b
+00000001800edd08 mov      dword ptr [r8], eax
+00000001800edd0b mov      edx, 4
+00000001800edd10 mov      rcx, rbx
+00000001800edd13 call     0x18000bd60
+00000001800edd18 mov      r8, qword ptr [rip + 0x12ea09] # const[197]='.3f'
+00000001800edd1f mov      rdx, r12
+00000001800edd22 mov      rcx, rsi
+00000001800edd25 call     0x1801dc7f0
+00000001800edd2a test     rax, rax
+00000001800edd2d jne      0x1800edd83
+00000001800edd2f mov      edi, 0x604
+00000001800edd34 mov      rcx, rsi
+00000001800edd37 lea      rdx, [rbp + 0x120]
+00000001800edd3e call     0x18000bd70
+00000001800edd43 cmp      dword ptr [r14], 0
+00000001800edd47 jl       0x1800edd5d
+00000001800edd49 sub      qword ptr [r14], 1
+00000001800edd4d jne      0x1800edd5d
+00000001800edd4f mov      rcx, r14
+00000001800edd52 call     0x18000bd20
+00000001800edd57 mov      rcx, r14
+00000001800edd5a call     qword ptr [rax + 0x30]
+00000001800edd5d cmp      dword ptr [rbx], 0
+00000001800edd60 jl       0x1800edf29
+00000001800edd66 sub      qword ptr [rbx], 1
+00000001800edd6a jne      0x1800edf29
+00000001800edd70 mov      rcx, rbx
+00000001800edd73 call     0x18000bd20
+00000001800edd78 mov      rcx, rbx
+00000001800edd7b call     qword ptr [rax + 0x30]
+00000001800edd7e jmp      0x1800edf29
+00000001800edd83 mov      r8, rax
+00000001800edd86 mov      edx, 5
+00000001800edd8b mov      rcx, rbx
+00000001800edd8e call     0x18000bd60
+00000001800edd93 mov      r8, qword ptr [rip + 0x12e3c6] # const[12]=')'
+00000001800edd9a mov      eax, dword ptr [r8]
+00000001800edd9d add      eax, 1
+00000001800edda0 je       0x1800edda5
+00000001800edda2 mov      dword ptr [r8], eax
+00000001800edda5 mov      edx, 6
+00000001800eddaa mov      rcx, rbx
+00000001800eddad call     0x18000bd60
+00000001800eddb2 mov      rcx, qword ptr [rip + 0x12c8af]
+00000001800eddb9 mov      rdx, rbx
+00000001800eddbc call     qword ptr [rip + 0x106966]
+00000001800eddc2 cmp      dword ptr [rbx], 0
+00000001800eddc5 mov      r15, rax
+00000001800eddc8 jl       0x1800eddde
+00000001800eddca sub      qword ptr [rbx], 1
+00000001800eddce jne      0x1800eddde
+00000001800eddd0 mov      rcx, rbx
+00000001800eddd3 call     0x18000bd20
+00000001800eddd8 mov      rcx, rbx
+00000001800edddb call     qword ptr [rax + 0x30]
+00000001800eddde mov      rax, qword ptr [rbp - 0x70]
+00000001800edde2 mov      edi, 0x602
+00000001800edde7 mov      r8, r15
+00000001800eddea mov      rdx, r14
+00000001800edded mov      rcx, rsi
+00000001800eddf0 mov      dword ptr [rax + 0x28], edi
+00000001800eddf3 call     0x1801ddc60
+00000001800eddf8 cmp      dword ptr [r14], 0
+00000001800eddfc mov      rbx, rax
+00000001800eddff jl       0x1800ede15
+00000001800ede01 sub      qword ptr [r14], 1
+00000001800ede05 jne      0x1800ede15
+00000001800ede07 mov      rcx, r14
+00000001800ede0a call     0x18000bd20
+00000001800ede0f mov      rcx, r14
+00000001800ede12 call     qword ptr [rax + 0x30]
+00000001800ede15 cmp      dword ptr [r15], 0
+00000001800ede19 jl       0x1800ede2f
+00000001800ede1b sub      qword ptr [r15], 1
+00000001800ede1f jne      0x1800ede2f
+00000001800ede21 mov      rcx, r15
+00000001800ede24 call     0x18000bd20
+00000001800ede29 mov      rcx, r15
+00000001800ede2c call     qword ptr [rax + 0x30]
+00000001800ede2f test     rbx, rbx
+00000001800ede32 jne      0x1800ede48
+00000001800ede34 lea      rdx, [rbp + 0x120]
+00000001800ede3b mov      rcx, rsi
+00000001800ede3e call     0x18000bd70
+00000001800ede43 jmp      0x1800edf29
+00000001800ede48 cmp      dword ptr [rbx], 0
+00000001800ede4b jl       0x1800ede61
+00000001800ede4d sub      qword ptr [rbx], 1
+00000001800ede51 jne      0x1800ede61
+00000001800ede53 mov      rcx, rbx
+00000001800ede56 call     0x18000bd20
+00000001800ede5b mov      rcx, rbx
+00000001800ede5e call     qword ptr [rax + 0x30]
+00000001800ede61 mov      rcx, rsi
+00000001800ede64 call     0x180018200
+00000001800ede69 mov      rdx, rax
+00000001800ede6c mov      rcx, rsi
+00000001800ede6f test     rax, rax
+00000001800ede72 jne      0x1800ede91
+00000001800ede74 mov      r8, qword ptr [rip + 0x12f485] # const[576]='Action'
+00000001800ede7b lea      rdx, [rbp + 0x120]
+00000001800ede82 call     0x1801dab50
+00000001800ede87 mov      edi, 0x605
+00000001800ede8c jmp      0x1800edf29
+00000001800ede91 mov      rax, qword ptr [rbp - 0x70]
+00000001800ede95 lea      r9, [rbp + 0x98]
+00000001800ede9c mov      edi, 0x605
+00000001800edea1 mov      dword ptr [rax + 0x28], edi
+00000001800edea4 mov      rax, qword ptr [rip + 0x12f465] # const[578]=('T', ['x', 'y'])
+00000001800edeab mov      r8, qword ptr [rip + 0x12f47e] # const[582]=('T', ['tap'])
+00000001800edeb2 mov      qword ptr [rsp + 0x20], rax
+00000001800edeb7 mov      qword ptr [rbp + 0x98], r13
+00000001800edebe mov      qword ptr [rbp + 0xa0], r12
+00000001800edec5 call     0x1801e2fd0
+00000001800edeca mov      rbx, rax
+00000001800edecd test     rax, rax
+00000001800eded0 jne      0x1800edee3
+00000001800eded2 lea      rdx, [rbp + 0x120]
+00000001800eded9 mov      rcx, rsi
+00000001800ededc call     0x18000bd70
+00000001800edee1 jmp      0x1800edf29
+00000001800edee3 mov      rdi, qword ptr [rbp - 0x30]
+00000001800edee7 jmp      0x1800ed54e
+00000001800edeec lea      rdx, [rbp + 0x120]
+00000001800edef3 call     0x18000bd70
+00000001800edef8 mov      edi, 0x5fe
+00000001800edefd jmp      0x1800edf29
+00000001800edeff lea      rdx, [rbp + 0x120]
+00000001800edf06 mov      rcx, rsi
+00000001800edf09 call     0x18000bd70
+00000001800edf0e mov      edi, 0x5fe
+00000001800edf13 jmp      0x1800edf29
+00000001800edf15 lea      rdx, [rbp + 0x120]
+00000001800edf1c mov      rcx, rsi
+00000001800edf1f call     0x18000bd70
+00000001800edf24 mov      edi, 0x5fd
+00000001800edf29 mov      rbx, qword ptr [rbp + 0x120]
+00000001800edf30 lea      rcx, [rbp + 0x120]
+00000001800edf37 call     0x180017100
+00000001800edf3c mov      r14, qword ptr [rbp - 0x50]
+00000001800edf40 test     r14, r14
+00000001800edf43 je       0x1800edf5f
+00000001800edf45 cmp      dword ptr [r14], 0
+00000001800edf49 jl       0x1800edf5f
+00000001800edf4b sub      qword ptr [r14], 1
+00000001800edf4f jne      0x1800edf5f
+00000001800edf51 mov      rcx, r14
+00000001800edf54 call     0x18000bd20
+00000001800edf59 mov      rcx, r14
+00000001800edf5c call     qword ptr [rax + 0x30]
+00000001800edf5f mov      r14, qword ptr [rbp - 0x40]
+00000001800edf63 cmp      dword ptr [r14], 0
+00000001800edf67 jl       0x1800edf7d
+00000001800edf69 sub      qword ptr [r14], 1
+00000001800edf6d jne      0x1800edf7d
+00000001800edf6f mov      rcx, r14
+00000001800edf72 call     0x18000bd20
+00000001800edf77 mov      rcx, r14
+00000001800edf7a call     qword ptr [rax + 0x30]
+00000001800edf7d mov      r13, qword ptr [rbp - 0x70]
+00000001800edf81 mov      qword ptr [rbp + 0x120], rbx
+00000001800edf88 jmp      0x1800ef1f3
+00000001800edf8d mov      rdx, qword ptr [rip + 0x12f06c] # const[480]='tang'
+00000001800edf94 mov      rcx, rbx
+00000001800edf97 call     0x1801e9140
+00000001800edf9c cmp      dword ptr [rbx], 0
+00000001800edf9f mov      edi, eax
+00000001800edfa1 jl       0x1800edfb7
+00000001800edfa3 sub      qword ptr [rbx], 1
+00000001800edfa7 jne      0x1800edfb7
+00000001800edfa9 mov      rcx, rbx
+00000001800edfac call     0x18000bd20
+00000001800edfb1 mov      rcx, rbx
+00000001800edfb4 call     qword ptr [rax + 0x30]
+00000001800edfb7 cmp      edi, -1
+00000001800edfba je       0x1800ed7d3
+00000001800edfc0 cmp      edi, 1
+00000001800edfc3 jne      0x1800ee1a1
+00000001800edfc9 mov      r8, qword ptr [rip + 0x12e6d0] # const[180]='buttons'
+00000001800edfd0 mov      rcx, rsi
+00000001800edfd3 mov      rdx, qword ptr [rbp - 0x18]
+00000001800edfd7 call     0x1801e3f90
+00000001800edfdc mov      rbx, rax
+00000001800edfdf mov      rcx, rsi
+00000001800edfe2 test     rax, rax
+00000001800edfe5 jne      0x1800ee001
+00000001800edfe7 lea      rdx, [rbp + 0x120]
+00000001800edfee call     0x18000bd70
+00000001800edff3 mov      r13, qword ptr [rbp - 0x70]
+00000001800edff7 mov      edi, 0x60a
+00000001800edffc jmp      0x1800ef1f3
+00000001800ee001 mov      rdx, rbx
+00000001800ee004 call     0x1800051b0
+00000001800ee009 cmp      dword ptr [rbx], 0
+00000001800ee00c mov      r15, rax
+00000001800ee00f mov      qword ptr [rbp - 0x20], rax
+00000001800ee013 jl       0x1800ee029
+00000001800ee015 sub      qword ptr [rbx], 1
+00000001800ee019 jne      0x1800ee029
+00000001800ee01b mov      rcx, rbx
+00000001800ee01e call     0x18000bd20
+00000001800ee023 mov      rcx, rbx
+00000001800ee026 call     qword ptr [rax + 0x30]
+00000001800ee029 test     r15, r15
+00000001800ee02c jne      0x1800ee04b
+00000001800ee02e lea      rdx, [rbp + 0x120]
+00000001800ee035 mov      rcx, rsi
+00000001800ee038 call     0x18000bd70
+00000001800ee03d mov      r13, qword ptr [rbp - 0x70]
+00000001800ee041 mov      edi, 0x60a
+00000001800ee046 jmp      0x1800ef1f3
+00000001800ee04b xor      r14d, r14d
+00000001800ee04e mov      rcx, r15
+00000001800ee051 mov      qword ptr [rbp - 0x40], r14
+00000001800ee055 call     0x1800174e0
+00000001800ee05a mov      r12, rax
+00000001800ee05d test     rax, rax
+00000001800ee060 je       0x1800ee154
+00000001800ee066 nop      word ptr [rax + rax]
+00000001800ee070 mov      rdi, r14
+00000001800ee073 mov      qword ptr [rbp - 0x40], r12
+00000001800ee077 mov      rax, r14
+00000001800ee07a mov      rbx, r13
+00000001800ee07d mov      r14, r12
+00000001800ee080 test     rdi, rdi
+00000001800ee083 je       0x1800ee09e
+00000001800ee085 cmp      dword ptr [rax], 0
+00000001800ee088 jl       0x1800ee09e
+00000001800ee08a sub      qword ptr [rax], 1
+00000001800ee08e jne      0x1800ee09e
+00000001800ee090 mov      rcx, rdi
+00000001800ee093 call     0x18000bd20
+00000001800ee098 mov      rcx, rdi
+00000001800ee09b call     qword ptr [rax + 0x30]
+00000001800ee09e mov      eax, dword ptr [r12]
+00000001800ee0a2 mov      rdi, r13
+00000001800ee0a5 mov      qword ptr [rbp + 0x128], r12
+00000001800ee0ac mov      r13, r12
+00000001800ee0af add      eax, 1
+00000001800ee0b2 je       0x1800ee0b8
+00000001800ee0b4 mov      dword ptr [r12], eax
+00000001800ee0b8 test     rdi, rdi
+00000001800ee0bb je       0x1800ee0d6
+00000001800ee0bd cmp      dword ptr [rbx], 0
+00000001800ee0c0 jl       0x1800ee0d6
+00000001800ee0c2 sub      qword ptr [rbx], 1
+00000001800ee0c6 jne      0x1800ee0d6
+00000001800ee0c8 mov      rcx, rdi
+00000001800ee0cb call     0x18000bd20
+00000001800ee0d0 mov      rcx, rdi
+00000001800ee0d3 call     qword ptr [rax + 0x30]
+00000001800ee0d6 mov      r8, qword ptr [rip + 0x12c6ab]
+00000001800ee0dd mov      rdx, r12
+00000001800ee0e0 mov      rcx, rsi
+00000001800ee0e3 call     0x1801e3f90
+00000001800ee0e8 mov      rbx, rax
+00000001800ee0eb test     rax, rax
+00000001800ee0ee je       0x1800ee89b
+00000001800ee0f4 mov      rdx, qword ptr [rip + 0x12f24d] # const[585]='btn_hu'
+00000001800ee0fb mov      rcx, rax
+00000001800ee0fe call     0x1801e9140
+00000001800ee103 cmp      dword ptr [rbx], 0
+00000001800ee106 mov      edi, eax
+00000001800ee108 jl       0x1800ee11e
+00000001800ee10a sub      qword ptr [rbx], 1
+00000001800ee10e jne      0x1800ee11e
+00000001800ee110 mov      rcx, rbx
+00000001800ee113 call     0x18000bd20
+00000001800ee118 mov      rcx, rbx
+00000001800ee11b call     qword ptr [rax + 0x30]
+00000001800ee11e mov      rcx, rsi
+00000001800ee121 cmp      edi, -1
+00000001800ee124 je       0x1800ee888
+00000001800ee12a cmp      edi, 1
+00000001800ee12d je       0x1800ee1dc
+00000001800ee133 call     0x1800016f0
+00000001800ee138 test     al, al
+00000001800ee13a je       0x1800ee8b1
+00000001800ee140 mov      rcx, r15
+00000001800ee143 call     0x1800174e0
+00000001800ee148 mov      r12, rax
+00000001800ee14b test     rax, rax
+00000001800ee14e jne      0x1800ee070
+00000001800ee154 mov      rcx, rsi
+00000001800ee157 call     0x1800170e0
+00000001800ee15c test     al, al
+00000001800ee15e je       0x1800ee8b1
+00000001800ee164 test     r14, r14
+00000001800ee167 je       0x1800ee183
+00000001800ee169 cmp      dword ptr [r14], 0
+00000001800ee16d jl       0x1800ee183
+00000001800ee16f sub      qword ptr [r14], 1
+00000001800ee173 jne      0x1800ee183
+00000001800ee175 mov      rcx, r14
+00000001800ee178 call     0x18000bd20
+00000001800ee17d mov      rcx, r14
+00000001800ee180 call     qword ptr [rax + 0x30]
+00000001800ee183 cmp      dword ptr [r15], 0
+00000001800ee187 jl       0x1800ee19d
+00000001800ee189 sub      qword ptr [r15], 1
+00000001800ee18d jne      0x1800ee19d
+00000001800ee18f mov      rcx, r15
+00000001800ee192 call     0x18000bd20
+00000001800ee197 mov      rcx, r15
+00000001800ee19a call     qword ptr [rax + 0x30]
+00000001800ee19d mov      r14, qword ptr [rbp - 0x58]
+00000001800ee1a1 mov      r8, qword ptr [rip + 0x12ed40] # const[445]='type'
+00000001800ee1a8 mov      rdx, r14
+00000001800ee1ab mov      rcx, rsi
+00000001800ee1ae call     0x1801e3f90
+00000001800ee1b3 mov      rbx, rax
+00000001800ee1b6 test     rax, rax
+00000001800ee1b9 jne      0x1800ee9b0
+00000001800ee1bf lea      rdx, [rbp + 0x120]
+00000001800ee1c6 mov      rcx, rsi
+00000001800ee1c9 call     0x18000bd70
+00000001800ee1ce mov      r13, qword ptr [rbp - 0x70]
+00000001800ee1d2 mov      edi, 0x614
+00000001800ee1d7 jmp      0x1800ef1f3
+00000001800ee1dc mov      r8, qword ptr [rip + 0x12e51d] # const[192]='bbox'
+00000001800ee1e3 mov      rdx, r12
+00000001800ee1e6 call     0x1801e3f90
+00000001800ee1eb mov      rbx, rax
+00000001800ee1ee test     rax, rax
+00000001800ee1f1 jne      0x1800ee1f8
+00000001800ee1f3 mov      rcx, rsi
+00000001800ee1f6 jmp      0x1800ee224
+00000001800ee1f8 mov      rcx, rbx
+00000001800ee1fb call     0x1800052d0
+00000001800ee200 cmp      dword ptr [rbx], 0
+00000001800ee203 mov      r14, rax
+00000001800ee206 jl       0x1800ee21c
+00000001800ee208 sub      qword ptr [rbx], 1
+00000001800ee20c jne      0x1800ee21c
+00000001800ee20e mov      rcx, rbx
+00000001800ee211 call     0x18000bd20
+00000001800ee216 mov      rcx, rbx
+00000001800ee219 call     qword ptr [rax + 0x30]
+00000001800ee21c mov      rcx, rsi
+00000001800ee21f test     r14, r14
+00000001800ee222 jne      0x1800ee254
+00000001800ee224 lea      rdx, [rbp + 0x120]
+00000001800ee22b call     0x18000bd70
+00000001800ee230 mov      rbx, qword ptr [rbp + 0x120]
+00000001800ee237 lea      rcx, [rbp + 0x120]
+00000001800ee23e mov      edi, 0x60c
+00000001800ee243 call     0x180017100
+00000001800ee248 mov      qword ptr [rbp + 0x120], rbx
+00000001800ee24f jmp      0x1800ee8c5
+00000001800ee254 xor      edx, edx
+00000001800ee256 mov      qword ptr [rbp - 0x50], 0
+00000001800ee25e mov      qword ptr [rbp - 0x38], rdx
+00000001800ee262 xor      r9d, r9d
+00000001800ee265 lea      rdx, [rbp + 0x120]
+00000001800ee26c mov      dword ptr [rsp + 0x20], 4
+00000001800ee274 mov      r8, r14
+00000001800ee277 xor      r13d, r13d
+00000001800ee27a call     0x180017580
+00000001800ee27f mov      r15, rax
+00000001800ee282 test     rax, rax
+00000001800ee285 je       0x1800ee32b
+00000001800ee28b mov      r9d, 1
+00000001800ee291 mov      dword ptr [rsp + 0x20], 4
+00000001800ee299 mov      r8, r14
+00000001800ee29c lea      rdx, [rbp + 0x120]
+00000001800ee2a3 mov      rcx, rsi
+00000001800ee2a6 call     0x180017580
+00000001800ee2ab test     rax, rax
+00000001800ee2ae je       0x1800ee32b
+00000001800ee2b0 mov      r9d, 2
+00000001800ee2b6 mov      qword ptr [rbp - 0x50], rax
+00000001800ee2ba mov      r8, r14
+00000001800ee2bd mov      dword ptr [rsp + 0x20], 4
+00000001800ee2c5 lea      rdx, [rbp + 0x120]
+00000001800ee2cc mov      rcx, rsi
+00000001800ee2cf mov      rdi, rax
+00000001800ee2d2 call     0x180017580
+00000001800ee2d7 test     rax, rax
+00000001800ee2da je       0x1800ee32b
+00000001800ee2dc mov      r9d, 3
+00000001800ee2e2 mov      dword ptr [rsp + 0x20], 4
+00000001800ee2ea mov      r8, r14
+00000001800ee2ed lea      rdx, [rbp + 0x120]
+00000001800ee2f4 mov      rcx, rsi
+00000001800ee2f7 mov      r13, rax
+00000001800ee2fa call     0x180017580
+00000001800ee2ff test     rax, rax
+00000001800ee302 je       0x1800ee32b
+00000001800ee304 mov      r9d, 4
+00000001800ee30a mov      qword ptr [rbp - 0x38], rax
+00000001800ee30e mov      r8, r14
+00000001800ee311 lea      rdx, [rbp + 0x120]
+00000001800ee318 mov      rcx, rsi
+00000001800ee31b mov      rbx, rax
+00000001800ee31e call     0x1800176a0
+00000001800ee323 test     al, al
+00000001800ee325 jne      0x1800ee402
+00000001800ee32b mov      edi, 0x60c
+00000001800ee330 mov      rbx, qword ptr [rbp + 0x120]
+00000001800ee337 lea      rcx, [rbp + 0x120]
+00000001800ee33e call     0x180017100
+00000001800ee343 cmp      dword ptr [r14], 0
+00000001800ee347 jl       0x1800ee35d
+00000001800ee349 sub      qword ptr [r14], 1
+00000001800ee34d jne      0x1800ee35d
+00000001800ee34f mov      rcx, r14
+00000001800ee352 call     0x18000bd20
+00000001800ee357 mov      rcx, r14
+00000001800ee35a call     qword ptr [rax + 0x30]
+00000001800ee35d mov      qword ptr [rbp + 0x120], rbx
+00000001800ee364 lea      rcx, [rbp + 0x120]
+00000001800ee36b call     0x180017100
+00000001800ee370 test     r15, r15
+00000001800ee373 je       0x1800ee38f
+00000001800ee375 cmp      dword ptr [r15], 0
+00000001800ee379 jl       0x1800ee38f
+00000001800ee37b sub      qword ptr [r15], 1
+00000001800ee37f jne      0x1800ee38f
+00000001800ee381 mov      rcx, r15
+00000001800ee384 call     0x18000bd20
+00000001800ee389 mov      rcx, r15
+00000001800ee38c call     qword ptr [rax + 0x30]
+00000001800ee38f mov      r14, qword ptr [rbp - 0x50]
+00000001800ee393 mov      r15, qword ptr [rbp - 0x38]
+00000001800ee397 test     r14, r14
+00000001800ee39a je       0x1800ee3b6
+00000001800ee39c cmp      dword ptr [r14], 0
+00000001800ee3a0 jl       0x1800ee3b6
+00000001800ee3a2 sub      qword ptr [r14], 1
+00000001800ee3a6 jne      0x1800ee3b6
+00000001800ee3a8 mov      rcx, r14
+00000001800ee3ab call     0x18000bd20
+00000001800ee3b0 mov      rcx, r14
+00000001800ee3b3 call     qword ptr [rax + 0x30]
+00000001800ee3b6 test     r13, r13
+00000001800ee3b9 je       0x1800ee3d7
+00000001800ee3bb cmp      dword ptr [r13], 0
+00000001800ee3c0 jl       0x1800ee3d7
+00000001800ee3c2 sub      qword ptr [r13], 1
+00000001800ee3c7 jne      0x1800ee3d7
+00000001800ee3c9 mov      rcx, r13
+00000001800ee3cc call     0x18000bd20
+00000001800ee3d1 mov      rcx, r13
+00000001800ee3d4 call     qword ptr [rax + 0x30]
+00000001800ee3d7 test     r15, r15
+00000001800ee3da je       0x1800ee3f6
+00000001800ee3dc cmp      dword ptr [r15], 0
+00000001800ee3e0 jl       0x1800ee3f6
+00000001800ee3e2 sub      qword ptr [r15], 1
+00000001800ee3e6 jne      0x1800ee3f6
+00000001800ee3e8 mov      rcx, r15
+00000001800ee3eb call     0x18000bd20
+00000001800ee3f0 mov      rcx, r15
+00000001800ee3f3 call     qword ptr [rax + 0x30]
+00000001800ee3f6 mov      qword ptr [rbp + 0x120], rbx
+00000001800ee3fd jmp      0x1800ee8c5
+00000001800ee402 cmp      dword ptr [r14], 0
+00000001800ee406 jl       0x1800ee41c
+00000001800ee408 sub      qword ptr [r14], 1
+00000001800ee40c jne      0x1800ee41c
+00000001800ee40e mov      rcx, r14
+00000001800ee411 call     0x18000bd20
+00000001800ee416 mov      rcx, r14
+00000001800ee419 call     qword ptr [rax + 0x30]
+00000001800ee41c mov      ecx, dword ptr [r15]
+00000001800ee41f mov      qword ptr [rbp - 0x10], r15
+00000001800ee423 lea      eax, [rcx + 1]
+00000001800ee426 test     eax, eax
+00000001800ee428 je       0x1800ee42f
+00000001800ee42a mov      dword ptr [r15], eax
+00000001800ee42d jmp      0x1800ee431
+00000001800ee42f mov      eax, ecx
+00000001800ee431 test     eax, eax
+00000001800ee433 js       0x1800ee449
+00000001800ee435 sub      qword ptr [r15], 1
+00000001800ee439 jne      0x1800ee449
+00000001800ee43b mov      rcx, r15
+00000001800ee43e call     0x18000bd20
+00000001800ee443 mov      rcx, r15
+00000001800ee446 call     qword ptr [rax + 0x30]
+00000001800ee449 mov      ecx, dword ptr [rdi]
+00000001800ee44b mov      qword ptr [rbp - 8], rdi
+00000001800ee44f lea      eax, [rcx + 1]
+00000001800ee452 test     eax, eax
+00000001800ee454 je       0x1800ee45a
+00000001800ee456 mov      dword ptr [rdi], eax
+00000001800ee458 jmp      0x1800ee45c
+00000001800ee45a mov      eax, ecx
+00000001800ee45c test     eax, eax
+00000001800ee45e js       0x1800ee474
+00000001800ee460 sub      qword ptr [rdi], 1
+00000001800ee464 jne      0x1800ee474
+00000001800ee466 mov      rcx, rdi
+00000001800ee469 call     0x18000bd20
+00000001800ee46e mov      rcx, rdi
+00000001800ee471 call     qword ptr [rax + 0x30]
+00000001800ee474 mov      ecx, dword ptr [r13]
+00000001800ee478 mov      qword ptr [rbp], r13
+00000001800ee47c lea      eax, [rcx + 1]
+00000001800ee47f test     eax, eax
+00000001800ee481 je       0x1800ee489
+00000001800ee483 mov      dword ptr [r13], eax
+00000001800ee487 jmp      0x1800ee48b
+00000001800ee489 mov      eax, ecx
+00000001800ee48b test     eax, eax
+00000001800ee48d js       0x1800ee4a4
+00000001800ee48f sub      qword ptr [r13], 1
+00000001800ee494 jne      0x1800ee4a4
+00000001800ee496 mov      rcx, r13
+00000001800ee499 call     0x18000bd20
+00000001800ee49e mov      rcx, r13
+00000001800ee4a1 call     qword ptr [rax + 0x30]
+00000001800ee4a4 mov      ecx, dword ptr [rbx]
+00000001800ee4a6 mov      qword ptr [rbp - 0x68], rbx
+00000001800ee4aa lea      eax, [rcx + 1]
+00000001800ee4ad test     eax, eax
+00000001800ee4af je       0x1800ee4b5
+00000001800ee4b1 mov      dword ptr [rbx], eax
+00000001800ee4b3 jmp      0x1800ee4b7
+00000001800ee4b5 mov      eax, ecx
+00000001800ee4b7 test     eax, eax
+00000001800ee4b9 js       0x1800ee4cf
+00000001800ee4bb sub      qword ptr [rbx], 1
+00000001800ee4bf jne      0x1800ee4cf
+00000001800ee4c1 mov      rcx, rbx
+00000001800ee4c4 call     0x18000bd20
+00000001800ee4c9 mov      rcx, rbx
+00000001800ee4cc call     qword ptr [rax + 0x30]
+00000001800ee4cf mov      rdx, r13
+00000001800ee4d2 mov      rcx, r15
+00000001800ee4d5 call     0x1801e6000
+00000001800ee4da mov      rbx, rax
+00000001800ee4dd test     rax, rax
+00000001800ee4e0 jne      0x1800ee4fb
+00000001800ee4e2 lea      rdx, [rbp + 0x120]
+00000001800ee4e9 mov      rcx, rsi
+00000001800ee4ec call     0x18000bd70
+00000001800ee4f1 mov      edi, 0x60d
+00000001800ee4f6 jmp      0x1800ee8c5
+00000001800ee4fb mov      rdx, qword ptr [rip + 0x12e2b6] # const[215]=2
+00000001800ee502 mov      rcx, rbx
+00000001800ee505 call     0x1801e7840
+00000001800ee50a cmp      dword ptr [rbx], 0
+00000001800ee50d mov      r15, rax
+00000001800ee510 mov      qword ptr [rbp - 0x60], rax
+00000001800ee514 jl       0x1800ee52a
+00000001800ee516 sub      qword ptr [rbx], 1
+00000001800ee51a jne      0x1800ee52a
+00000001800ee51c mov      rcx, rbx
+00000001800ee51f call     0x18000bd20
+00000001800ee524 mov      rcx, rbx
+00000001800ee527 call     qword ptr [rax + 0x30]
+00000001800ee52a test     r15, r15
+00000001800ee52d je       0x1800ee4e2
+00000001800ee52f mov      rdx, qword ptr [rbp - 0x38]
+00000001800ee533 mov      rcx, rdi
+00000001800ee536 mov      qword ptr [rbp + 8], r15
+00000001800ee53a call     0x1801e6000
+00000001800ee53f mov      rbx, rax
+00000001800ee542 test     rax, rax
+00000001800ee545 jne      0x1800ee560
+00000001800ee547 lea      rdx, [rbp + 0x120]
+00000001800ee54e mov      rcx, rsi
+00000001800ee551 call     0x18000bd70
+00000001800ee556 mov      edi, 0x60e
+00000001800ee55b jmp      0x1800ee8c5
+00000001800ee560 mov      rdx, qword ptr [rip + 0x12e251] # const[215]=2
+00000001800ee567 mov      rcx, rbx
+00000001800ee56a call     0x1801e7840
+00000001800ee56f cmp      dword ptr [rbx], 0
+00000001800ee572 mov      r13, rax
+00000001800ee575 jl       0x1800ee58b
+00000001800ee577 sub      qword ptr [rbx], 1
+00000001800ee57b jne      0x1800ee58b
+00000001800ee57d mov      rcx, rbx
+00000001800ee580 call     0x18000bd20
+00000001800ee585 mov      rcx, rbx
+00000001800ee588 call     qword ptr [rax + 0x30]
+00000001800ee58b mov      rcx, rsi
+00000001800ee58e test     r13, r13
+00000001800ee591 jne      0x1800ee5a9
+00000001800ee593 lea      rdx, [rbp + 0x120]
+00000001800ee59a call     0x18000bd70
+00000001800ee59f mov      edi, 0x60e
+00000001800ee5a4 jmp      0x1800ee8c5
+00000001800ee5a9 mov      qword ptr [rbp + 0x10], r13
+00000001800ee5ad call     0x1800197e0
+00000001800ee5b2 mov      rcx, rsi
+00000001800ee5b5 test     rax, rax
+00000001800ee5b8 jne      0x1800ee5d7
+00000001800ee5ba mov      r8, qword ptr [rip + 0x12de8f] # const[106]='logger'
+00000001800ee5c1 lea      rdx, [rbp + 0x120]
+00000001800ee5c8 call     0x1801dab50
+00000001800ee5cd mov      edi, 0x60f
+00000001800ee5d2 jmp      0x1800ee8c5
+00000001800ee5d7 mov      r8, qword ptr [rip + 0x12de7a] # const[107]='info'
+00000001800ee5de mov      rdx, rax
+00000001800ee5e1 call     0x1801e3f90
+00000001800ee5e6 mov      r14, rax
+00000001800ee5e9 mov      rcx, rsi
+00000001800ee5ec test     rax, rax
+00000001800ee5ef jne      0x1800ee607
+00000001800ee5f1 lea      rdx, [rbp + 0x120]
+00000001800ee5f8 call     0x18000bd70
+00000001800ee5fd mov      edi, 0x60f
+00000001800ee602 jmp      0x1800ee8c5
+00000001800ee607 mov      rdi, qword ptr [rip + 0x12ed42] # const[586]='         → mapped tang → btn_hu(绵阳误识残留兜底) at ('
+00000001800ee60e mov      edx, 5
+00000001800ee613 call     0x1801dbd60
+00000001800ee618 mov      ecx, dword ptr [rdi]
+00000001800ee61a mov      rbx, rax
+00000001800ee61d add      ecx, 1
+00000001800ee620 je       0x1800ee624
+00000001800ee622 mov      dword ptr [rdi], ecx
+00000001800ee624 mov      r8, rdi
+00000001800ee627 xor      edx, edx
+00000001800ee629 mov      rcx, rbx
+00000001800ee62c call     0x18000bd60
+00000001800ee631 mov      r8, qword ptr [rip + 0x12e0f0] # const[197]='.3f'
+00000001800ee638 mov      rdx, r15
+00000001800ee63b mov      rcx, rsi
+00000001800ee63e call     0x1801dc7f0
+00000001800ee643 test     rax, rax
+00000001800ee646 je       0x1800ee68e
+00000001800ee648 mov      r8, rax
+00000001800ee64b mov      edx, 1
+00000001800ee650 mov      rcx, rbx
+00000001800ee653 call     0x18000bd60
+00000001800ee658 mov      r8, qword ptr [rip + 0x12e411] # const[302]=', '
+00000001800ee65f mov      eax, dword ptr [r8]
+00000001800ee662 add      eax, 1
+00000001800ee665 je       0x1800ee66a
+00000001800ee667 mov      dword ptr [r8], eax
+00000001800ee66a mov      edx, 2
+00000001800ee66f mov      rcx, rbx
+00000001800ee672 call     0x18000bd60
+00000001800ee677 mov      r8, qword ptr [rip + 0x12e0aa] # const[197]='.3f'
+00000001800ee67e mov      rdx, r13
+00000001800ee681 mov      rcx, rsi
+00000001800ee684 call     0x1801dc7f0
+00000001800ee689 test     rax, rax
+00000001800ee68c jne      0x1800ee6e2
+00000001800ee68e mov      edi, 0x611
+00000001800ee693 lea      rdx, [rbp + 0x120]
+00000001800ee69a mov      rcx, rsi
+00000001800ee69d call     0x18000bd70
+00000001800ee6a2 cmp      dword ptr [r14], 0
+00000001800ee6a6 jl       0x1800ee6bc
+00000001800ee6a8 sub      qword ptr [r14], 1
+00000001800ee6ac jne      0x1800ee6bc
+00000001800ee6ae mov      rcx, r14
+00000001800ee6b1 call     0x18000bd20
+00000001800ee6b6 mov      rcx, r14
+00000001800ee6b9 call     qword ptr [rax + 0x30]
+00000001800ee6bc cmp      dword ptr [rbx], 0
+00000001800ee6bf jl       0x1800ee8c5
+00000001800ee6c5 sub      qword ptr [rbx], 1
+00000001800ee6c9 jne      0x1800ee8c5
+00000001800ee6cf mov      rcx, rbx
+00000001800ee6d2 call     0x18000bd20
+00000001800ee6d7 mov      rcx, rbx
+00000001800ee6da call     qword ptr [rax + 0x30]
+00000001800ee6dd jmp      0x1800ee8c5
+00000001800ee6e2 mov      r8, rax
+00000001800ee6e5 mov      edx, 3
+00000001800ee6ea mov      rcx, rbx
+00000001800ee6ed call     0x18000bd60
+00000001800ee6f2 mov      r8, qword ptr [rip + 0x12da67] # const[12]=')'
+00000001800ee6f9 mov      eax, dword ptr [r8]
+00000001800ee6fc add      eax, 1
+00000001800ee6ff je       0x1800ee704
+00000001800ee701 mov      dword ptr [r8], eax
+00000001800ee704 mov      edx, 4
+00000001800ee709 mov      rcx, rbx
+00000001800ee70c call     0x18000bd60
+00000001800ee711 mov      rcx, qword ptr [rip + 0x12bf50]
+00000001800ee718 mov      rdx, rbx
+00000001800ee71b call     qword ptr [rip + 0x106007]
+00000001800ee721 cmp      dword ptr [rbx], 0
+00000001800ee724 mov      r15, rax
+00000001800ee727 jl       0x1800ee73d
+00000001800ee729 sub      qword ptr [rbx], 1
+00000001800ee72d jne      0x1800ee73d
+00000001800ee72f mov      rcx, rbx
+00000001800ee732 call     0x18000bd20
+00000001800ee737 mov      rcx, rbx
+00000001800ee73a call     qword ptr [rax + 0x30]
+00000001800ee73d mov      rax, qword ptr [rbp - 0x70]
+00000001800ee741 mov      edi, 0x60f
+00000001800ee746 mov      r8, r15
+00000001800ee749 mov      rdx, r14
+00000001800ee74c mov      rcx, rsi
+00000001800ee74f mov      dword ptr [rax + 0x28], edi
+00000001800ee752 call     0x1801ddc60
+00000001800ee757 cmp      dword ptr [r14], 0
+00000001800ee75b mov      rbx, rax
+00000001800ee75e jl       0x1800ee774
+00000001800ee760 sub      qword ptr [r14], 1
+00000001800ee764 jne      0x1800ee774
+00000001800ee766 mov      rcx, r14
+00000001800ee769 call     0x18000bd20
+00000001800ee76e mov      rcx, r14
+00000001800ee771 call     qword ptr [rax + 0x30]
+00000001800ee774 cmp      dword ptr [r15], 0
+00000001800ee778 jl       0x1800ee78e
+00000001800ee77a sub      qword ptr [r15], 1
+00000001800ee77e jne      0x1800ee78e
+00000001800ee780 mov      rcx, r15
+00000001800ee783 call     0x18000bd20
+00000001800ee788 mov      rcx, r15
+00000001800ee78b call     qword ptr [rax + 0x30]
+00000001800ee78e test     rbx, rbx
+00000001800ee791 jne      0x1800ee7a7
+00000001800ee793 lea      rdx, [rbp + 0x120]
+00000001800ee79a mov      rcx, rsi
+00000001800ee79d call     0x18000bd70
+00000001800ee7a2 jmp      0x1800ee8c5
+00000001800ee7a7 cmp      dword ptr [rbx], 0
+00000001800ee7aa jl       0x1800ee7c0
+00000001800ee7ac sub      qword ptr [rbx], 1
+00000001800ee7b0 jne      0x1800ee7c0
+00000001800ee7b2 mov      rcx, rbx
+00000001800ee7b5 call     0x18000bd20
+00000001800ee7ba mov      rcx, rbx
+00000001800ee7bd call     qword ptr [rax + 0x30]
+00000001800ee7c0 mov      rcx, rsi
+00000001800ee7c3 call     0x180018200
+00000001800ee7c8 mov      rdx, rax
+00000001800ee7cb mov      rcx, rsi
+00000001800ee7ce test     rax, rax
+00000001800ee7d1 jne      0x1800ee7f0
+00000001800ee7d3 mov      r8, qword ptr [rip + 0x12eb26] # const[576]='Action'
+00000001800ee7da lea      rdx, [rbp + 0x120]
+00000001800ee7e1 call     0x1801dab50
+00000001800ee7e6 mov      edi, 0x612
+00000001800ee7eb jmp      0x1800ee8c5
+00000001800ee7f0 mov      rax, qword ptr [rbp - 0x70]
+00000001800ee7f4 lea      r9, [rbp + 0xa8]
+00000001800ee7fb mov      edi, 0x612
+00000001800ee800 mov      dword ptr [rax + 0x28], edi
+00000001800ee803 mov      rax, qword ptr [rbp - 0x60]
+00000001800ee807 mov      r8, qword ptr [rip + 0x12eb22] # const[582]=('T', ['tap'])
+00000001800ee80e mov      qword ptr [rbp + 0xa8], rax
+00000001800ee815 mov      rax, qword ptr [rip + 0x12eaf4] # const[578]=('T', ['x', 'y'])
+00000001800ee81c mov      qword ptr [rsp + 0x20], rax
+00000001800ee821 mov      qword ptr [rbp + 0xb0], r13
+00000001800ee828 call     0x1801e2fd0
+00000001800ee82d mov      rbx, rax
+00000001800ee830 test     rax, rax
+00000001800ee833 jne      0x1800ee846
+00000001800ee835 lea      rdx, [rbp + 0x120]
+00000001800ee83c mov      rcx, rsi
+00000001800ee83f call     0x18000bd70
+00000001800ee844 jmp      0x1800ee8c5
+00000001800ee846 cmp      dword ptr [r12], 0
+00000001800ee84b jl       0x1800ee862
+00000001800ee84d sub      qword ptr [r12], 1
+00000001800ee852 jne      0x1800ee862
+00000001800ee854 mov      rcx, r12
+00000001800ee857 call     0x18000bd20
+00000001800ee85c mov      rcx, r12
+00000001800ee85f call     qword ptr [rax + 0x30]
+00000001800ee862 mov      r14, qword ptr [rbp - 0x20]
+00000001800ee866 cmp      dword ptr [r14], 0
+00000001800ee86a jl       0x1800ee880
+00000001800ee86c sub      qword ptr [r14], 1
+00000001800ee870 jne      0x1800ee880
+00000001800ee872 mov      rcx, r14
+00000001800ee875 call     0x18000bd20
+00000001800ee87a mov      rcx, r14
+00000001800ee87d call     qword ptr [rax + 0x30]
+00000001800ee880 mov      r13, r12
+00000001800ee883 jmp      0x1800ec64e
+00000001800ee888 lea      rdx, [rbp + 0x120]
+00000001800ee88f call     0x18000bd70
+00000001800ee894 mov      edi, 0x60b
+00000001800ee899 jmp      0x1800ee8c5
+00000001800ee89b lea      rdx, [rbp + 0x120]
+00000001800ee8a2 mov      rcx, rsi
+00000001800ee8a5 call     0x18000bd70
+00000001800ee8aa mov      edi, 0x60b
+00000001800ee8af jmp      0x1800ee8c5
+00000001800ee8b1 lea      rdx, [rbp + 0x120]
+00000001800ee8b8 mov      rcx, rsi
+00000001800ee8bb call     0x18000bd70
+00000001800ee8c0 mov      edi, 0x60a
+00000001800ee8c5 mov      rbx, qword ptr [rbp + 0x120]
+00000001800ee8cc lea      rcx, [rbp + 0x120]
+00000001800ee8d3 call     0x180017100
+00000001800ee8d8 mov      r14, qword ptr [rbp - 0x40]
+00000001800ee8dc test     r14, r14
+00000001800ee8df je       0x1800ee8fb
+00000001800ee8e1 cmp      dword ptr [r14], 0
+00000001800ee8e5 jl       0x1800ee8fb
+00000001800ee8e7 sub      qword ptr [r14], 1
+00000001800ee8eb jne      0x1800ee8fb
+00000001800ee8ed mov      rcx, r14
+00000001800ee8f0 call     0x18000bd20
+00000001800ee8f5 mov      rcx, r14
+00000001800ee8f8 call     qword ptr [rax + 0x30]
+00000001800ee8fb mov      r14, qword ptr [rbp - 0x20]
+00000001800ee8ff cmp      dword ptr [r14], 0
+00000001800ee903 jl       0x1800edf7d
+00000001800ee909 sub      qword ptr [r14], 1
+00000001800ee90d jne      0x1800edf7d
+00000001800ee913 mov      rcx, r14
+00000001800ee916 call     0x18000bd20
+00000001800ee91b mov      rcx, r14
+00000001800ee91e call     qword ptr [rax + 0x30]
+00000001800ee921 mov      r13, qword ptr [rbp - 0x70]
+00000001800ee925 mov      qword ptr [rbp + 0x120], rbx
+00000001800ee92c jmp      0x1800ef1f3
+00000001800ee931 lea      rdx, [rbp + 0x120]
+00000001800ee938 mov      rcx, rsi
+00000001800ee93b call     0x18000bd70
+00000001800ee940 mov      edi, 0x5ef
+00000001800ee945 mov      rbx, qword ptr [rbp + 0x120]
+00000001800ee94c lea      rcx, [rbp + 0x120]
+00000001800ee953 call     0x180017100
+00000001800ee958 mov      r15, qword ptr [rbp + 0x128]
+00000001800ee95f test     r15, r15
+00000001800ee962 je       0x1800ee97e
+00000001800ee964 cmp      dword ptr [r15], 0
+00000001800ee968 jl       0x1800ee97e
+00000001800ee96a sub      qword ptr [r15], 1
+00000001800ee96e jne      0x1800ee97e
+00000001800ee970 mov      rcx, r15
+00000001800ee973 call     0x18000bd20
+00000001800ee978 mov      rcx, r15
+00000001800ee97b call     qword ptr [rax + 0x30]
+00000001800ee97e mov      r14, qword ptr [rbp - 0x40]
+00000001800ee982 cmp      dword ptr [r14], 0
+00000001800ee986 jl       0x1800ee99c
+00000001800ee988 sub      qword ptr [r14], 1
+00000001800ee98c jne      0x1800ee99c
+00000001800ee98e mov      rcx, r14
+00000001800ee991 call     0x18000bd20
+00000001800ee996 mov      rcx, r14
+00000001800ee999 call     qword ptr [rax + 0x30]
+00000001800ee99c mov      r13, qword ptr [rbp - 0x70]
+00000001800ee9a0 mov      r12, qword ptr [rbp - 0x78]
+00000001800ee9a4 mov      qword ptr [rbp + 0x120], rbx
+00000001800ee9ab jmp      0x1800ef1fe
+00000001800ee9b0 mov      rdx, qword ptr [rip + 0x12e541] # const[447]='gang'
+00000001800ee9b7 mov      rcx, rbx
+00000001800ee9ba call     0x1801e9140
+00000001800ee9bf cmp      dword ptr [rbx], 0
+00000001800ee9c2 mov      edi, eax
+00000001800ee9c4 jl       0x1800ee9da
+00000001800ee9c6 sub      qword ptr [rbx], 1
+00000001800ee9ca jne      0x1800ee9da
+00000001800ee9cc mov      rcx, rbx
+00000001800ee9cf call     0x18000bd20
+00000001800ee9d4 mov      rcx, rbx
+00000001800ee9d7 call     qword ptr [rax + 0x30]
+00000001800ee9da cmp      edi, -1
+00000001800ee9dd je       0x1800ee1bf
+00000001800ee9e3 cmp      edi, 1
+00000001800ee9e6 jne      0x1800ef506
+00000001800ee9ec mov      r8, qword ptr [rip + 0x12dcad] # const[180]='buttons'
+00000001800ee9f3 mov      rcx, rsi
+00000001800ee9f6 mov      rdx, qword ptr [rbp - 0x18]
+00000001800ee9fa call     0x1801e3f90
+00000001800ee9ff mov      rbx, rax
+00000001800eea02 mov      rcx, rsi
+00000001800eea05 test     rax, rax
+00000001800eea08 jne      0x1800eea24
+00000001800eea0a lea      rdx, [rbp + 0x120]
+00000001800eea11 call     0x18000bd70
+00000001800eea16 mov      r13, qword ptr [rbp - 0x70]
+00000001800eea1a mov      edi, 0x615
+00000001800eea1f jmp      0x1800ef1f3
+00000001800eea24 mov      rdx, rbx
+00000001800eea27 call     0x1800051b0
+00000001800eea2c cmp      dword ptr [rbx], 0
+00000001800eea2f mov      rdi, rax
+00000001800eea32 jl       0x1800eea48
+00000001800eea34 sub      qword ptr [rbx], 1
+00000001800eea38 jne      0x1800eea48
+00000001800eea3a mov      rcx, rbx
+00000001800eea3d call     0x18000bd20
+00000001800eea42 mov      rcx, rbx
+00000001800eea45 call     qword ptr [rax + 0x30]
+00000001800eea48 test     rdi, rdi
+00000001800eea4b jne      0x1800eea6a
+00000001800eea4d lea      rdx, [rbp + 0x120]
+00000001800eea54 mov      rcx, rsi
+00000001800eea57 call     0x18000bd70
+00000001800eea5c mov      r13, qword ptr [rbp - 0x70]
+00000001800eea60 mov      edi, 0x615
+00000001800eea65 jmp      0x1800ef1f3
+00000001800eea6a mov      rcx, rdi
+00000001800eea6d call     0x1801d61a0
+00000001800eea72 mov      r9, qword ptr [rip + 0x12e8e7] # const[588]='DefaultGameLoop._map_action_coords.<locals>.<genexpr>'
+00000001800eea79 lea      rcx, [rip + 0xaa0]
+00000001800eea80 mov      r8, qword ptr [rip + 0x12e5b9] # const[488]='<genexpr>'
+00000001800eea87 mov      rdx, qword ptr [rip + 0x1336e2]
+00000001800eea8e mov      qword ptr [rbp + 0x50], rax
+00000001800eea92 lea      rax, [rbp + 0x50]
+00000001800eea96 mov      qword ptr [rsp + 0x38], 0x48
+00000001800eea9f mov      qword ptr [rsp + 0x30], 1
+00000001800eeaa8 mov      qword ptr [rsp + 0x28], rax
+00000001800eeaad mov      rax, qword ptr [rip + 0x12d224]
+00000001800eeab4 mov      qword ptr [rsp + 0x20], rax
+00000001800eeab9 call     0x1801d06c0
+00000001800eeabe mov      rbx, rax
+00000001800eeac1 cmp      dword ptr [rdi], 0
+00000001800eeac4 jl       0x1800eeada
+00000001800eeac6 sub      qword ptr [rdi], 1
+00000001800eeaca jne      0x1800eeada
+00000001800eeacc mov      rcx, rdi
+00000001800eeacf call     0x18000bd20
+00000001800eead4 mov      rcx, rdi
+00000001800eead7 call     qword ptr [rax + 0x30]
+00000001800eeada mov      r8, qword ptr [rip + 0x105daf]
+00000001800eeae1 mov      rdx, rbx
+00000001800eeae4 mov      rcx, rsi
+00000001800eeae7 call     0x180017520
+00000001800eeaec cmp      dword ptr [rbx], 0
+00000001800eeaef mov      rdi, rax
+00000001800eeaf2 jl       0x1800eeb08
+00000001800eeaf4 sub      qword ptr [rbx], 1
+00000001800eeaf8 jne      0x1800eeb08
+00000001800eeafa mov      rcx, rbx
+00000001800eeafd call     0x18000bd20
+00000001800eeb02 mov      rcx, rbx
+00000001800eeb05 call     qword ptr [rax + 0x30]
+00000001800eeb08 test     rdi, rdi
+00000001800eeb0b je       0x1800eea4d
+00000001800eeb11 mov      rcx, rdi
+00000001800eeb14 mov      qword ptr [rbp + 0x30], rdi
+00000001800eeb18 call     0x180005000
+00000001800eeb1d cmp      eax, -1
+00000001800eeb20 jne      0x1800eeb3f
+00000001800eeb22 lea      rdx, [rbp + 0x120]
+00000001800eeb29 mov      rcx, rsi
+00000001800eeb2c call     0x18000bd70
+00000001800eeb31 mov      r13, qword ptr [rbp - 0x70]
+00000001800eeb35 mov      edi, 0x616
+00000001800eeb3a jmp      0x1800ef1f3
+00000001800eeb3f test     eax, eax
+00000001800eeb41 je       0x1800ef506
+00000001800eeb47 mov      r8, qword ptr [rip + 0x12dbb2] # const[192]='bbox'
+00000001800eeb4e mov      rdx, rdi
+00000001800eeb51 mov      rcx, rsi
+00000001800eeb54 call     0x1801e3f90
+00000001800eeb59 mov      rbx, rax
+00000001800eeb5c test     rax, rax
+00000001800eeb5f jne      0x1800eeb6d
+00000001800eeb61 lea      rdx, [rbp + 0x120]
+00000001800eeb68 mov      rcx, rsi
+00000001800eeb6b jmp      0x1800eeba0
+00000001800eeb6d mov      rcx, rbx
+00000001800eeb70 call     0x1800052d0
+00000001800eeb75 cmp      dword ptr [rbx], 0
+00000001800eeb78 mov      r14, rax
+00000001800eeb7b jl       0x1800eeb91
+00000001800eeb7d sub      qword ptr [rbx], 1
+00000001800eeb81 jne      0x1800eeb91
+00000001800eeb83 mov      rcx, rbx
+00000001800eeb86 call     0x18000bd20
+00000001800eeb8b mov      rcx, rbx
+00000001800eeb8e call     qword ptr [rax + 0x30]
+00000001800eeb91 lea      rdx, [rbp + 0x120]
+00000001800eeb98 mov      rcx, rsi
+00000001800eeb9b test     r14, r14
+00000001800eeb9e jne      0x1800eebcd
+00000001800eeba0 call     0x18000bd70
+00000001800eeba5 mov      rbx, qword ptr [rbp + 0x120]
+00000001800eebac lea      rcx, [rbp + 0x120]
+00000001800eebb3 mov      edi, 0x617
+00000001800eebb8 call     0x180017100
+00000001800eebbd mov      r13, qword ptr [rbp - 0x70]
+00000001800eebc1 mov      qword ptr [rbp + 0x120], rbx
+00000001800eebc8 jmp      0x1800ef1f3
+00000001800eebcd xor      edi, edi
+00000001800eebcf mov      dword ptr [rsp + 0x20], 4
+00000001800eebd7 xor      r9d, r9d
+00000001800eebda mov      qword ptr [rbp - 0x50], rdi
+00000001800eebde mov      r8, r14
+00000001800eebe1 xor      r13d, r13d
+00000001800eebe4 xor      r12d, r12d
+00000001800eebe7 call     0x180017580
+00000001800eebec mov      r15, rax
+00000001800eebef test     rax, rax
+00000001800eebf2 je       0x1800eec97
+00000001800eebf8 mov      r9d, 1
+00000001800eebfe mov      dword ptr [rsp + 0x20], 4
+00000001800eec06 mov      r8, r14
+00000001800eec09 lea      rdx, [rbp + 0x120]
+00000001800eec10 mov      rcx, rsi
+00000001800eec13 call     0x180017580
+00000001800eec18 mov      rbx, rax
+00000001800eec1b test     rax, rax
+00000001800eec1e je       0x1800eec97
+00000001800eec20 mov      r9d, 2
+00000001800eec26 mov      dword ptr [rsp + 0x20], 4
+00000001800eec2e mov      r8, r14
+00000001800eec31 lea      rdx, [rbp + 0x120]
+00000001800eec38 mov      rcx, rsi
+00000001800eec3b mov      r13, rax
+00000001800eec3e call     0x180017580
+00000001800eec43 test     rax, rax
+00000001800eec46 je       0x1800eec97
+00000001800eec48 mov      r9d, 3
+00000001800eec4e mov      dword ptr [rsp + 0x20], 4
+00000001800eec56 mov      r8, r14
+00000001800eec59 lea      rdx, [rbp + 0x120]
+00000001800eec60 mov      rcx, rsi
+00000001800eec63 mov      r12, rax
+00000001800eec66 call     0x180017580
+00000001800eec6b test     rax, rax
+00000001800eec6e je       0x1800eec97
+00000001800eec70 mov      r9d, 4
+00000001800eec76 mov      qword ptr [rbp - 0x50], rax
+00000001800eec7a mov      r8, r14
+00000001800eec7d lea      rdx, [rbp + 0x120]
+00000001800eec84 mov      rcx, rsi
+00000001800eec87 mov      rdi, rax
+00000001800eec8a call     0x1800176a0
+00000001800eec8f test     al, al
+00000001800eec91 jne      0x1800eed7c
+00000001800eec97 mov      edi, 0x617
+00000001800eec9c mov      rbx, qword ptr [rbp + 0x120]
+00000001800eeca3 lea      rcx, [rbp + 0x120]
+00000001800eecaa call     0x180017100
+00000001800eecaf cmp      dword ptr [r14], 0
+00000001800eecb3 jl       0x1800eecc9
+00000001800eecb5 sub      qword ptr [r14], 1
+00000001800eecb9 jne      0x1800eecc9
+00000001800eecbb mov      rcx, r14
+00000001800eecbe call     0x18000bd20
+00000001800eecc3 mov      rcx, r14
+00000001800eecc6 call     qword ptr [rax + 0x30]
+00000001800eecc9 mov      qword ptr [rbp + 0x120], rbx
+00000001800eecd0 lea      rcx, [rbp + 0x120]
+00000001800eecd7 call     0x180017100
+00000001800eecdc test     r15, r15
+00000001800eecdf je       0x1800eecfb
+00000001800eece1 cmp      dword ptr [r15], 0
+00000001800eece5 jl       0x1800eecfb
+00000001800eece7 sub      qword ptr [r15], 1
+00000001800eeceb jne      0x1800eecfb
+00000001800eeced mov      rcx, r15
+00000001800eecf0 call     0x18000bd20
+00000001800eecf5 mov      rcx, r15
+00000001800eecf8 call     qword ptr [rax + 0x30]
+00000001800eecfb mov      r14, qword ptr [rbp - 0x50]
+00000001800eecff test     r13, r13
+00000001800eed02 je       0x1800eed20
+00000001800eed04 cmp      dword ptr [r13], 0
+00000001800eed09 jl       0x1800eed20
+00000001800eed0b sub      qword ptr [r13], 1
+00000001800eed10 jne      0x1800eed20
+00000001800eed12 mov      rcx, r13
+00000001800eed15 call     0x18000bd20
+00000001800eed1a mov      rcx, r13
+00000001800eed1d call     qword ptr [rax + 0x30]
+00000001800eed20 test     r12, r12
+00000001800eed23 je       0x1800eed41
+00000001800eed25 cmp      dword ptr [r12], 0
+00000001800eed2a jl       0x1800eed41
+00000001800eed2c sub      qword ptr [r12], 1
+00000001800eed31 jne      0x1800eed41
+00000001800eed33 mov      rcx, r12
+00000001800eed36 call     0x18000bd20
+00000001800eed3b mov      rcx, r12
+00000001800eed3e call     qword ptr [rax + 0x30]
+00000001800eed41 test     r14, r14
+00000001800eed44 je       0x1800edf7d
+00000001800eed4a cmp      dword ptr [r14], 0
+00000001800eed4e jl       0x1800edf7d
+00000001800eed54 sub      qword ptr [r14], 1
+00000001800eed58 jne      0x1800edf7d
+00000001800eed5e mov      rcx, r14
+00000001800eed61 call     0x18000bd20
+00000001800eed66 mov      rcx, r14
+00000001800eed69 call     qword ptr [rax + 0x30]
+00000001800eed6c mov      r13, qword ptr [rbp - 0x70]
+00000001800eed70 mov      qword ptr [rbp + 0x120], rbx
+00000001800eed77 jmp      0x1800ef1f3
+00000001800eed7c cmp      dword ptr [r14], 0
+00000001800eed80 jl       0x1800eed96
+00000001800eed82 sub      qword ptr [r14], 1
+00000001800eed86 jne      0x1800eed96
+00000001800eed88 mov      rcx, r14
+00000001800eed8b call     0x18000bd20
+00000001800eed90 mov      rcx, r14
+00000001800eed93 call     qword ptr [rax + 0x30]
+00000001800eed96 mov      ecx, dword ptr [r15]
+00000001800eed99 mov      qword ptr [rbp - 0x10], r15
+00000001800eed9d lea      eax, [rcx + 1]
+00000001800eeda0 test     eax, eax
+00000001800eeda2 je       0x1800eeda9
+00000001800eeda4 mov      dword ptr [r15], eax
+00000001800eeda7 jmp      0x1800eedab
+00000001800eeda9 mov      eax, ecx
+00000001800eedab test     eax, eax
+00000001800eedad js       0x1800eedc3
+00000001800eedaf sub      qword ptr [r15], 1
+00000001800eedb3 jne      0x1800eedc3
+00000001800eedb5 mov      rcx, r15
+00000001800eedb8 call     0x18000bd20
+00000001800eedbd mov      rcx, r15
+00000001800eedc0 call     qword ptr [rax + 0x30]
+00000001800eedc3 mov      ecx, dword ptr [rbx]
+00000001800eedc5 mov      qword ptr [rbp - 8], r13
+00000001800eedc9 lea      eax, [rcx + 1]
+00000001800eedcc test     eax, eax
+00000001800eedce je       0x1800eedd4
+00000001800eedd0 mov      dword ptr [rbx], eax
+00000001800eedd2 jmp      0x1800eedd6
+00000001800eedd4 mov      eax, ecx
+00000001800eedd6 test     eax, eax
+00000001800eedd8 js       0x1800eedee
+00000001800eedda sub      qword ptr [rbx], 1
+00000001800eedde jne      0x1800eedee
+00000001800eede0 mov      rcx, r13
+00000001800eede3 call     0x18000bd20
+00000001800eede8 mov      rcx, r13
+00000001800eedeb call     qword ptr [rax + 0x30]
+00000001800eedee mov      ecx, dword ptr [r12]
+00000001800eedf2 mov      qword ptr [rbp], r12
+00000001800eedf6 lea      eax, [rcx + 1]
+00000001800eedf9 test     eax, eax
+00000001800eedfb je       0x1800eee03
+00000001800eedfd mov      dword ptr [r12], eax
+00000001800eee01 jmp      0x1800eee05
+00000001800eee03 mov      eax, ecx
+00000001800eee05 test     eax, eax
+00000001800eee07 js       0x1800eee1e
+00000001800eee09 sub      qword ptr [r12], 1
+00000001800eee0e jne      0x1800eee1e
+00000001800eee10 mov      rcx, r12
+00000001800eee13 call     0x18000bd20
+00000001800eee18 mov      rcx, r12
+00000001800eee1b call     qword ptr [rax + 0x30]
+00000001800eee1e mov      ecx, dword ptr [rdi]
+00000001800eee20 mov      r14, rdi
+00000001800eee23 mov      qword ptr [rbp - 0x68], rdi
+00000001800eee27 lea      eax, [rcx + 1]
+00000001800eee2a test     eax, eax
+00000001800eee2c je       0x1800eee32
+00000001800eee2e mov      dword ptr [rdi], eax
+00000001800eee30 jmp      0x1800eee34
+00000001800eee32 mov      eax, ecx
+00000001800eee34 test     eax, eax
+00000001800eee36 js       0x1800eee4c
+00000001800eee38 sub      qword ptr [rdi], 1
+00000001800eee3c jne      0x1800eee4c
+00000001800eee3e mov      rcx, rdi
+00000001800eee41 call     0x18000bd20
+00000001800eee46 mov      rcx, rdi
+00000001800eee49 call     qword ptr [rax + 0x30]
+00000001800eee4c mov      rdx, r12
+00000001800eee4f mov      rcx, r15
+00000001800eee52 call     0x1801e6000
+00000001800eee57 mov      rbx, rax
+00000001800eee5a test     rax, rax
+00000001800eee5d jne      0x1800eee87
+00000001800eee5f lea      rdx, [rbp + 0x120]
+00000001800eee66 mov      rcx, rsi
+00000001800eee69 call     0x18000bd70
+00000001800eee6e mov      r15, qword ptr [rbp + 0x128]
+00000001800eee75 mov      edi, 0x618
+00000001800eee7a mov      r13, qword ptr [rbp - 0x70]
+00000001800eee7e mov      r12, qword ptr [rbp - 0x78]
+00000001800eee82 jmp      0x1800ef202
+00000001800eee87 mov      rdx, qword ptr [rip + 0x12d92a] # const[215]=2
+00000001800eee8e mov      rcx, rbx
+00000001800eee91 call     0x1801e7840
+00000001800eee96 cmp      dword ptr [rbx], 0
+00000001800eee99 mov      r15, rax
+00000001800eee9c mov      qword ptr [rbp - 0x60], rax
+00000001800eeea0 jl       0x1800eeeb6
+00000001800eeea2 sub      qword ptr [rbx], 1
+00000001800eeea6 jne      0x1800eeeb6
+00000001800eeea8 mov      rcx, rbx
+00000001800eeeab call     0x18000bd20
+00000001800eeeb0 mov      rcx, rbx
+00000001800eeeb3 call     qword ptr [rax + 0x30]
+00000001800eeeb6 test     r15, r15
+00000001800eeeb9 je       0x1800eee5f
+00000001800eeebb mov      rdx, rdi
+00000001800eeebe mov      qword ptr [rbp + 8], r15
+00000001800eeec2 mov      rcx, r13
+00000001800eeec5 call     0x1801e6000
+00000001800eeeca mov      rbx, rax
+00000001800eeecd test     rax, rax
+00000001800eeed0 jne      0x1800eeefa
+00000001800eeed2 lea      rdx, [rbp + 0x120]
+00000001800eeed9 mov      rcx, rsi
+00000001800eeedc call     0x18000bd70
+00000001800eeee1 mov      r15, qword ptr [rbp + 0x128]
+00000001800eeee8 mov      edi, 0x619
+00000001800eeeed mov      r13, qword ptr [rbp - 0x70]
+00000001800eeef1 mov      r12, qword ptr [rbp - 0x78]
+00000001800eeef5 jmp      0x1800ef202
+00000001800eeefa mov      rdx, qword ptr [rip + 0x12d8b7] # const[215]=2
+00000001800eef01 mov      rcx, rbx
+00000001800eef04 call     0x1801e7840
+00000001800eef09 cmp      dword ptr [rbx], 0
+00000001800eef0c mov      r12, rax
+00000001800eef0f jl       0x1800eef25
+00000001800eef11 sub      qword ptr [rbx], 1
+00000001800eef15 jne      0x1800eef25
+00000001800eef17 mov      rcx, rbx
+00000001800eef1a call     0x18000bd20
+00000001800eef1f mov      rcx, rbx
+00000001800eef22 call     qword ptr [rax + 0x30]
+00000001800eef25 mov      rcx, rsi
+00000001800eef28 test     r12, r12
+00000001800eef2b jne      0x1800eef52
+00000001800eef2d lea      rdx, [rbp + 0x120]
+00000001800eef34 call     0x18000bd70
+00000001800eef39 mov      r15, qword ptr [rbp + 0x128]
+00000001800eef40 mov      edi, 0x619
+00000001800eef45 mov      r13, qword ptr [rbp - 0x70]
+00000001800eef49 mov      r12, qword ptr [rbp - 0x78]
+00000001800eef4d jmp      0x1800ef202
+00000001800eef52 mov      qword ptr [rbp + 0x10], r12
+00000001800eef56 call     0x1800197e0
+00000001800eef5b mov      rcx, rsi
+00000001800eef5e test     rax, rax
+00000001800eef61 jne      0x1800eef8f
+00000001800eef63 mov      r8, qword ptr [rip + 0x12d4e6] # const[106]='logger'
+00000001800eef6a lea      rdx, [rbp + 0x120]
+00000001800eef71 call     0x1801dab50
+00000001800eef76 mov      r15, qword ptr [rbp + 0x128]
+00000001800eef7d mov      edi, 0x61a
+00000001800eef82 mov      r13, qword ptr [rbp - 0x70]
+00000001800eef86 mov      r12, qword ptr [rbp - 0x78]
+00000001800eef8a jmp      0x1800ef202
+00000001800eef8f mov      r8, qword ptr [rip + 0x12d4c2] # const[107]='info'
+00000001800eef96 mov      rdx, rax
+00000001800eef99 call     0x1801e3f90
+00000001800eef9e mov      r14, rax
+00000001800eefa1 mov      rcx, rsi
+00000001800eefa4 test     rax, rax
+00000001800eefa7 jne      0x1800eefc3
+00000001800eefa9 lea      rdx, [rbp + 0x120]
+00000001800eefb0 call     0x18000bd70
+00000001800eefb5 mov      r13, qword ptr [rbp - 0x70]
+00000001800eefb9 mov      edi, 0x61a
+00000001800eefbe jmp      0x1800ef1f3
+00000001800eefc3 mov      rdi, qword ptr [rip + 0x12e38e] # const[587]='         → mapped gang → btn_gang at ('
+00000001800eefca mov      edx, 5
+00000001800eefcf call     0x1801dbd60
+00000001800eefd4 mov      ecx, dword ptr [rdi]
+00000001800eefd6 mov      rbx, rax
+00000001800eefd9 add      ecx, 1
+00000001800eefdc je       0x1800eefe0
+00000001800eefde mov      dword ptr [rdi], ecx
+00000001800eefe0 mov      r8, rdi
+00000001800eefe3 xor      edx, edx
+00000001800eefe5 mov      rcx, rbx
+00000001800eefe8 call     0x18000bd60
+00000001800eefed mov      r8, qword ptr [rip + 0x12d734] # const[197]='.3f'
+00000001800eeff4 mov      rdx, r15
+00000001800eeff7 mov      rcx, rsi
+00000001800eeffa call     0x1801dc7f0
+00000001800eefff test     rax, rax
+00000001800ef002 je       0x1800ef04a
+00000001800ef004 mov      r8, rax
+00000001800ef007 mov      edx, 1
+00000001800ef00c mov      rcx, rbx
+00000001800ef00f call     0x18000bd60
+00000001800ef014 mov      r8, qword ptr [rip + 0x12da55] # const[302]=', '
+00000001800ef01b mov      eax, dword ptr [r8]
+00000001800ef01e add      eax, 1
+00000001800ef021 je       0x1800ef026
+00000001800ef023 mov      dword ptr [r8], eax
+00000001800ef026 mov      edx, 2
+00000001800ef02b mov      rcx, rbx
+00000001800ef02e call     0x18000bd60
+00000001800ef033 mov      r8, qword ptr [rip + 0x12d6ee] # const[197]='.3f'
+00000001800ef03a mov      rdx, r12
+00000001800ef03d mov      rcx, rsi
+00000001800ef040 call     0x1801dc7f0
+00000001800ef045 test     rax, rax
+00000001800ef048 jne      0x1800ef0a2
+00000001800ef04a mov      edi, 0x61a
+00000001800ef04f lea      rdx, [rbp + 0x120]
+00000001800ef056 mov      rcx, rsi
+00000001800ef059 call     0x18000bd70
+00000001800ef05e cmp      dword ptr [r14], 0
+00000001800ef062 jl       0x1800ef078
+00000001800ef064 sub      qword ptr [r14], 1
+00000001800ef068 jne      0x1800ef078
+00000001800ef06a mov      rcx, r14
+00000001800ef06d call     0x18000bd20
+00000001800ef072 mov      rcx, r14
+00000001800ef075 call     qword ptr [rax + 0x30]
+00000001800ef078 cmp      dword ptr [rbx], 0
+00000001800ef07b jl       0x1800ece0c
+00000001800ef081 sub      qword ptr [rbx], 1
+00000001800ef085 jne      0x1800ece0c
+00000001800ef08b mov      rcx, rbx
+00000001800ef08e call     0x18000bd20
+00000001800ef093 mov      rcx, rbx
+00000001800ef096 call     qword ptr [rax + 0x30]
+00000001800ef099 mov      r13, qword ptr [rbp - 0x70]
+00000001800ef09d jmp      0x1800ef1f3
+00000001800ef0a2 mov      r8, rax
+00000001800ef0a5 mov      edx, 3
+00000001800ef0aa mov      rcx, rbx
+00000001800ef0ad call     0x18000bd60
+00000001800ef0b2 mov      r8, qword ptr [rip + 0x12d0a7] # const[12]=')'
+00000001800ef0b9 mov      eax, dword ptr [r8]
+00000001800ef0bc add      eax, 1
+00000001800ef0bf je       0x1800ef0c4
+00000001800ef0c1 mov      dword ptr [r8], eax
+00000001800ef0c4 mov      edx, 4
+00000001800ef0c9 mov      rcx, rbx
+00000001800ef0cc call     0x18000bd60
+00000001800ef0d1 mov      rcx, qword ptr [rip + 0x12b590]
+00000001800ef0d8 mov      rdx, rbx
+00000001800ef0db call     qword ptr [rip + 0x105647]
+00000001800ef0e1 cmp      dword ptr [rbx], 0
+00000001800ef0e4 mov      r15, rax
+00000001800ef0e7 jl       0x1800ef0fd
+00000001800ef0e9 sub      qword ptr [rbx], 1
+00000001800ef0ed jne      0x1800ef0fd
+00000001800ef0ef mov      rcx, rbx
+00000001800ef0f2 call     0x18000bd20
+00000001800ef0f7 mov      rcx, rbx
+00000001800ef0fa call     qword ptr [rax + 0x30]
+00000001800ef0fd mov      r13, qword ptr [rbp - 0x70]
+00000001800ef101 mov      edi, 0x61a
+00000001800ef106 mov      r8, r15
+00000001800ef109 mov      rdx, r14
+00000001800ef10c mov      rcx, rsi
+00000001800ef10f mov      dword ptr [r13 + 0x28], edi
+00000001800ef113 call     0x1801ddc60
+00000001800ef118 cmp      dword ptr [r14], 0
+00000001800ef11c mov      rbx, rax
+00000001800ef11f jl       0x1800ef135
+00000001800ef121 sub      qword ptr [r14], 1
+00000001800ef125 jne      0x1800ef135
+00000001800ef127 mov      rcx, r14
+00000001800ef12a call     0x18000bd20
+00000001800ef12f mov      rcx, r14
+00000001800ef132 call     qword ptr [rax + 0x30]
+00000001800ef135 cmp      dword ptr [r15], 0
+00000001800ef139 jl       0x1800ef14f
+00000001800ef13b sub      qword ptr [r15], 1
+00000001800ef13f jne      0x1800ef14f
+00000001800ef141 mov      rcx, r15
+00000001800ef144 call     0x18000bd20
+00000001800ef149 mov      rcx, r15
+00000001800ef14c call     qword ptr [rax + 0x30]
+00000001800ef14f test     rbx, rbx
+00000001800ef152 je       0x1800ef1e4
+00000001800ef158 cmp      dword ptr [rbx], 0
+00000001800ef15b jl       0x1800ef171
+00000001800ef15d sub      qword ptr [rbx], 1
+00000001800ef161 jne      0x1800ef171
+00000001800ef163 mov      rcx, rbx
+00000001800ef166 call     0x18000bd20
+00000001800ef16b mov      rcx, rbx
+00000001800ef16e call     qword ptr [rax + 0x30]
+00000001800ef171 mov      rcx, rsi
+00000001800ef174 call     0x180018200
+00000001800ef179 mov      rdx, rax
+00000001800ef17c mov      rcx, rsi
+00000001800ef17f test     rax, rax
+00000001800ef182 jne      0x1800ef19e
+00000001800ef184 mov      r8, qword ptr [rip + 0x12e175] # const[576]='Action'
+00000001800ef18b lea      rdx, [rbp + 0x120]
+00000001800ef192 call     0x1801dab50
+00000001800ef197 mov      edi, 0x61b
+00000001800ef19c jmp      0x1800ef1f3
+00000001800ef19e mov      rax, qword ptr [rbp - 0x60]
+00000001800ef1a2 lea      r9, [rbp + 0xb8]
+00000001800ef1a9 mov      edi, 0x61b
+00000001800ef1ae mov      dword ptr [r13 + 0x28], edi
+00000001800ef1b2 mov      r8, qword ptr [rip + 0x12e177] # const[582]=('T', ['tap'])
+00000001800ef1b9 mov      qword ptr [rbp + 0xb8], rax
+00000001800ef1c0 mov      rax, qword ptr [rip + 0x12e149] # const[578]=('T', ['x', 'y'])
+00000001800ef1c7 mov      qword ptr [rsp + 0x20], rax
+00000001800ef1cc mov      qword ptr [rbp + 0xc0], r12
+00000001800ef1d3 call     0x1801e2fd0
+00000001800ef1d8 mov      rbx, rax
+00000001800ef1db test     rax, rax
+00000001800ef1de jne      0x1800ec647
+00000001800ef1e4 lea      rdx, [rbp + 0x120]
+00000001800ef1eb mov      rcx, rsi
+00000001800ef1ee call     0x18000bd70
+00000001800ef1f3 mov      r12, qword ptr [rbp - 0x78]
+00000001800ef1f7 mov      r15, qword ptr [rbp + 0x128]
+00000001800ef1fe mov      r14, qword ptr [rbp - 0x68]
+00000001800ef202 mov      rax, qword ptr [rbp + 0x120]
+00000001800ef209 mov      rbx, qword ptr [rax + 0x28]
+00000001800ef20d test     rbx, rbx
+00000001800ef210 jne      0x1800ef21e
+00000001800ef212 mov      edx, edi
+00000001800ef214 mov      rcx, r13
+00000001800ef217 call     0x1801f30a0
+00000001800ef21c jmp      0x1800ef23b
+00000001800ef21e cmp      qword ptr [rbx + 0x18], r13
+00000001800ef222 je       0x1800ef24a
+00000001800ef224 mov      edx, edi
+00000001800ef226 mov      rcx, r13
+00000001800ef229 call     0x1801f30a0
+00000001800ef22e mov      qword ptr [rax + 0x10], rbx
+00000001800ef232 mov      ecx, dword ptr [rbx]
+00000001800ef234 add      ecx, 1
+00000001800ef237 je       0x1800ef23b
+00000001800ef239 mov      dword ptr [rbx], ecx
+00000001800ef23b mov      rdx, rax
+00000001800ef23e lea      rcx, [rbp + 0x120]
+00000001800ef245 call     0x18000bdb0
+00000001800ef24a mov      rax, qword ptr [rbp + 0x30]
+00000001800ef24e lea      rdx, [rip + 0x11c8ab]
+00000001800ef255 mov      rdi, qword ptr [rbp + 0x38]
+00000001800ef259 mov      rcx, r13
+00000001800ef25c mov      r8, qword ptr [rbp + 0x20]
+00000001800ef260 mov      qword ptr [rsp + 0x90], rax
+00000001800ef268 mov      rax, qword ptr [rbp + 0x48]
+00000001800ef26c mov      qword ptr [rsp + 0x88], r15
+00000001800ef274 mov      qword ptr [rsp + 0x80], rax
+00000001800ef27c mov      rax, qword ptr [rbp + 0x40]
+00000001800ef280 mov      qword ptr [rsp + 0x78], rax
+00000001800ef285 mov      rax, qword ptr [rbp + 0x10]
+00000001800ef289 mov      qword ptr [rsp + 0x70], rax
+00000001800ef28e mov      rax, qword ptr [rbp + 8]
+00000001800ef292 mov      qword ptr [rsp + 0x68], rax
+00000001800ef297 mov      rax, qword ptr [rbp]
+00000001800ef29b mov      qword ptr [rsp + 0x60], r14
+00000001800ef2a0 mov      qword ptr [rsp + 0x58], rax
+00000001800ef2a5 mov      rax, qword ptr [rbp - 8]
+00000001800ef2a9 mov      qword ptr [rsp + 0x50], rax
+00000001800ef2ae mov      rax, qword ptr [rbp - 0x10]
+00000001800ef2b2 mov      qword ptr [rsp + 0x48], rax
+00000001800ef2b7 mov      rax, qword ptr [rbp + 0x28]
+00000001800ef2bb mov      qword ptr [rsp + 0x40], rax
+00000001800ef2c0 mov      rax, qword ptr [rbp + 0x18]
+00000001800ef2c4 mov      qword ptr [rsp + 0x38], r12
+00000001800ef2c9 mov      qword ptr [rsp + 0x30], rax
+00000001800ef2ce mov      rax, qword ptr [rbp - 0x18]
+00000001800ef2d2 mov      qword ptr [rsp + 0x28], rdi
+00000001800ef2d7 mov      rdi, qword ptr [rbp - 0x58]
+00000001800ef2db mov      r9, rdi
+00000001800ef2de mov      qword ptr [rsp + 0x20], rax
+00000001800ef2e3 call     0x1801d5b30
+00000001800ef2e8 mov      rcx, qword ptr [rip + 0x12c909]
+00000001800ef2ef cmp      r13, rcx
+00000001800ef2f2 jne      0x1800ef311
+00000001800ef2f4 cmp      dword ptr [rcx], 0
+00000001800ef2f7 jl       0x1800ef306
+00000001800ef2f9 sub      qword ptr [rcx], 1
+00000001800ef2fd jne      0x1800ef306
+00000001800ef2ff mov      rax, qword ptr [rcx + 8]
+00000001800ef303 call     qword ptr [rax + 0x30]
+00000001800ef306 mov      qword ptr [rip + 0x12c8e7], 0
+00000001800ef311 mov      rcx, rsi
+00000001800ef314 call     0x1800017a0
+00000001800ef319 mov      rcx, qword ptr [rbp + 0x38]
+00000001800ef31d mov      rbx, qword ptr [rbp + 0x120]
+00000001800ef324 mov      qword ptr [rbp + 0x120], 0
+00000001800ef32f test     rcx, rcx
+00000001800ef332 je       0x1800ef346
+00000001800ef334 cmp      dword ptr [rcx], 0
+00000001800ef337 jl       0x1800ef346
+00000001800ef339 sub      qword ptr [rcx], 1
+00000001800ef33d jne      0x1800ef346
+00000001800ef33f mov      rax, qword ptr [rcx + 8]
+00000001800ef343 call     qword ptr [rax + 0x30]
+00000001800ef346 mov      rcx, qword ptr [rbp + 0x18]
+00000001800ef34a test     rcx, rcx
+00000001800ef34d je       0x1800ef361
+00000001800ef34f cmp      dword ptr [rcx], 0
+00000001800ef352 jl       0x1800ef361
+00000001800ef354 sub      qword ptr [rcx], 1
+00000001800ef358 jne      0x1800ef361
+00000001800ef35a mov      rax, qword ptr [rcx + 8]
+00000001800ef35e call     qword ptr [rax + 0x30]
+00000001800ef361 test     r12, r12
+00000001800ef364 je       0x1800ef37f
+00000001800ef366 cmp      dword ptr [r12], 0
+00000001800ef36b jl       0x1800ef37f
+00000001800ef36d sub      qword ptr [r12], 1
+00000001800ef372 jne      0x1800ef37f
+00000001800ef374 mov      rax, qword ptr [r12 + 8]
+00000001800ef379 mov      rcx, r12
+00000001800ef37c call     qword ptr [rax + 0x30]
+00000001800ef37f mov      rcx, qword ptr [rbp + 0x28]
+00000001800ef383 test     rcx, rcx
+00000001800ef386 je       0x1800ef39a
+00000001800ef388 cmp      dword ptr [rcx], 0
+00000001800ef38b jl       0x1800ef39a
+00000001800ef38d sub      qword ptr [rcx], 1
+00000001800ef391 jne      0x1800ef39a
+00000001800ef393 mov      rax, qword ptr [rcx + 8]
+00000001800ef397 call     qword ptr [rax + 0x30]
+00000001800ef39a mov      rcx, qword ptr [rbp - 0x10]
+00000001800ef39e test     rcx, rcx
+00000001800ef3a1 je       0x1800ef3b5
+00000001800ef3a3 cmp      dword ptr [rcx], 0
+00000001800ef3a6 jl       0x1800ef3b5
+00000001800ef3a8 sub      qword ptr [rcx], 1
+00000001800ef3ac jne      0x1800ef3b5
+00000001800ef3ae mov      rax, qword ptr [rcx + 8]
+00000001800ef3b2 call     qword ptr [rax + 0x30]
+00000001800ef3b5 mov      rcx, qword ptr [rbp - 8]
+00000001800ef3b9 test     rcx, rcx
+00000001800ef3bc je       0x1800ef3d0
+00000001800ef3be cmp      dword ptr [rcx], 0
+00000001800ef3c1 jl       0x1800ef3d0
+00000001800ef3c3 sub      qword ptr [rcx], 1
+00000001800ef3c7 jne      0x1800ef3d0
+00000001800ef3c9 mov      rax, qword ptr [rcx + 8]
+00000001800ef3cd call     qword ptr [rax + 0x30]
+00000001800ef3d0 mov      rcx, qword ptr [rbp]
+00000001800ef3d4 test     rcx, rcx
+00000001800ef3d7 je       0x1800ef3eb
+00000001800ef3d9 cmp      dword ptr [rcx], 0
+00000001800ef3dc jl       0x1800ef3eb
+00000001800ef3de sub      qword ptr [rcx], 1
+00000001800ef3e2 jne      0x1800ef3eb
+00000001800ef3e4 mov      rax, qword ptr [rcx + 8]
+00000001800ef3e8 call     qword ptr [rax + 0x30]
+00000001800ef3eb test     r14, r14
+00000001800ef3ee je       0x1800ef406
+00000001800ef3f0 cmp      dword ptr [r14], 0
+00000001800ef3f4 jl       0x1800ef406
+00000001800ef3f6 sub      qword ptr [r14], 1
+00000001800ef3fa jne      0x1800ef406
+00000001800ef3fc mov      rax, qword ptr [r14 + 8]
+00000001800ef400 mov      rcx, r14
+00000001800ef403 call     qword ptr [rax + 0x30]
+00000001800ef406 mov      rcx, qword ptr [rbp + 8]
+00000001800ef40a test     rcx, rcx
+00000001800ef40d je       0x1800ef421
+00000001800ef40f cmp      dword ptr [rcx], 0
+00000001800ef412 jl       0x1800ef421
+00000001800ef414 sub      qword ptr [rcx], 1
+00000001800ef418 jne      0x1800ef421
+00000001800ef41a mov      rax, qword ptr [rcx + 8]
+00000001800ef41e call     qword ptr [rax + 0x30]
+00000001800ef421 mov      rcx, qword ptr [rbp + 0x10]
+00000001800ef425 test     rcx, rcx
+00000001800ef428 je       0x1800ef43c
+00000001800ef42a cmp      dword ptr [rcx], 0
+00000001800ef42d jl       0x1800ef43c
+00000001800ef42f sub      qword ptr [rcx], 1
+00000001800ef433 jne      0x1800ef43c
+00000001800ef435 mov      rax, qword ptr [rcx + 8]
+00000001800ef439 call     qword ptr [rax + 0x30]
+00000001800ef43c mov      rcx, qword ptr [rbp + 0x40]
+00000001800ef440 test     rcx, rcx
+00000001800ef443 je       0x1800ef457
+00000001800ef445 cmp      dword ptr [rcx], 0
+00000001800ef448 jl       0x1800ef457
+00000001800ef44a sub      qword ptr [rcx], 1
+00000001800ef44e jne      0x1800ef457
+00000001800ef450 mov      rax, qword ptr [rcx + 8]
+00000001800ef454 call     qword ptr [rax + 0x30]
+00000001800ef457 mov      rcx, qword ptr [rbp + 0x48]
+00000001800ef45b test     rcx, rcx
+00000001800ef45e je       0x1800ef472
+00000001800ef460 cmp      dword ptr [rcx], 0
+00000001800ef463 jl       0x1800ef472
+00000001800ef465 sub      qword ptr [rcx], 1
+00000001800ef469 jne      0x1800ef472
+00000001800ef46b mov      rax, qword ptr [rcx + 8]
+00000001800ef46f call     qword ptr [rax + 0x30]
+00000001800ef472 test     r15, r15
+00000001800ef475 je       0x1800ef48d
+00000001800ef477 cmp      dword ptr [r15], 0
+00000001800ef47b jl       0x1800ef48d
+00000001800ef47d sub      qword ptr [r15], 1
+00000001800ef481 jne      0x1800ef48d
+00000001800ef483 mov      rax, qword ptr [r15 + 8]
+00000001800ef487 mov      rcx, r15
+00000001800ef48a call     qword ptr [rax + 0x30]
+00000001800ef48d mov      rcx, qword ptr [rbp + 0x30]
+00000001800ef491 test     rcx, rcx
+00000001800ef494 je       0x1800ef4a8
+00000001800ef496 cmp      dword ptr [rcx], 0
+00000001800ef499 jl       0x1800ef4a8
+00000001800ef49b sub      qword ptr [rcx], 1
+00000001800ef49f jne      0x1800ef4a8
+00000001800ef4a1 mov      rax, qword ptr [rcx + 8]
+00000001800ef4a5 call     qword ptr [rax + 0x30]
+00000001800ef4a8 mov      qword ptr [rbp + 0x120], rbx
+00000001800ef4af mov      rcx, qword ptr [rbp + 0x20]
+00000001800ef4b3 cmp      dword ptr [rcx], 0
+00000001800ef4b6 jl       0x1800ef4c5
+00000001800ef4b8 sub      qword ptr [rcx], 1
+00000001800ef4bc jne      0x1800ef4c5
+00000001800ef4be mov      rax, qword ptr [rcx + 8]
+00000001800ef4c2 call     qword ptr [rax + 0x30]
+00000001800ef4c5 cmp      dword ptr [rdi], 0
+00000001800ef4c8 jl       0x1800ef4da
+00000001800ef4ca sub      qword ptr [rdi], 1
+00000001800ef4ce jne      0x1800ef4da
+00000001800ef4d0 mov      rax, qword ptr [rdi + 8]
+00000001800ef4d4 mov      rcx, rdi
+00000001800ef4d7 call     qword ptr [rax + 0x30]
+00000001800ef4da mov      rcx, qword ptr [rbp - 0x18]
+00000001800ef4de cmp      dword ptr [rcx], 0
+00000001800ef4e1 jl       0x1800ef4f0
+00000001800ef4e3 sub      qword ptr [rcx], 1
+00000001800ef4e7 jne      0x1800ef4f0
+00000001800ef4e9 mov      rax, qword ptr [rcx + 8]
+00000001800ef4ed call     qword ptr [rax + 0x30]
+00000001800ef4f0 lea      rdx, [rbp + 0x120]
+00000001800ef4f7 mov      rcx, rsi
+00000001800ef4fa call     0x18000bd80
+00000001800ef4ff xor      eax, eax
+00000001800ef501 jmp      0x1800ec838
+00000001800ef506 mov      eax, dword ptr [r14]
+00000001800ef509 mov      rbx, r14
+00000001800ef50c add      eax, 1
+00000001800ef50f je       0x1800ec652
+00000001800ef515 mov      dword ptr [r14], eax
+00000001800ef518 jmp      0x1800ec652

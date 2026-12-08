@@ -1,0 +1,9 @@
+Source observed: D:/EDY_桌面/MAJIANG/解包/WeileMahjongBot/logs/games/round_1_20261113_184931.log
+This is an excerpt preserved from the initial tool read before native log rotation removed the source file. It is not a full original-log snapshot. The original592-byte GameEnd packet remains available and is separately archived and verified.
+
+1153: 2026-11-13 18:50:22 [INFO] pid=21144   [点炮!!!] P2 胡牌 4条 (P3放炮)
+1676: 2026-11-13 18:50:41 [INFO] pid=21144   [自摸!!!] P0 自摸 5筒
+2074: 2026-11-13 18:50:47 [INFO] pid=21144   [自摸!!!] P1 自摸 1筒
+2082: 2026-11-13 18:50:47 [INFO] pid=21144   [HuInfo] 我的胡牌: 1筒 门清 x4倍
+2099: 2026-11-13 18:50:47 [INFO] pid=21144          本局盈亏: P0=2000000 P1=0 P2=0 P3=-2000000  (大厅=币/亲友场=分)
+2146: 2026-11-13 18:50:48 [INFO] [GameStats] 本局结束: 时长=73.0s 自动打=73.0s 胜负=draw 座位=1 各家得分=[2000000, 0, 0, -2000000] 房间类型=公共场 结算={'room_type': '公共场', 'end_type': 0, 'end_name': '正常胡', 'won_players': [0, 1, 2], 'money': [16408802, 34529800, 22204344, 18300000], 'hu_scores': [2000000, 0, 0, -2000000], 'net_scores': [2000000, 0, 0, -2000000]}

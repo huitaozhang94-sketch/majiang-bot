@@ -53,3 +53,17 @@ __pycache__/
 # === 编辑器 / 系统 ===
 .DS_Store
 Thumbs.db
+
+# === 上传缓存 / 临时凭据 ===
+.blob_cache.json
+.blob_cache.json.tmp
+.token
+
+# === 归档数据 ===
+/data/diagnostics/
+/data/**/*.pyc
+/data/**/__pycache__/
+
+# 归档数据里的日志/转储放行（覆盖上面的 *.log / *.jsonl 规则）
+!/data/20261208/games/*.log
+!/data/20261208/decide/*.jsonl

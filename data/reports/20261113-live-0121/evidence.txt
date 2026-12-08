@@ -1,0 +1,173 @@
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:173 [auto_before]
+2026-11-13 01:22:02 [INFO] pid=832   [换三张→] body(5B): 01 00 06 09 09
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:174 [auto_before]
+2026-11-13 01:22:02 [INFO] pid=832   >>[换三张→] msgSeq=1 换出: 6万,9万,9万<< raw=['0x06', '0x09', '0x09']<<
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:608 [auto_before]
+2026-11-13 01:22:31 [INFO] pid=832   [我们→] type=37 len=28 card=1条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:610 [auto_before]
+2026-11-13 01:22:31 [INFO] pid=832   >>P2<<[0x0009] 出牌 1条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:819 [auto_before]
+2026-11-13 01:22:43 [INFO] pid=832   [我们→] type=37 len=28 card=5万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:821 [auto_before]
+2026-11-13 01:22:44 [INFO] pid=832   >>P2<<[0x0011] 出牌 5万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:924 [auto_before]
+2026-11-13 01:22:51 [INFO] pid=832   [我们→] type=37 len=28 card=8条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:928 [auto_before]
+2026-11-13 01:22:51 [INFO] pid=832   >>P2<<[0x0015] 出牌 8条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:1096 [auto_before]
+2026-11-13 01:23:01 [INFO] pid=832   [我们→] type=37 len=28 card=9条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:1098 [auto_before]
+2026-11-13 01:23:01 [INFO] pid=832   >>P2<<[0x001d] 出牌 9条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:1299 [auto_before]
+2026-11-13 01:23:13 [INFO] pid=832   [我们→] type=37 len=28 card=2筒
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:1301 [auto_before]
+2026-11-13 01:23:13 [INFO] pid=832   >>P2<<[0x0025] 出牌 2筒
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:1349 [auto_before]
+2026-11-13 01:23:15 [INFO] pid=832   [自摸!!!] P0 自摸 9万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:1353 [auto_before]
+2026-11-13 01:23:15 [INFO] pid=832   >>P2: 无 x-2倍 分数=-500000 根数=0 顺序=0
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:1449 [manual]
+2026-11-13 01:23:19 [INFO] [UI] 自动打牌: 关闭
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:1536 [manual]
+2026-11-13 01:23:21 [INFO] pid=832   [我们→] type=37 len=28 card=8条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:1538 [manual]
+2026-11-13 01:23:21 [INFO] pid=832   >>P2<<[0x002c] 出牌 8条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:2063 [manual]
+2026-11-13 01:23:30 [INFO] pid=832   [我们→] type=37 len=28 card=6万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:2093 [manual]
+2026-11-13 01:23:32 [INFO] pid=832   >>P2<<[0x0032] 出牌 6万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:2458 [manual]
+2026-11-13 01:23:38 [INFO] pid=832   [我们→] type=37 len=28 card=4万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:2462 [manual]
+2026-11-13 01:23:38 [INFO] pid=832   >>P2<<[0x0038] 出牌 4万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:3104 [manual]
+2026-11-13 01:23:46 [INFO] pid=832   [我们→] type=37 len=28 card=6条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:3119 [manual]
+2026-11-13 01:23:46 [INFO] pid=832   >>P2<<[0x003e] 出牌 6条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:3388 [manual]
+2026-11-13 01:23:48 [INFO] pid=832   [杠信息] P3 补杠 1条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:3393 [manual]
+2026-11-13 01:23:48 [INFO] pid=832   >>P2: 杠分=-250000 x-1倍 金币=4050000
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:3901 [manual]
+2026-11-13 01:23:54 [INFO] pid=832   [自摸!!!] P1 自摸 8万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:3905 [manual]
+2026-11-13 01:23:54 [INFO] pid=832   >>P2: 无 x-4倍 分数=-1000000 根数=0 顺序=0
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:4420 [manual]
+2026-11-13 01:24:02 [INFO] pid=832   >>P2<<[0x0045] 杠 9筒
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:4427 [manual]
+2026-11-13 01:24:02 [INFO] pid=832   [杠信息] P2 暗杠 9筒
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:4430 [manual]
+2026-11-13 01:24:02 [INFO] pid=832   >>P2: 杠分=500000 x2倍 金币=3550000
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:4437 [manual]
+2026-11-13 01:24:02 [INFO] pid=832   >>P2<<[0x0046] + 9条(杠摸)
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:4598 [manual]
+2026-11-13 01:24:04 [INFO] pid=832   [我们→] type=37 len=28 card=9条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:4608 [manual]
+2026-11-13 01:24:04 [INFO] pid=832   >>P2<<[0x0047] 出牌 9条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:5328 [manual]
+2026-11-13 01:24:12 [INFO] pid=832   [我们→] type=37 len=28 card=2万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:5437 [manual]
+2026-11-13 01:24:14 [INFO] pid=832   >>P2<<[0x004b] 出牌 2万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6093 [manual]
+2026-11-13 01:24:21 [INFO] pid=832   [我们→] type=37 len=28 card=6条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6097 [manual]
+2026-11-13 01:24:21 [INFO] pid=832   >>P2<<[0x004f] 出牌 6条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6132 [auto_after]
+2026-11-13 01:24:22 [INFO] [UI] 自动打牌: 开启
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6223 [auto_after]
+2026-11-13 01:24:25 [INFO] pid=832   [我们→] type=37 len=28 card=2万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6225 [auto_after]
+2026-11-13 01:24:25 [INFO] pid=832   >>P2<<[0x0053] 出牌 2万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6333 [auto_after]
+2026-11-13 01:24:28 [INFO] pid=832   [我们→] type=37 len=28 card=5条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6335 [auto_after]
+2026-11-13 01:24:28 [INFO] pid=832   >>P2<<[0x0057] 出牌 5条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6446 [auto_after]
+2026-11-13 01:24:32 [INFO] pid=832   [我们→] type=37 len=28 card=3万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6448 [auto_after]
+2026-11-13 01:24:32 [INFO] pid=832   >>P2<<[0x005b] 出牌 3万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6510 [auto_after]
+2026-11-13 01:24:34 [INFO] pid=832   >>P2<<[0x005e] 杠 8筒,8筒,8筒,8筒 from P3
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6518 [auto_after]
+2026-11-13 01:24:34 [INFO] pid=832   [杠信息] P2 明杠 8筒 from P3
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6522 [auto_after]
+2026-11-13 01:24:34 [INFO] pid=832   >>P2: 杠分=500000 x2倍 金币=4050000
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6528 [auto_after]
+2026-11-13 01:24:34 [INFO] pid=832   >>P2<<[0x005f] + 4条(杠摸)
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6695 [auto_after]
+2026-11-13 01:24:37 [INFO] pid=832   [我们→] type=37 len=28 card=4条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6697 [auto_after]
+2026-11-13 01:24:38 [INFO] pid=832   >>P2<<[0x0060] 出牌 4条
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6789 [auto_after]
+2026-11-13 01:24:41 [INFO] pid=832   [我们→] type=37 len=28 card=1万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6791 [auto_after]
+2026-11-13 01:24:41 [INFO] pid=832   >>P2<<[0x0064] 出牌 1万
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6893 [auto_after]
+2026-11-13 01:24:45 [INFO] pid=832   [点炮!!!] P2 胡牌 6筒 (P3放炮)
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6896 [auto_after]
+2026-11-13 01:24:45 [INFO] pid=832   >>P2: 清对+根 x32倍 分数=4050000 根数=2 顺序=3
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6901 [auto_after]
+2026-11-13 01:24:45 [INFO] pid=832   [HuInfo] 我的胡牌: 6筒 清对+根 x32倍
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6920 [auto_after]
+2026-11-13 01:24:45 [INFO] pid=832          本局盈亏: P0=1500000 P1=1250000 P2=3300000 P3=-6050000  (大厅=币/亲友场=分)
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:6961 [auto_after]
+2026-11-13 01:24:47 [INFO] [GameStats] 本局结束: 时长=165.1s 自动打=101.0s 胜负=win 座位=2 各家得分=[1500000, 1250000, 3300000, -6050000] 房间类型=公共场 结算={'room_type': '公共场', 'end_type': 1, 'end_name': '自摸', 'won_players': [0, 1, 2], 'money': [9750000, 8506749, 8100000, 3300000], 'hu_scores': [1500000, 1250000, 3300000, -6050000], 'net_scores': [1500000, 1250000, 3300000, -6050000]}
+
+D:\EDY_桌面\MAJIANG\解包\WeileMahjongBot\logs\games\round_2_20261113_012155.log:7017 [auto_after]
+2026-11-13 01:24:47 [INFO] [UI] 自动打牌: 关闭

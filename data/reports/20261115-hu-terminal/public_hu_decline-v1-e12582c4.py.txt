@@ -1,0 +1,121 @@
+"""Fixed PUBLIC first action after declining an observed Hu offer, offline only.
+
+Ron chooses Guo without loading an actor. Zimo explicitly calls the public
+discard routine, then the same native BH postprocessor, then maps against the
+ORIGINAL legal menu. It never calls live_baseline_action/decide_state, rewrites
+has_drawn/quote/menu, or compares legal kongs. Global cache scopes require a
+single-threaded offline worker. No environment/seed/future parameter exists.
+"""
+import copy
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import sys
+from types import SimpleNamespace
+import uuid
+
+HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[1]
+STOCK_PATH=HERE/'public_hu_stock.py';STOCK_SHA='c74b2c38f2d1fe21f34ef4ba412ddb2374cbaaf49f0a6043ac400d6e594110f2'
+L_PATH=ROOT/'diagnostics/20261114-immediate-risk-labels/risk_labels.py'
+L_SHA='d59c9ad7206024157fff8ccdb5eb53836e5166f14bf2916e36606a93d4ae5d02'
+MANIFEST=ROOT/'backups/capped-selfdraw-v1-2befb4ea042ccd42/source_manifest.json'
+MANIFEST_SHA='793873542bf0dfa0eeaefa0aea87adecf2aaabbc17af9dcabc9e89ab3731316c'
+TREE='2befb4ea042ccd42ba6f3a181dd9ba8483505403273ed52a25165db676bf5d4b'
+BIG_HAND={'level':2,'step_penalty':.5,'min_draws':8}
+KNOWN_ROOM={'byDuiDuiHu2Fan':1,'byKaErTiao':0,'byHuJueZhangJiaFan':1,'byHaiDiLao':1,
+            'byCaGua':1,'byMenQingZhongZhang':1,'byFengDing':5,'byZiMoJiaBei':2}
+PROFILE='offline-public-zimo-direct-discard-plus-explicit-BH-fourLRU-cold-H-W50k10k-no-environment-patch-v1'
+_DEFAULT=None
+
+
+def need(ok,message):
+    if not ok:raise ValueError(message)
+def sha(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+def digest(value):return hashlib.sha256(json.dumps(json.loads(json.dumps(value,allow_nan=False)),sort_keys=True,
+    separators=(',',':'),ensure_ascii=False,allow_nan=False).encode()).hexdigest()
+def module(name,path,expected):
+    need(sha(path)==expected,'frozen source changed: '+str(path))
+    s=importlib.util.spec_from_file_location(name,path);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
+Stock=module('hu_decline_public_stock',STOCK_PATH,STOCK_SHA)
+
+
+def native_apis():
+    """Source-only lazy imports. This function never calls an actor or oracle."""
+    global _DEFAULT
+    need(sha(MANIFEST)==MANIFEST_SHA,'source52 manifest changed')
+    manifest=json.loads(MANIFEST.read_text(encoding='utf8'));files=manifest['files']
+    need(manifest['source_tree_sha256']==TREE and len(files)==52,'wrong source52')
+    actual={p.relative_to(ROOT).as_posix() for d in ('engine','srv','training') for p in (ROOT/d).glob('*.py')}
+    need(actual==set(files),'current source52 set changed')
+    for name,h in files.items():need(sha(ROOT/name)==h,'source52 changed: '+name)
+    need(sha(L_PATH)==L_SHA,'public canonical adapter changed')
+    if _DEFAULT is None:
+        sys.dont_write_bytecode=True;sys.pycache_prefix=str(HERE/'.unused-decline-bytecode'/uuid.uuid4().hex)
+        sys.path[:0]=[str(ROOT),str(ROOT/'engine'),str(ROOT/'srv')]
+        from srv import decider as D
+        from training import runner as R,fast_shanten as H,fast_waits as W
+        L=module('hu_decline_public_canonical_only',L_PATH,L_SHA)
+        _DEFAULT=SimpleNamespace(D=D,R=R,H=H,W=W,canonical_state=L.canonical_state)
+    aliases={Path(p).stem for p in files if Path(p).stem!='__init__'}
+    for name,m in tuple(sys.modules.items()):
+        if name.split('.')[0] in ('engine','srv','training') or name in aliases:
+            path=getattr(m,'__file__',None)
+            if path:need(Path(path).resolve().is_relative_to(ROOT) and Path(path).resolve().relative_to(ROOT).as_posix() in files,
+                         'non-frozen runtime module alias: '+name)
+    return _DEFAULT
+
+
+def _clear(api):
+    caches={'H._xiangting_cached':api.H._xiangting_cached,'H._options':api.H._options,
+            'D.V._fan':api.D.V._fan,'D._exchange_choice':api.D._exchange_choice}
+    for fn in caches.values():fn.cache_clear()
+    stamp={name:fn.cache_info()._asdict() for name,fn in caches.items()}
+    need(all(s['hits']==s['misses']==s['currsize']==0 for s in stamp.values()),'discard caches not cold')
+    return stamp
+
+
+def select_decline(body,*,_api=None):
+    """Return one fixed lawful semantic action, or raise without fallback.
+
+    All manual_plan fields, including auto, are outside this original TRAIN48
+    schema. Gang actions remain in the original request and are returned as
+    uncompared alternatives; this function does not certify optimal decline.
+    """
+    need(isinstance(body,dict) and 'manual_plan' not in body,'manual_plan unsupported in this experiment')
+    public=Stock.public_body(body);before=digest(public);s=public['state']
+    need(public.get('big_hand')==BIG_HAND and public.get('use_rl') is False and s.get('use_rl') is False,
+         'known BH2/.5/8 and RLoff controls required')
+    room=s.get('room_options');need(isinstance(room,dict) and all(type(room.get(k)) is int and room[k]==v for k,v in KNOWN_ROOM.items()),
+         'known observed-room options required')
+    stock=Stock.audit(public);phase=stock['phase'];legal=copy.deepcopy(public['legal_actions'])
+    result={'baseline_win_action':{'type':'zimo' if phase=='zimo' else 'hu'},'decline_action':{'type':'guo'},
+        'root_public_request':copy.deepcopy(public),'public_sha256':before,'stock':stock,'method':'ron_guo',
+        'execution_profile':'toy-injected-public-decline-not-policy-evidence' if _api is not None else PROFILE,
+        'native_discard_calls':0,'bh_post_calls':0,'trace':[],
+        'cache_isolation':{'before_discard':{},'fresh_waits_limits':None,'environment_patched':False},
+        'uncompared_legal_gangs':[copy.deepcopy(a) for a in legal if a['type']=='gang'],
+        'gangs_compared':False,'optimal_decline_certified':False,'production_eligible':False}
+    if phase=='ron':
+        need(result['decline_action'] in legal,'Ron Guo missing from original menu');return result
+    api=_api if _api is not None else native_apis();query=copy.deepcopy(public)
+    state=api.canonical_state(query);need(query==public,'canonical adapter mutated public request')
+    hand=api.D.hand_from_state(state);mk=len(state['melds']);state_before=copy.deepcopy(state)
+    stamp=_clear(api)
+    with api.H.offline_acceleration(),api.W.offline_cache(hu_maxsize=50000,waits_maxsize=10000,patch_environment=False):
+        request=copy.deepcopy(public)
+        response=api.D.decide_discard(hand,mk,state,['discard'],request=request)
+        need(request==public and state==state_before,'discard routine mutated request/state')
+        need(isinstance(response,dict) and response.get('action_type')=='discard','discard routine returned wait/non-discard; no fallback')
+        request=copy.deepcopy(public);raw=copy.deepcopy(response)
+        final=api.D.BH.apply_big_hand(request,copy.deepcopy(response))
+        need(request==public,'BH post mutated full original request')
+        need(isinstance(final,dict) and final.get('action_type')=='discard','BH post returned non-discard; no fallback')
+        mapped=api.R.map_live_action(final,copy.deepcopy(legal))
+        need(isinstance(mapped,dict) and mapped.get('type')=='discard' and mapped in legal,'mapped discard outside original legal menu')
+    need(digest(body)==before and digest(public)==before,'original public request changed')
+    result.update(decline_action=copy.deepcopy(mapped),method='zimo_direct_discard_then_explicit_BH',native_discard_calls=1,bh_post_calls=1,
+        trace=[{'component':'D.decide_discard','response':raw},{'component':'D.BH.apply_big_hand','response':copy.deepcopy(final)},
+               {'component':'R.map_live_action','action':copy.deepcopy(mapped)}],
+        cache_isolation={'before_discard':stamp,'fresh_waits_limits':[50000,10000],'environment_patched':False})
+    return result

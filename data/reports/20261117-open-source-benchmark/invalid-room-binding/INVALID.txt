@@ -1,0 +1,1 @@
+Aborted: partial public room_options failed clear16 binding. No profit conclusion. Candidate algorithms unchanged. Corrected fresh run uses frozen NetBloodBattleEnv and seeds4220000..15; N16 retained.

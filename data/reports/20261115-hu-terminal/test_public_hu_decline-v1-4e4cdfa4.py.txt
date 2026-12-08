@@ -1,0 +1,124 @@
+"""Injected public-only first-action toys, never actual policy or simulation."""
+import copy
+from contextlib import contextmanager
+from functools import lru_cache
+import importlib.util
+from pathlib import Path
+from types import SimpleNamespace
+import unittest
+from unittest.mock import patch
+
+HERE=Path(__file__).resolve().parent
+
+
+class DeclineTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        path=HERE/'public_hu_decline.py'
+        if not path.exists():raise AssertionError('public decline selector missing')
+        s=importlib.util.spec_from_file_location('public_hu_decline_toy',path)
+        cls.m=importlib.util.module_from_spec(s);s.loader.exec_module(cls.m)
+
+    def body(self,ron=False,gang=False):
+        hand=list(range(13 if ron else 14))
+        s={'my_index':0,'current_player':0,'stage':'hu_response' if ron else 'discard',
+           'has_drawn':not ron,'is_my_turn':not ron,'use_rl':False,'hand':hand,'melds':[],
+           'opponent_melds':[[],[],[],[]],'river':[13] if ron else [],'remaining_tiles':55,'won_players':[],
+           'pending_source':1 if ron else None,'pending_kind':'discard' if ron else None,'current_tile':13 if ron else None,
+           'room_options':dict(self.m.KNOWN_ROOM),
+           'win_offer':{'kind':'hu' if ron else 'zimo','payment_per_payer':8,'payers':1 if ron else 3,'total_income':8 if ron else 24}}
+        legal=[{'type':'hu'},{'type':'guo'}] if ron else [{'type':'discard','tile':0},{'type':'discard','tile':1},{'type':'zimo'}]
+        if gang:legal.append({'type':'gang','tile':5,'kind':'an'})
+        return {'state':s,'available':list(dict.fromkeys(a['type'] for a in legal)),'legal_actions':legal,
+                'use_rl':False,'big_hand':{'level':2,'step_penalty':.5,'min_draws':8}}
+
+    def api(self,b,*,failure=None):
+        calls=[]
+        def cache(n):
+            @lru_cache(maxsize=n)
+            def f(x):return x
+            f(1);return f
+        @contextmanager
+        def h():
+            calls.append('Henter')
+            try:yield
+            finally:calls.append('Hexit')
+        @contextmanager
+        def w(**kwargs):
+            self.assertEqual(kwargs['hu_maxsize'],50000);self.assertEqual(kwargs['waits_maxsize'],10000)
+            calls.append('Wenter')
+            try:yield
+            finally:calls.append('Wexit')
+        def canonical(body):
+            self.assertEqual(body,b);return copy.deepcopy(body['state'])
+        def discard(hand,meld_k,state,available,*,request):
+            calls.append('D');self.assertEqual(available,['discard']);self.assertEqual(request,b)
+            self.assertEqual(state['win_offer'],b['state']['win_offer']);self.assertIs(state['has_drawn'],True)
+            self.assertEqual(request['available'],b['available']);self.assertEqual(request['legal_actions'],b['legal_actions'])
+            if failure=='exception':raise RuntimeError('original discard failure')
+            if failure=='mutate':request['state']['has_drawn']=False
+            return {'action_type':'wait' if failure=='wait' else 'discard','tile':0}
+        def bh(request,response):
+            calls.append('BH');self.assertEqual(request,b);self.assertEqual(response['tile'],0)
+            self.assertEqual(request['state']['win_offer'],b['state']['win_offer'])
+            return {'action_type':'discard','tile':26 if failure=='illegal' else 1}
+        def mapped(response,legal):
+            calls.append('map');self.assertEqual(legal,b['legal_actions']);return {'type':'discard','tile':response['tile']}
+        def wrong_path(*args,**kwargs):raise AssertionError('R.live_baseline_action would re-Hu and must never be called')
+        D=SimpleNamespace(hand_from_state=lambda state:list(state['hand']),decide_discard=discard,
+            BH=SimpleNamespace(apply_big_hand=bh),V=SimpleNamespace(_fan=cache(10000)),_exchange_choice=cache(512))
+        return SimpleNamespace(D=D,R=SimpleNamespace(map_live_action=mapped,live_baseline_action=wrong_path),
+            H=SimpleNamespace(offline_acceleration=h,_xiangting_cached=cache(200000),_options=cache(100000)),
+            W=SimpleNamespace(offline_cache=w),canonical_state=canonical),calls
+
+    def test_zimo_D_then_BH_and_original_full_request_and_legal_gangs_kept(self):
+        b=self.body(gang=True);before=copy.deepcopy(b);api,calls=self.api(b)
+        result=self.m.select_decline(b,_api=api)
+        self.assertEqual(calls,['Henter','Wenter','D','BH','map','Wexit','Hexit'])
+        self.assertEqual(result['baseline_win_action'],{'type':'zimo'})
+        self.assertEqual(result['decline_action'],{'type':'discard','tile':1});self.assertEqual(result['native_discard_calls'],1)
+        self.assertEqual(result['bh_post_calls'],1);self.assertIn('toy',result['execution_profile'])
+        self.assertEqual(result['uncompared_legal_gangs'],[{'type':'gang','tile':5,'kind':'an'}])
+        self.assertEqual(result['root_public_request'],b);self.assertEqual(b,before)
+        self.assertIs(result['root_public_request']['state']['has_drawn'],True)
+        self.assertTrue(all(v['hits']==v['misses']==v['currsize']==0 for v in result['cache_isolation']['before_discard'].values()))
+
+    def test_Ron_guo_no_native_or_default_API_even_when_R_would_Hu(self):
+        b=self.body(ron=True);api,calls=self.api(b)
+        with patch.object(self.m,'native_apis',side_effect=AssertionError('Ron must not load native API')):
+            result=self.m.select_decline(b,_api=api)
+            normal=self.m.select_decline(b)
+        self.assertEqual(result['decline_action'],{'type':'guo'});self.assertEqual(normal['decline_action'],{'type':'guo'})
+        self.assertEqual(result['native_discard_calls'],0);self.assertEqual(result['bh_post_calls'],0);self.assertEqual(calls,[])
+
+    def test_quote_unknown_controls_and_any_manual_field_reject_before_D(self):
+        for issue in ('quote','drawn','BH','RL','room','manual_auto','manual_none','manual_route','private'):
+            b=self.body()
+            if issue=='quote':b['state'].pop('win_offer')
+            elif issue=='drawn':b['state']['has_drawn']=False
+            elif issue=='BH':b['big_hand']['step_penalty']=.1
+            elif issue=='RL':b['use_rl']=True
+            elif issue=='room':b['state']['room_options'].pop('byZiMoJiaBei')
+            elif issue.startswith('manual'):b['manual_plan']=None if issue=='manual_none' else {'mode':'auto' if issue=='manual_auto' else 'flush'}
+            else:b['state']['opponent_hands']=[[0]*13]
+            api,calls=self.api(b)
+            with self.subTest(issue=issue),self.assertRaises(ValueError):self.m.select_decline(b,_api=api)
+            self.assertEqual(calls,[])
+
+    def test_wait_illegal_and_exception_do_not_fallback_contexts_restore(self):
+        for failure in ('wait','illegal','exception','mutate'):
+            b=self.body();before=copy.deepcopy(b);api,calls=self.api(b,failure=failure)
+            with self.subTest(failure=failure),self.assertRaises((ValueError,RuntimeError)):
+                self.m.select_decline(b,_api=api)
+            self.assertEqual(calls[-2:],['Wexit','Hexit']);self.assertEqual(b,before)
+            if failure in ('wait','exception','mutate'):self.assertNotIn('BH',calls)
+
+    def test_body_is_only_argument_no_seed_or_environment_channel(self):
+        b=self.body();api,_=self.api(b)
+        with self.assertRaises(TypeError):self.m.select_decline(b,_api=api,seed=123)
+        with self.assertRaises(TypeError):self.m.select_decline(b,_api=api,env=object())
+        with patch.object(self.m,'native_apis',side_effect=AssertionError('invalid input cannot load API')):
+            with self.assertRaises(ValueError):self.m.select_decline({'state':{'my_index':0}})
+
+
+if __name__=='__main__':unittest.main()

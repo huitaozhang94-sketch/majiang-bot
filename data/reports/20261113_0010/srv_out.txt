@@ -1,0 +1,448 @@
+[*] license+decide server on http://0.0.0.0:8100
+    端点: /license/status /license/redeem /license/refresh
+          /decide_state /decide /report_state
+          /hook-offsets /version/latest /health
+    偏移表: 7 个版本 (文件)
+    编辑偏移: D:\EDY_桌面\MAJIANG\破解\srv\hook_offsets.json  （改完重启本服务）
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 64547)
+Traceback (most recent call last):
+  File "C:\Users\EDY\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\EDY\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\EDY\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Users\EDY\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\EDY\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\EDY_桌面\MAJIANG\破解\srv\license_server.py", line 97, in do_GET
+    self._send({"ok": 1, "status": "healthy", "ts": int(time.time())})
+  File "D:\EDY_桌面\MAJIANG\破解\srv\license_server.py", line 88, in _send
+    self.wfile.write(b)
+  File "C:\Users\EDY\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+[*] license+decide server on http://0.0.0.0:8100
+    端点: /license/status /license/redeem /license/refresh
+          /decide_state /decide /report_state
+          /hook-offsets /version/latest /health
+    偏移表: 7 个版本 (文件)
+    编辑偏移: D:\EDY_桌面\MAJIANG\破解\srv\hook_offsets.json  （改完重启本服务）
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  << /license/refresh {"token": "LOCAL-TESTTOKEN"}
+  [127.0.0.1] "POST /license/refresh HTTP/1.1" 200 -
+  [127.0.0.1] "GET /version/latest HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": null, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  [127.0.0.1] "GET /hook-offsets HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": null, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": null, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": null, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": null, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": null, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": null, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 4}, {"suit": 0, "rank": 6}, {"suit": 0, "rank": 9}, {"suit": 2, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, 
+  >> huanpai Tile(wan,9)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 4}, {"suit": 0, "rank": 6}, {"suit": 0, "rank": 9}, {"suit": 2, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, 
+  >> huanpai Tile(wan,9)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 4}, {"suit": 0, "rank": 6}, {"suit": 0, "rank": 9}, {"suit": 2, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, 
+  >> huanpai Tile(wan,9)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 8}, {"suit": 0, "rank": 9}, {"suit": 2, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, 
+  >> dingquetiao 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 8}, {"suit": 0, "rank": 9}, {"suit": 2, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, 
+  >> discard Tile(tiao,7)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 8}, {"suit": 0, "rank": 9}, {"suit": 2, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, 
+  >> discard Tile(tiao,7)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 8}, {"suit": 0, "rank": 9}, {"suit": 2, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 8}, {"suit": 0, "rank": 9}, {"suit": 2, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, 
+  >> discard Tile(tiao,7)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 8}, {"suit": 0, "rank": 9}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 8}, {"suit": 0, "rank": 9}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 8}, {"suit": 0, "rank": 9}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 8}, {"suit": 0, "rank": 9}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 8}, {"suit": 0, "rank": 9}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, 
+  >> discard Tile(wan,9)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 8}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 8}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 8}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 8}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 0, "rank": 8}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, 
+  >> discard Tile(wan,8)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, 
+  >> discard Tile(tong,1)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> discard Tile(tong,5)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 5}, {"suit": 0, "rank": 7}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, 
+  >> discard Tile(wan,7)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 5}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 5}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 5}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 5}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 5}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> discard Tile(wan,5)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, "rank": 4}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, "rank": 4}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, "rank": 4}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, "rank": 4}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, "rank": 4}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 6}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> discard Tile(tong,9)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 6}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 6}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> discard Tile(wan,6)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> guo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> zimo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 1, "rank": 1}, {"suit": 1, "rank": 2}, {"suit": 1, "rank": 3}, {"suit": 1, "rank": 3}, {"suit": 1, 
+  >> zimo 
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": true, "wmpf_version": 26073, "wmpf_suppor
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": true, "game_id": 1, "auto_play": false, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  [127.0.0.1] "POST /upload-sample HTTP/1.1" 400 -
+  [127.0.0.1] "POST /upload-sample HTTP/1.1" 400 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 1, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 1, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 1, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 1, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 1, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57071)
+Traceback (most recent call last):
+  File "C:\Users\EDY\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\EDY\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\EDY\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Users\EDY\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 438, in handle
+    self.handle_one_request()
+  File "C:\Users\EDY\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\EDY\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+----------------------------------------
+  << /decide_state {"state": {"hand": [{"suit": 0, "rank": 1}, {"suit": 0, "rank": 2}, {"suit": 0, "rank": 3}, {"suit": 0, "rank": 4}, {"suit": 0, "rank": 5}, {"suit": 0, "rank": 6}, {"suit": 0, "rank": 7}, {"suit": 0, 
+  >> discard Tile(tong,3)
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 200 -
+  [127.0.0.1] "POST /decide_state HTTP/1.1" 400 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  << /license/refresh {"token": "LOCAL-TESTTOKEN"}
+  [127.0.0.1] "POST /license/refresh HTTP/1.1" 200 -
+  [127.0.0.1] "GET /version/latest HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  [127.0.0.1] "GET /hook-offsets HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": null, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": null, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  << /license/refresh {"token": "LOCAL-TESTTOKEN"}
+  [127.0.0.1] "POST /license/refresh HTTP/1.1" 200 -
+  [127.0.0.1] "GET /version/latest HTTP/1.1" 200 -
+  [127.0.0.1] "GET /hook-offsets HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": null, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": null, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": null, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": null, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": null, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": true, "wmpf_version": 26073, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  [127.0.0.1] "GET /health HTTP/1.1" 200 -
+  << /license/refresh {"token": "LOCAL-TESTTOKEN"}
+  [127.0.0.1] "POST /license/refresh HTTP/1.1" 200 -
+  [127.0.0.1] "GET /version/latest HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": null, "wmpf_suppo
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  [127.0.0.1] "GET /hook-offsets HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -
+  << /heartbeat {"device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521", "version": "66c3f0a@2026-10-27", "in_game": false, "game_id": 0, "auto_play": false, "wmpf_version": 26073, "wmpf_supp
+  [127.0.0.1] "POST /heartbeat HTTP/1.1" 200 -

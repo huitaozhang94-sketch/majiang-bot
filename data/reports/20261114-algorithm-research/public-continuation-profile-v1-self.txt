@@ -1,0 +1,58 @@
+         4615218 function calls (4408043 primitive calls) in 7.056 seconds
+
+   Ordered by: internal time
+   List reduced from 757 to 50 due to restriction <50>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+453743/315402    0.955    0.000    1.051    0.000 mj_engine.py:140(_melds_from)
+   155119    0.866    0.000    2.354    0.000 mj_engine.py:173(decompositions)
+   367179    0.780    0.000    0.780    0.000 mj_engine.py:117(counts_of)
+    11168    0.388    0.000    0.772    0.000 fast_shanten.py:59(_xiangting_cached)
+   154928    0.294    0.000    3.015    0.000 mj_engine.py:203(is_hu)
+   119589    0.255    0.000    0.384    0.000 tile_state.py:5(tile_code)
+   718581    0.244    0.000    0.244    0.000 {method 'get' of 'dict' objects}
+      429    0.188    0.000    0.735    0.002 mj_engine.py:357(ukeire)
+177845/177699    0.146    0.000    0.263    0.000 {built-in method builtins.sum}
+     4546    0.137    0.000    3.154    0.001 mj_engine.py:329(_waits_for)
+   235434    0.130    0.000    0.152    0.000 {built-in method builtins.max}
+    51589    0.120    0.000    1.008    0.000 mj_engine.py:298(xiangting)
+56666/398    0.120    0.000    0.261    0.001 copy.py:118(deepcopy)
+      150    0.092    0.001    0.092    0.001 {built-in method _hashlib.openssl_sha256}
+   291229    0.091    0.000    0.126    0.000 {built-in method builtins.isinstance}
+   201363    0.088    0.000    0.088    0.000 {built-in method builtins.min}
+2672/1459    0.087    0.000    0.130    0.000 fast_shanten.py:30(_options)
+   197224    0.075    0.000    0.075    0.000 {method 'append' of 'list' objects}
+      193    0.070    0.000    0.073    0.000 {built-in method nt.stat}
+      645    0.065    0.000    3.452    0.005 decision_value.py:79(live_ukeire)
+      134    0.064    0.000    0.064    0.000 {built-in method nt._getfinalpathname}
+       93    0.061    0.001    0.061    0.001 {method 'read' of '_io.BufferedReader' objects}
+     3283    0.058    0.000    3.573    0.001 mj_engine.py:321(waits_by_discard)
+187252/186596    0.053    0.000    0.053    0.000 {built-in method builtins.len}
+      247    0.051    0.000    0.091    0.000 infer.py:359(_sequence_evidence)
+     6012    0.049    0.000    0.191    0.000 statistics.py:154(_sum)
+   118041    0.047    0.000    0.047    0.000 {method 'pop' of 'list' objects}
+     8619    0.040    0.000    0.256    0.000 {built-in method _collections._count_elements}
+    61787    0.039    0.000    0.210    0.000 tile_state.py:17(<genexpr>)
+9384/1249    0.037    0.000    0.249    0.000 copy.py:217(_deepcopy_dict)
+    14619    0.037    0.000    0.333    0.000 __init__.py:669(update)
+     2958    0.037    0.000    0.070    0.000 public_feasibility.py:64(ron_structure)
+    87633    0.036    0.000    0.036    0.000 {method 'items' of 'dict' objects}
+    18036    0.036    0.000    0.046    0.000 fractions.py:186(__new__)
+    13711    0.031    0.000    0.412    0.000 {built-in method builtins.sorted}
+      388    0.030    0.000    0.151    0.000 public_feasibility.py:27(inventory_evidence)
+      571    0.029    0.000    0.373    0.001 tile_state.py:20(visible_counts)
+    16371    0.029    0.000    0.036    0.000 infer.py:47(_sequence_companions)
+      247    0.027    0.000    0.631    0.003 infer.py:394(seat_profile)
+      137    0.024    0.000    0.024    0.000 encoder.py:205(iterencode)
+13898/13839    0.024    0.000    0.056    0.000 {built-in method builtins.all}
+     3229    0.023    0.000    0.098    0.000 decision_value.py:13(legal_suits)
+     6000    0.023    0.000    0.032    0.000 random.py:454(choices)
+      247    0.022    0.000    0.108    0.000 infer.py:282(_waits_estimate)
+    60552    0.021    0.000    0.021    0.000 fast_shanten.py:71(<genexpr>)
+       75    0.020    0.000    0.021    0.000 {built-in method _io.open}
+     7202    0.020    0.000    0.289    0.000 __init__.py:595(__init__)
+    80798    0.019    0.000    0.019    0.000 {built-in method builtins.id}
+    26025    0.019    0.000    0.019    0.000 {built-in method _abc._abc_instancecheck}
+       52    0.018    0.000    4.691    0.090 decider.py:1187(decide_discard)
+
+

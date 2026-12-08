@@ -1,0 +1,4253 @@
+STATIC INSPECTION. No bot module imported or GUI opened.
+
+MODULE ui.control_panel QUALNAME ControlPanel._build_widgets SOURCE ui\control_panel.py LINE 188
+               0 MAKE_CELL                0 (self)
+
+188            2 RESUME                   0
+
+189            4 LOAD_GLOBAL              1 (NULL + tk)
+              14 LOAD_ATTR                2 (Frame)
+              34 LOAD_DEREF               0 (self)
+              36 LOAD_ATTR                4 (root)
+              56 LOAD_GLOBAL              6 (_ACCENT)
+              66 LOAD_CONST               1 (16)
+              68 LOAD_CONST               2 (14)
+              70 KW_NAMES                 3 (('bg', 'padx', 'pady'))
+              72 CALL                     4
+              80 STORE_FAST               1 (header)
+
+190           82 LOAD_FAST                1 (header)
+              84 LOAD_ATTR                9 (NULL|self + pack)
+             104 LOAD_GLOBAL              0 (tk)
+             114 LOAD_ATTR               10 (X)
+             134 KW_NAMES                 4 (('fill',))
+             136 CALL                     1
+             144 POP_TOP
+
+192          146 LOAD_DEREF               0 (self)
+             148 LOAD_ATTR               12 (ctrl)
+             168 LOAD_ATTR               15 (NULL|self + display)
+             188 CALL                     0
+             196 LOAD_ATTR               16 (room)
+             216 STORE_FAST               2 (default_room)
+
+193          218 LOAD_FAST                2 (default_room)
+             220 POP_JUMP_IF_FALSE        5 (to 232)
+             222 LOAD_FAST                2 (default_room)
+             224 LOAD_CONST               5 ('default')
+             226 COMPARE_OP              40 (==)
+             230 POP_JUMP_IF_FALSE       52 (to 336)
+
+194     >>   232 LOAD_GLOBAL             19 (NULL + random)
+             242 LOAD_ATTR               20 (randint)
+             262 LOAD_CONST               6 (0)
+             264 LOAD_CONST               7 (999999)
+             266 CALL                     2
+             274 LOAD_CONST               8 ('06d')
+             276 FORMAT_VALUE             4 (with format)
+             278 STORE_FAST               2 (default_room)
+
+195          280 LOAD_DEREF               0 (self)
+             282 LOAD_ATTR               12 (ctrl)
+             302 LOAD_ATTR               23 (NULL|self + update_display)
+             322 LOAD_FAST                2 (default_room)
+             324 KW_NAMES                 9 (('room',))
+             326 CALL                     1
+             334 POP_TOP
+
+196     >>   336 LOAD_GLOBAL              1 (NULL + tk)
+             346 LOAD_ATTR               24 (StringVar)
+             366 LOAD_FAST                2 (default_room)
+             368 KW_NAMES                10 (('value',))
+             370 CALL                     1
+             378 LOAD_DEREF               0 (self)
+             380 STORE_ATTR              13 (_room_var)
+
+199          390 LOAD_GLOBAL              1 (NULL + tk)
+             400 LOAD_ATTR                2 (Frame)
+             420 LOAD_DEREF               0 (self)
+             422 LOAD_ATTR                4 (root)
+             442 LOAD_GLOBAL              6 (_ACCENT)
+             452 LOAD_CONST               1 (16)
+             454 LOAD_CONST              11 (8)
+             456 KW_NAMES                 3 (('bg', 'padx', 'pady'))
+             458 CALL                     4
+             466 STORE_FAST               3 (coop_row)
+
+200          468 LOAD_FAST                3 (coop_row)
+             470 LOAD_ATTR                9 (NULL|self + pack)
+             490 LOAD_GLOBAL              0 (tk)
+             500 LOAD_ATTR               10 (X)
+             520 KW_NAMES                 4 (('fill',))
+             522 CALL                     1
+             530 POP_TOP
+
+201          532 LOAD_GLOBAL              1 (NULL + tk)
+             542 LOAD_ATTR               28 (Label)
+             562 LOAD_FAST                3 (coop_row)
+             564 LOAD_CONST              12 ('组队码:')
+             566 LOAD_CONST              13 ('#ffffff')
+             568 LOAD_GLOBAL              6 (_ACCENT)
+
+202          578 LOAD_CONST              14 (('TkDefaultFont', 12, 'bold'))
+
+201          580 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+             582 CALL                     5
+
+202          590 LOAD_ATTR                9 (NULL|self + pack)
+             610 LOAD_GLOBAL              0 (tk)
+             620 LOAD_ATTR               30 (LEFT)
+             640 LOAD_CONST              16 ((0, 8))
+             642 KW_NAMES                17 (('side', 'padx'))
+             644 CALL                     2
+             652 POP_TOP
+
+203          654 LOAD_GLOBAL              1 (NULL + tk)
+             664 LOAD_ATTR               32 (Entry)
+             684 LOAD_FAST                3 (coop_row)
+             686 LOAD_DEREF               0 (self)
+             688 LOAD_ATTR               26 (_room_var)
+             708 LOAD_CONST              18 (12)
+
+204          710 LOAD_CONST              13 ('#ffffff')
+             712 LOAD_CONST              19 ('#000000')
+
+205          714 LOAD_CONST              20 (('TkDefaultFont', 11))
+             716 LOAD_GLOBAL              0 (tk)
+             726 LOAD_ATTR               34 (FLAT)
+
+203          746 KW_NAMES                21 (('textvariable', 'width', 'bg', 'fg', 'font', 'relief'))
+             748 CALL                     7
+             756 STORE_FAST               4 (room_entry)
+
+206          758 LOAD_FAST                4 (room_entry)
+             760 LOAD_ATTR                9 (NULL|self + pack)
+             780 LOAD_GLOBAL              0 (tk)
+             790 LOAD_ATTR               30 (LEFT)
+             810 LOAD_CONST              16 ((0, 8))
+             812 KW_NAMES                17 (('side', 'padx'))
+             814 CALL                     2
+             822 POP_TOP
+
+207          824 LOAD_FAST                4 (room_entry)
+             826 LOAD_ATTR               37 (NULL|self + bind)
+             846 LOAD_CONST              22 ('<FocusOut>')
+             848 LOAD_CLOSURE             0 (self)
+             850 BUILD_TUPLE              1
+             852 LOAD_CONST              23 (<code object <lambda> at 0x000001696C6896B0, file "ui\control_panel.py", line 207>)
+             854 MAKE_FUNCTION            8 (closure)
+             856 CALL                     2
+             864 POP_TOP
+
+208          866 LOAD_FAST                4 (room_entry)
+             868 LOAD_ATTR               37 (NULL|self + bind)
+             888 LOAD_CONST              24 ('<Return>')
+             890 LOAD_CLOSURE             0 (self)
+             892 BUILD_TUPLE              1
+             894 LOAD_CONST              25 (<code object <lambda> at 0x000001696C6897A0, file "ui\control_panel.py", line 208>)
+             896 MAKE_FUNCTION            8 (closure)
+             898 CALL                     2
+             906 POP_TOP
+
+211          908 LOAD_GLOBAL              1 (NULL + tk)
+             918 LOAD_ATTR                2 (Frame)
+             938 LOAD_FAST                3 (coop_row)
+             940 LOAD_GLOBAL              6 (_ACCENT)
+             950 KW_NAMES                26 (('bg',))
+             952 CALL                     2
+             960 STORE_FAST               5 (coop_hp_frame)
+
+212          962 LOAD_FAST                5 (coop_hp_frame)
+             964 LOAD_ATTR                9 (NULL|self + pack)
+             984 LOAD_GLOBAL              0 (tk)
+             994 LOAD_ATTR               30 (LEFT)
+            1014 LOAD_CONST              27 ((12, 10))
+            1016 KW_NAMES                17 (('side', 'padx'))
+            1018 CALL                     2
+            1026 POP_TOP
+
+213         1028 LOAD_GLOBAL              1 (NULL + tk)
+            1038 LOAD_ATTR               28 (Label)
+            1058 LOAD_FAST                5 (coop_hp_frame)
+            1060 LOAD_CONST              28 ('协同换牌')
+            1062 LOAD_CONST              13 ('#ffffff')
+            1064 LOAD_GLOBAL              6 (_ACCENT)
+
+214         1074 LOAD_CONST              29 (('TkDefaultFont', 13, 'bold'))
+
+213         1076 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+            1078 CALL                     5
+
+214         1086 LOAD_ATTR                9 (NULL|self + pack)
+            1106 LOAD_GLOBAL              0 (tk)
+            1116 LOAD_ATTR               30 (LEFT)
+            1136 LOAD_CONST              16 ((0, 8))
+            1138 KW_NAMES                17 (('side', 'padx'))
+            1140 CALL                     2
+            1148 POP_TOP
+
+215         1150 LOAD_GLOBAL              1 (NULL + tk)
+            1160 LOAD_ATTR               38 (BooleanVar)
+            1180 LOAD_DEREF               0 (self)
+            1182 LOAD_ATTR               12 (ctrl)
+            1202 LOAD_ATTR               40 (coop_huanpai)
+            1222 KW_NAMES                10 (('value',))
+            1224 CALL                     1
+            1232 LOAD_DEREF               0 (self)
+            1234 STORE_ATTR              21 (_coop_hp_var)
+
+216         1244 LOAD_GLOBAL             45 (NULL + ToggleSwitch)
+
+217         1254 LOAD_FAST                5 (coop_hp_frame)
+            1256 LOAD_DEREF               0 (self)
+            1258 LOAD_ATTR               42 (_coop_hp_var)
+
+218         1278 LOAD_DEREF               0 (self)
+            1280 LOAD_ATTR               46 (_on_coop_huanpai_toggle)
+
+219         1300 LOAD_CONST              30 (60)
+            1302 LOAD_CONST              31 (30)
+            1304 LOAD_GLOBAL              6 (_ACCENT)
+
+216         1314 KW_NAMES                32 (('variable', 'command', 'width', 'height', 'bg_color'))
+            1316 CALL                     6
+            1324 LOAD_DEREF               0 (self)
+            1326 STORE_ATTR              24 (_coop_hp_toggle)
+
+220         1336 LOAD_DEREF               0 (self)
+            1338 LOAD_ATTR               48 (_coop_hp_toggle)
+            1358 LOAD_ATTR                9 (NULL|self + pack)
+            1378 LOAD_GLOBAL              0 (tk)
+            1388 LOAD_ATTR               30 (LEFT)
+            1408 KW_NAMES                33 (('side',))
+            1410 CALL                     1
+            1418 POP_TOP
+
+224         1420 LOAD_GLOBAL              1 (NULL + tk)
+            1430 LOAD_ATTR               38 (BooleanVar)
+            1450 LOAD_DEREF               0 (self)
+            1452 LOAD_ATTR               12 (ctrl)
+            1472 LOAD_ATTR               50 (auto_play)
+            1492 KW_NAMES                10 (('value',))
+            1494 CALL                     1
+            1502 LOAD_DEREF               0 (self)
+            1504 STORE_ATTR              26 (_auto_var)
+
+225         1514 LOAD_GLOBAL              1 (NULL + tk)
+            1524 LOAD_ATTR                2 (Frame)
+            1544 LOAD_FAST                1 (header)
+            1546 LOAD_GLOBAL              6 (_ACCENT)
+            1556 KW_NAMES                26 (('bg',))
+            1558 CALL                     2
+            1566 STORE_FAST               6 (toggle_frame)
+
+226         1568 LOAD_FAST                6 (toggle_frame)
+            1570 LOAD_ATTR                9 (NULL|self + pack)
+            1590 LOAD_GLOBAL              0 (tk)
+            1600 LOAD_ATTR               30 (LEFT)
+            1620 LOAD_CONST              34 ((0, 10))
+            1622 KW_NAMES                17 (('side', 'padx'))
+            1624 CALL                     2
+            1632 POP_TOP
+
+228         1634 LOAD_GLOBAL              1 (NULL + tk)
+            1644 LOAD_ATTR               28 (Label)
+            1664 LOAD_FAST                6 (toggle_frame)
+            1666 LOAD_CONST              35 ('自动打牌')
+            1668 LOAD_CONST              13 ('#ffffff')
+            1670 LOAD_GLOBAL              6 (_ACCENT)
+
+229         1680 LOAD_CONST              29 (('TkDefaultFont', 13, 'bold'))
+
+228         1682 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+            1684 CALL                     5
+
+229         1692 LOAD_ATTR                9 (NULL|self + pack)
+            1712 LOAD_GLOBAL              0 (tk)
+            1722 LOAD_ATTR               30 (LEFT)
+            1742 LOAD_CONST              16 ((0, 8))
+            1744 KW_NAMES                17 (('side', 'padx'))
+            1746 CALL                     2
+            1754 POP_TOP
+
+231         1756 LOAD_GLOBAL             45 (NULL + ToggleSwitch)
+            1766 LOAD_FAST                6 (toggle_frame)
+            1768 LOAD_DEREF               0 (self)
+            1770 LOAD_ATTR               52 (_auto_var)
+
+232         1790 LOAD_DEREF               0 (self)
+            1792 LOAD_ATTR               54 (_on_auto_toggle)
+
+233         1812 LOAD_CONST              30 (60)
+            1814 LOAD_CONST              31 (30)
+            1816 LOAD_GLOBAL              6 (_ACCENT)
+
+231         1826 KW_NAMES                32 (('variable', 'command', 'width', 'height', 'bg_color'))
+            1828 CALL                     6
+            1836 LOAD_DEREF               0 (self)
+            1838 STORE_ATTR              28 (_auto_toggle)
+
+234         1848 LOAD_DEREF               0 (self)
+            1850 LOAD_ATTR               56 (_auto_toggle)
+            1870 LOAD_ATTR                9 (NULL|self + pack)
+            1890 LOAD_GLOBAL              0 (tk)
+            1900 LOAD_ATTR               30 (LEFT)
+            1920 KW_NAMES                33 (('side',))
+            1922 CALL                     1
+            1930 POP_TOP
+
+237         1932 LOAD_GLOBAL              1 (NULL + tk)
+            1942 LOAD_ATTR                2 (Frame)
+            1962 LOAD_FAST                1 (header)
+            1964 LOAD_GLOBAL              6 (_ACCENT)
+            1974 KW_NAMES                26 (('bg',))
+            1976 CALL                     2
+            1984 STORE_FAST               7 (rl_frame)
+
+238         1986 LOAD_FAST                7 (rl_frame)
+            1988 LOAD_ATTR                9 (NULL|self + pack)
+            2008 LOAD_GLOBAL              0 (tk)
+            2018 LOAD_ATTR               30 (LEFT)
+            2038 LOAD_CONST              27 ((12, 10))
+            2040 KW_NAMES                17 (('side', 'padx'))
+            2042 CALL                     2
+            2050 POP_TOP
+
+239         2052 LOAD_GLOBAL              1 (NULL + tk)
+            2062 LOAD_ATTR               28 (Label)
+            2082 LOAD_FAST                7 (rl_frame)
+            2084 LOAD_CONST              36 ('RL模式')
+            2086 LOAD_CONST              13 ('#ffffff')
+            2088 LOAD_GLOBAL              6 (_ACCENT)
+
+240         2098 LOAD_CONST              29 (('TkDefaultFont', 13, 'bold'))
+
+239         2100 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+            2102 CALL                     5
+
+240         2110 LOAD_ATTR                9 (NULL|self + pack)
+            2130 LOAD_GLOBAL              0 (tk)
+            2140 LOAD_ATTR               30 (LEFT)
+            2160 LOAD_CONST              16 ((0, 8))
+            2162 KW_NAMES                17 (('side', 'padx'))
+            2164 CALL                     2
+            2172 POP_TOP
+
+241         2174 LOAD_GLOBAL              1 (NULL + tk)
+            2184 LOAD_ATTR               38 (BooleanVar)
+            2204 LOAD_DEREF               0 (self)
+            2206 LOAD_ATTR               12 (ctrl)
+            2226 LOAD_ATTR               58 (use_rl)
+            2246 KW_NAMES                10 (('value',))
+            2248 CALL                     1
+            2256 LOAD_DEREF               0 (self)
+            2258 STORE_ATTR              30 (_rl_var)
+
+242         2268 LOAD_GLOBAL             45 (NULL + ToggleSwitch)
+            2278 LOAD_FAST                7 (rl_frame)
+            2280 LOAD_DEREF               0 (self)
+            2282 LOAD_ATTR               60 (_rl_var)
+
+243         2302 LOAD_DEREF               0 (self)
+            2304 LOAD_ATTR               62 (_on_rl_toggle)
+
+244         2324 LOAD_CONST              30 (60)
+            2326 LOAD_CONST              31 (30)
+            2328 LOAD_GLOBAL              6 (_ACCENT)
+
+242         2338 KW_NAMES                32 (('variable', 'command', 'width', 'height', 'bg_color'))
+            2340 CALL                     6
+            2348 LOAD_DEREF               0 (self)
+            2350 STORE_ATTR              32 (_rl_toggle)
+
+245         2360 LOAD_DEREF               0 (self)
+            2362 LOAD_ATTR               64 (_rl_toggle)
+            2382 LOAD_ATTR                9 (NULL|self + pack)
+            2402 LOAD_GLOBAL              0 (tk)
+            2412 LOAD_ATTR               30 (LEFT)
+            2432 KW_NAMES                33 (('side',))
+            2434 CALL                     1
+            2442 POP_TOP
+
+249         2444 LOAD_GLOBAL              1 (NULL + tk)
+            2454 LOAD_ATTR                2 (Frame)
+            2474 LOAD_FAST                1 (header)
+            2476 LOAD_GLOBAL              6 (_ACCENT)
+            2486 KW_NAMES                26 (('bg',))
+            2488 CALL                     2
+            2496 LOAD_DEREF               0 (self)
+            2498 STORE_ATTR              33 (_mabao_frame)
+
+250         2508 LOAD_GLOBAL              1 (NULL + tk)
+            2518 LOAD_ATTR               28 (Label)
+            2538 LOAD_DEREF               0 (self)
+            2540 LOAD_ATTR               66 (_mabao_frame)
+            2560 LOAD_CONST              37 ('贪心')
+            2562 LOAD_CONST              13 ('#ffffff')
+            2564 LOAD_GLOBAL              6 (_ACCENT)
+
+251         2574 LOAD_CONST              29 (('TkDefaultFont', 13, 'bold'))
+
+250         2576 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+            2578 CALL                     5
+
+251         2586 LOAD_ATTR                9 (NULL|self + pack)
+            2606 LOAD_GLOBAL              0 (tk)
+            2616 LOAD_ATTR               30 (LEFT)
+            2636 LOAD_CONST              16 ((0, 8))
+            2638 KW_NAMES                17 (('side', 'padx'))
+            2640 CALL                     2
+            2648 POP_TOP
+
+252         2650 LOAD_GLOBAL              1 (NULL + tk)
+            2660 LOAD_ATTR               38 (BooleanVar)
+            2680 LOAD_DEREF               0 (self)
+            2682 LOAD_ATTR               12 (ctrl)
+            2702 LOAD_ATTR               68 (use_mabao)
+            2722 KW_NAMES                10 (('value',))
+            2724 CALL                     1
+            2732 LOAD_DEREF               0 (self)
+            2734 STORE_ATTR              35 (_mabao_var)
+
+253         2744 LOAD_GLOBAL             45 (NULL + ToggleSwitch)
+            2754 LOAD_DEREF               0 (self)
+            2756 LOAD_ATTR               66 (_mabao_frame)
+            2776 LOAD_DEREF               0 (self)
+            2778 LOAD_ATTR               70 (_mabao_var)
+
+254         2798 LOAD_DEREF               0 (self)
+            2800 LOAD_ATTR               72 (_on_mabao_toggle)
+
+255         2820 LOAD_CONST              30 (60)
+            2822 LOAD_CONST              31 (30)
+            2824 LOAD_GLOBAL              6 (_ACCENT)
+
+253         2834 KW_NAMES                32 (('variable', 'command', 'width', 'height', 'bg_color'))
+            2836 CALL                     6
+            2844 LOAD_DEREF               0 (self)
+            2846 STORE_ATTR              37 (_mabao_toggle)
+
+256         2856 LOAD_DEREF               0 (self)
+            2858 LOAD_ATTR               74 (_mabao_toggle)
+            2878 LOAD_ATTR                9 (NULL|self + pack)
+            2898 LOAD_GLOBAL              0 (tk)
+            2908 LOAD_ATTR               30 (LEFT)
+            2928 KW_NAMES                33 (('side',))
+            2930 CALL                     1
+            2938 POP_TOP
+
+259         2940 LOAD_GLOBAL              1 (NULL + tk)
+            2950 LOAD_ATTR                2 (Frame)
+            2970 LOAD_FAST                1 (header)
+            2972 LOAD_GLOBAL              6 (_ACCENT)
+            2982 KW_NAMES                26 (('bg',))
+            2984 CALL                     2
+            2992 STORE_FAST               8 (risk_frame)
+
+260         2994 LOAD_FAST                8 (risk_frame)
+            2996 LOAD_ATTR                9 (NULL|self + pack)
+            3016 LOAD_GLOBAL              0 (tk)
+            3026 LOAD_ATTR               30 (LEFT)
+            3046 LOAD_CONST              27 ((12, 10))
+            3048 KW_NAMES                17 (('side', 'padx'))
+            3050 CALL                     2
+            3058 POP_TOP
+
+261         3060 LOAD_GLOBAL              1 (NULL + tk)
+            3070 LOAD_ATTR               28 (Label)
+            3090 LOAD_FAST                8 (risk_frame)
+            3092 LOAD_CONST              38 ('关闭防守')
+            3094 LOAD_CONST              13 ('#ffffff')
+            3096 LOAD_GLOBAL              6 (_ACCENT)
+
+262         3106 LOAD_CONST              29 (('TkDefaultFont', 13, 'bold'))
+
+261         3108 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+            3110 CALL                     5
+
+262         3118 LOAD_ATTR                9 (NULL|self + pack)
+            3138 LOAD_GLOBAL              0 (tk)
+            3148 LOAD_ATTR               30 (LEFT)
+            3168 LOAD_CONST              16 ((0, 8))
+            3170 KW_NAMES                17 (('side', 'padx'))
+            3172 CALL                     2
+            3180 POP_TOP
+
+263         3182 LOAD_GLOBAL              1 (NULL + tk)
+            3192 LOAD_ATTR               38 (BooleanVar)
+            3212 LOAD_DEREF               0 (self)
+            3214 LOAD_ATTR               12 (ctrl)
+            3234 LOAD_ATTR               76 (disable_risk_penalty)
+            3254 KW_NAMES                10 (('value',))
+            3256 CALL                     1
+            3264 LOAD_DEREF               0 (self)
+            3266 STORE_ATTR              39 (_risk_penalty_var)
+
+264         3276 LOAD_GLOBAL             45 (NULL + ToggleSwitch)
+
+265         3286 LOAD_FAST                8 (risk_frame)
+            3288 LOAD_DEREF               0 (self)
+            3290 LOAD_ATTR               78 (_risk_penalty_var)
+
+266         3310 LOAD_DEREF               0 (self)
+            3312 LOAD_ATTR               80 (_on_risk_penalty_toggle)
+
+267         3332 LOAD_CONST              30 (60)
+            3334 LOAD_CONST              31 (30)
+            3336 LOAD_GLOBAL              6 (_ACCENT)
+
+264         3346 KW_NAMES                32 (('variable', 'command', 'width', 'height', 'bg_color'))
+            3348 CALL                     6
+            3356 LOAD_DEREF               0 (self)
+            3358 STORE_ATTR              41 (_risk_penalty_toggle)
+
+268         3368 LOAD_DEREF               0 (self)
+            3370 LOAD_ATTR               82 (_risk_penalty_toggle)
+            3390 LOAD_ATTR                9 (NULL|self + pack)
+            3410 LOAD_GLOBAL              0 (tk)
+            3420 LOAD_ATTR               30 (LEFT)
+            3440 KW_NAMES                33 (('side',))
+            3442 CALL                     1
+            3450 POP_TOP
+
+272         3452 LOAD_GLOBAL              1 (NULL + tk)
+            3462 LOAD_ATTR               84 (Button)
+            3482 LOAD_FAST                1 (header)
+            3484 LOAD_CONST              39 ('⚙ 设置')
+
+273         3486 LOAD_DEREF               0 (self)
+            3488 LOAD_ATTR               86 (_open_settings)
+
+274         3508 LOAD_CONST              40 ('#2d2d2d')
+            3510 LOAD_CONST              13 ('#ffffff')
+
+275         3512 LOAD_CONST              41 ('#3d3d3d')
+
+276         3514 LOAD_CONST              13 ('#ffffff')
+
+277         3516 LOAD_CONST              14 (('TkDefaultFont', 12, 'bold'))
+
+278         3518 LOAD_GLOBAL              0 (tk)
+            3528 LOAD_ATTR               34 (FLAT)
+            3548 LOAD_CONST              18 (12)
+            3550 LOAD_CONST              42 (2)
+
+279         3552 LOAD_CONST              43 ('hand2')
+
+272         3554 KW_NAMES                44 (('text', 'command', 'bg', 'fg', 'activebackground', 'activeforeground', 'font', 'relief', 'padx', 'pady', 'cursor'))
+            3556 CALL                    12
+            3564 LOAD_DEREF               0 (self)
+            3566 STORE_ATTR              44 (_settings_btn)
+
+280         3576 LOAD_DEREF               0 (self)
+            3578 LOAD_ATTR               88 (_settings_btn)
+            3598 LOAD_ATTR                9 (NULL|self + pack)
+            3618 LOAD_GLOBAL              0 (tk)
+            3628 LOAD_ATTR               30 (LEFT)
+            3648 LOAD_CONST              45 ((4, 8))
+            3650 KW_NAMES                17 (('side', 'padx'))
+            3652 CALL                     2
+            3660 POP_TOP
+
+283         3662 LOAD_GLOBAL              1 (NULL + tk)
+            3672 LOAD_ATTR               84 (Button)
+            3692 LOAD_FAST                1 (header)
+            3694 LOAD_CONST              46 ('有问题')
+
+284         3696 LOAD_DEREF               0 (self)
+            3698 LOAD_ATTR               90 (_on_report_problem)
+
+285         3718 LOAD_CONST              47 ('#c0392b')
+            3720 LOAD_CONST              13 ('#ffffff')
+
+286         3722 LOAD_CONST              48 ('#e74c3c')
+
+287         3724 LOAD_CONST              13 ('#ffffff')
+
+288         3726 LOAD_CONST              14 (('TkDefaultFont', 12, 'bold'))
+
+289         3728 LOAD_GLOBAL              0 (tk)
+            3738 LOAD_ATTR               34 (FLAT)
+            3758 LOAD_CONST              18 (12)
+            3760 LOAD_CONST              42 (2)
+
+290         3762 LOAD_CONST              43 ('hand2')
+
+283         3764 KW_NAMES                44 (('text', 'command', 'bg', 'fg', 'activebackground', 'activeforeground', 'font', 'relief', 'padx', 'pady', 'cursor'))
+            3766 CALL                    12
+            3774 LOAD_DEREF               0 (self)
+            3776 STORE_ATTR              46 (_report_btn)
+
+291         3786 LOAD_DEREF               0 (self)
+            3788 LOAD_ATTR               92 (_report_btn)
+            3808 LOAD_ATTR                9 (NULL|self + pack)
+            3828 LOAD_GLOBAL              0 (tk)
+            3838 LOAD_ATTR               30 (LEFT)
+            3858 LOAD_CONST              16 ((0, 8))
+            3860 KW_NAMES                17 (('side', 'padx'))
+            3862 CALL                     2
+            3870 POP_TOP
+
+296         3872 LOAD_GLOBAL              1 (NULL + tk)
+            3882 LOAD_ATTR                2 (Frame)
+            3902 LOAD_DEREF               0 (self)
+            3904 LOAD_ATTR                4 (root)
+            3924 LOAD_GLOBAL              6 (_ACCENT)
+            3934 LOAD_CONST               1 (16)
+            3936 LOAD_CONST              11 (8)
+            3938 KW_NAMES                 3 (('bg', 'padx', 'pady'))
+            3940 CALL                     4
+            3948 STORE_FAST               9 (shanten_row)
+
+297         3950 LOAD_FAST                9 (shanten_row)
+            3952 LOAD_ATTR                9 (NULL|self + pack)
+            3972 LOAD_GLOBAL              0 (tk)
+            3982 LOAD_ATTR               10 (X)
+            4002 KW_NAMES                 4 (('fill',))
+            4004 CALL                     1
+            4012 POP_TOP
+
+298         4014 LOAD_GLOBAL              1 (NULL + tk)
+            4024 LOAD_ATTR               28 (Label)
+            4044 LOAD_FAST                9 (shanten_row)
+            4046 LOAD_CONST              49 ('搏大牌')
+            4048 LOAD_CONST              13 ('#ffffff')
+            4050 LOAD_GLOBAL              6 (_ACCENT)
+
+299         4060 LOAD_CONST              29 (('TkDefaultFont', 13, 'bold'))
+
+298         4062 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+            4064 CALL                     5
+
+299         4072 LOAD_ATTR                9 (NULL|self + pack)
+            4092 LOAD_GLOBAL              0 (tk)
+            4102 LOAD_ATTR               30 (LEFT)
+            4122 LOAD_CONST              16 ((0, 8))
+            4124 KW_NAMES                17 (('side', 'padx'))
+            4126 CALL                     2
+            4134 POP_TOP
+
+300         4136 BUILD_MAP                0
+            4138 LOAD_DEREF               0 (self)
+            4140 STORE_ATTR              47 (_shanten_seg_btns)
+
+301         4150 LOAD_CONST              50 ((0, 1, 2))
+            4152 GET_ITER
+        >>  4154 FOR_ITER               109 (to 4376)
+            4158 STORE_FAST              10 (_v)
+
+302         4160 LOAD_GLOBAL              1 (NULL + tk)
+            4170 LOAD_ATTR               84 (Button)
+            4190 LOAD_FAST                9 (shanten_row)
+            4192 LOAD_GLOBAL             97 (NULL + str)
+            4202 LOAD_FAST               10 (_v)
+            4204 CALL                     1
+            4212 LOAD_CONST              51 (3)
+
+303         4214 LOAD_FAST               10 (_v)
+            4216 BUILD_TUPLE              1
+            4218 LOAD_CLOSURE             0 (self)
+            4220 BUILD_TUPLE              1
+            4222 LOAD_CONST              52 (<code object <lambda> at 0x000001696C689890, file "ui\control_panel.py", line 303>)
+            4224 MAKE_FUNCTION            9 (defaults, closure)
+
+304         4226 LOAD_CONST              14 (('TkDefaultFont', 12, 'bold'))
+
+305         4228 LOAD_GLOBAL              0 (tk)
+            4238 LOAD_ATTR               34 (FLAT)
+            4258 LOAD_CONST               6 (0)
+            4260 LOAD_CONST              53 (6)
+            4262 LOAD_CONST              42 (2)
+            4264 LOAD_CONST              43 ('hand2')
+
+302         4266 KW_NAMES                54 (('text', 'width', 'command', 'font', 'relief', 'bd', 'padx', 'pady', 'cursor'))
+            4268 CALL                    10
+            4276 STORE_FAST              11 (b)
+
+306         4278 LOAD_FAST               11 (b)
+            4280 LOAD_ATTR                9 (NULL|self + pack)
+            4300 LOAD_GLOBAL              0 (tk)
+            4310 LOAD_ATTR               30 (LEFT)
+            4330 LOAD_CONST              55 ((0, 4))
+            4332 KW_NAMES                17 (('side', 'padx'))
+            4334 CALL                     2
+            4342 POP_TOP
+
+307         4344 LOAD_FAST               11 (b)
+            4346 LOAD_DEREF               0 (self)
+            4348 LOAD_ATTR               94 (_shanten_seg_btns)
+            4368 LOAD_FAST               10 (_v)
+            4370 STORE_SUBSCR
+            4374 JUMP_BACKWARD          111 (to 4154)
+
+301     >>  4376 END_FOR
+
+308         4378 LOAD_GLOBAL              1 (NULL + tk)
+            4388 LOAD_ATTR               28 (Label)
+            4408 LOAD_FAST                9 (shanten_row)
+            4410 LOAD_CONST              56 ('(降档搏大牌激进度：0=不搏 / 2=最激进)')
+
+309         4412 LOAD_CONST              57 ('#d0e6f5')
+            4414 LOAD_GLOBAL              6 (_ACCENT)
+
+310         4424 LOAD_CONST              58 (('TkDefaultFont', 10))
+
+308         4426 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+            4428 CALL                     5
+
+310         4436 LOAD_ATTR                9 (NULL|self + pack)
+            4456 LOAD_GLOBAL              0 (tk)
+            4466 LOAD_ATTR               30 (LEFT)
+            4486 LOAD_CONST              59 ((8, 0))
+            4488 KW_NAMES                17 (('side', 'padx'))
+            4490 CALL                     2
+            4498 POP_TOP
+
+311         4500 LOAD_DEREF               0 (self)
+            4502 LOAD_ATTR               99 (NULL|self + _refresh_shanten_seg)
+            4522 CALL                     0
+            4530 POP_TOP
+
+315         4532 LOAD_GLOBAL              1 (NULL + tk)
+            4542 LOAD_ATTR                2 (Frame)
+            4562 LOAD_DEREF               0 (self)
+            4564 LOAD_ATTR                4 (root)
+            4584 LOAD_GLOBAL              6 (_ACCENT)
+            4594 LOAD_CONST               1 (16)
+            4596 LOAD_CONST              11 (8)
+            4598 KW_NAMES                 3 (('bg', 'padx', 'pady'))
+            4600 CALL                     4
+            4608 STORE_FAST              12 (penalty_row)
+
+316         4610 LOAD_FAST               12 (penalty_row)
+            4612 LOAD_ATTR                9 (NULL|self + pack)
+            4632 LOAD_GLOBAL              0 (tk)
+            4642 LOAD_ATTR               10 (X)
+            4662 KW_NAMES                 4 (('fill',))
+            4664 CALL                     1
+            4672 POP_TOP
+
+317         4674 LOAD_GLOBAL              1 (NULL + tk)
+            4684 LOAD_ATTR               28 (Label)
+            4704 LOAD_FAST               12 (penalty_row)
+            4706 LOAD_CONST              60 ('降档罚分')
+            4708 LOAD_CONST              13 ('#ffffff')
+            4710 LOAD_GLOBAL              6 (_ACCENT)
+
+318         4720 LOAD_CONST              14 (('TkDefaultFont', 12, 'bold'))
+
+317         4722 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+            4724 CALL                     5
+
+318         4732 LOAD_ATTR                9 (NULL|self + pack)
+            4752 LOAD_GLOBAL              0 (tk)
+            4762 LOAD_ATTR               30 (LEFT)
+            4782 LOAD_CONST              16 ((0, 8))
+            4784 KW_NAMES                17 (('side', 'padx'))
+            4786 CALL                     2
+            4794 POP_TOP
+
+319         4796 BUILD_MAP                0
+            4798 LOAD_DEREF               0 (self)
+            4800 STORE_ATTR              50 (_penalty_seg_btns)
+
+320         4810 BUILD_LIST               0
+            4812 LOAD_CONST              61 ((0.5, 0.6, 0.7))
+            4814 LIST_EXTEND              1
+            4816 LOAD_DEREF               0 (self)
+            4818 STORE_ATTR              51 (_penalty_values)
+
+321         4828 BUILD_LIST               0
+            4830 LOAD_CONST              62 (('低', '中', '高'))
+            4832 LIST_EXTEND              1
+            4834 LOAD_DEREF               0 (self)
+            4836 STORE_ATTR              52 (_penalty_labels)
+
+322         4846 LOAD_GLOBAL            107 (NULL + zip)
+            4856 LOAD_DEREF               0 (self)
+            4858 LOAD_ATTR              102 (_penalty_values)
+            4878 LOAD_DEREF               0 (self)
+            4880 LOAD_ATTR              104 (_penalty_labels)
+            4900 CALL                     2
+            4908 GET_ITER
+        >>  4910 FOR_ITER               103 (to 5120)
+            4914 UNPACK_SEQUENCE          2
+            4918 STORE_FAST              10 (_v)
+            4920 STORE_FAST              13 (_label)
+
+323         4922 LOAD_GLOBAL              1 (NULL + tk)
+            4932 LOAD_ATTR               84 (Button)
+            4952 LOAD_FAST               12 (penalty_row)
+            4954 LOAD_FAST               13 (_label)
+            4956 LOAD_CONST              63 (4)
+
+324         4958 LOAD_FAST               10 (_v)
+            4960 BUILD_TUPLE              1
+            4962 LOAD_CLOSURE             0 (self)
+            4964 BUILD_TUPLE              1
+            4966 LOAD_CONST              64 (<code object <lambda> at 0x000001696C689980, file "ui\control_panel.py", line 324>)
+            4968 MAKE_FUNCTION            9 (defaults, closure)
+
+325         4970 LOAD_CONST              14 (('TkDefaultFont', 12, 'bold'))
+
+326         4972 LOAD_GLOBAL              0 (tk)
+            4982 LOAD_ATTR               34 (FLAT)
+            5002 LOAD_CONST               6 (0)
+            5004 LOAD_CONST              53 (6)
+            5006 LOAD_CONST              42 (2)
+            5008 LOAD_CONST              43 ('hand2')
+
+323         5010 KW_NAMES                54 (('text', 'width', 'command', 'font', 'relief', 'bd', 'padx', 'pady', 'cursor'))
+            5012 CALL                    10
+            5020 STORE_FAST              11 (b)
+
+327         5022 LOAD_FAST               11 (b)
+            5024 LOAD_ATTR                9 (NULL|self + pack)
+            5044 LOAD_GLOBAL              0 (tk)
+            5054 LOAD_ATTR               30 (LEFT)
+            5074 LOAD_CONST              55 ((0, 4))
+            5076 KW_NAMES                17 (('side', 'padx'))
+            5078 CALL                     2
+            5086 POP_TOP
+
+328         5088 LOAD_FAST               11 (b)
+            5090 LOAD_DEREF               0 (self)
+            5092 LOAD_ATTR              100 (_penalty_seg_btns)
+            5112 LOAD_FAST               10 (_v)
+            5114 STORE_SUBSCR
+            5118 JUMP_BACKWARD          105 (to 4910)
+
+322     >>  5120 END_FOR
+
+329         5122 LOAD_GLOBAL              1 (NULL + tk)
+            5132 LOAD_ATTR               28 (Label)
+            5152 LOAD_FAST               12 (penalty_row)
+            5154 LOAD_CONST              65 ('(越低越保守，越高越敢搏)')
+
+330         5156 LOAD_CONST              57 ('#d0e6f5')
+            5158 LOAD_GLOBAL              6 (_ACCENT)
+
+331         5168 LOAD_CONST              58 (('TkDefaultFont', 10))
+
+329         5170 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+            5172 CALL                     5
+
+331         5180 LOAD_ATTR                9 (NULL|self + pack)
+            5200 LOAD_GLOBAL              0 (tk)
+            5210 LOAD_ATTR               30 (LEFT)
+            5230 LOAD_CONST              59 ((8, 0))
+            5232 KW_NAMES                17 (('side', 'padx'))
+            5234 CALL                     2
+            5242 POP_TOP
+
+333         5244 LOAD_GLOBAL              1 (NULL + tk)
+            5254 LOAD_ATTR                2 (Frame)
+            5274 LOAD_DEREF               0 (self)
+            5276 LOAD_ATTR                4 (root)
+            5296 LOAD_GLOBAL              6 (_ACCENT)
+            5306 LOAD_CONST               1 (16)
+            5308 LOAD_CONST              11 (8)
+            5310 KW_NAMES                 3 (('bg', 'padx', 'pady'))
+            5312 CALL                     4
+            5320 STORE_FAST              14 (draws_row)
+
+334         5322 LOAD_FAST               14 (draws_row)
+            5324 LOAD_ATTR                9 (NULL|self + pack)
+            5344 LOAD_GLOBAL              0 (tk)
+            5354 LOAD_ATTR               10 (X)
+            5374 KW_NAMES                 4 (('fill',))
+            5376 CALL                     1
+            5384 POP_TOP
+
+335         5386 LOAD_GLOBAL              1 (NULL + tk)
+            5396 LOAD_ATTR               28 (Label)
+            5416 LOAD_FAST               14 (draws_row)
+            5418 LOAD_CONST              66 ('摸牌下限')
+            5420 LOAD_CONST              13 ('#ffffff')
+            5422 LOAD_GLOBAL              6 (_ACCENT)
+
+336         5432 LOAD_CONST              14 (('TkDefaultFont', 12, 'bold'))
+
+335         5434 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+            5436 CALL                     5
+
+336         5444 LOAD_ATTR                9 (NULL|self + pack)
+            5464 LOAD_GLOBAL              0 (tk)
+            5474 LOAD_ATTR               30 (LEFT)
+            5494 LOAD_CONST              16 ((0, 8))
+            5496 KW_NAMES                17 (('side', 'padx'))
+            5498 CALL                     2
+            5506 POP_TOP
+
+337         5508 BUILD_MAP                0
+            5510 LOAD_DEREF               0 (self)
+            5512 STORE_ATTR              54 (_mindraws_seg_btns)
+
+338         5522 LOAD_CONST              67 ((8, 6, 4))
+            5524 GET_ITER
+        >>  5526 FOR_ITER               109 (to 5748)
+            5530 STORE_FAST              10 (_v)
+
+339         5532 LOAD_GLOBAL              1 (NULL + tk)
+            5542 LOAD_ATTR               84 (Button)
+            5562 LOAD_FAST               14 (draws_row)
+            5564 LOAD_GLOBAL             97 (NULL + str)
+            5574 LOAD_FAST               10 (_v)
+            5576 CALL                     1
+            5584 LOAD_CONST              63 (4)
+
+340         5586 LOAD_FAST               10 (_v)
+            5588 BUILD_TUPLE              1
+            5590 LOAD_CLOSURE             0 (self)
+            5592 BUILD_TUPLE              1
+            5594 LOAD_CONST              68 (<code object <lambda> at 0x000001696C689B60, file "ui\control_panel.py", line 340>)
+            5596 MAKE_FUNCTION            9 (defaults, closure)
+
+341         5598 LOAD_CONST              14 (('TkDefaultFont', 12, 'bold'))
+
+342         5600 LOAD_GLOBAL              0 (tk)
+            5610 LOAD_ATTR               34 (FLAT)
+            5630 LOAD_CONST               6 (0)
+            5632 LOAD_CONST              53 (6)
+            5634 LOAD_CONST              42 (2)
+            5636 LOAD_CONST              43 ('hand2')
+
+339         5638 KW_NAMES                54 (('text', 'width', 'command', 'font', 'relief', 'bd', 'padx', 'pady', 'cursor'))
+            5640 CALL                    10
+            5648 STORE_FAST              11 (b)
+
+343         5650 LOAD_FAST               11 (b)
+            5652 LOAD_ATTR                9 (NULL|self + pack)
+            5672 LOAD_GLOBAL              0 (tk)
+            5682 LOAD_ATTR               30 (LEFT)
+            5702 LOAD_CONST              55 ((0, 4))
+            5704 KW_NAMES                17 (('side', 'padx'))
+            5706 CALL                     2
+            5714 POP_TOP
+
+344         5716 LOAD_FAST               11 (b)
+            5718 LOAD_DEREF               0 (self)
+            5720 LOAD_ATTR              108 (_mindraws_seg_btns)
+            5740 LOAD_FAST               10 (_v)
+            5742 STORE_SUBSCR
+            5746 JUMP_BACKWARD          111 (to 5526)
+
+338     >>  5748 END_FOR
+
+345         5750 LOAD_GLOBAL              1 (NULL + tk)
+            5760 LOAD_ATTR               28 (Label)
+            5780 LOAD_FAST               14 (draws_row)
+            5782 LOAD_CONST              69 ('(还能摸≥N张才搏；越小越敢搏)')
+
+346         5784 LOAD_CONST              57 ('#d0e6f5')
+            5786 LOAD_GLOBAL              6 (_ACCENT)
+
+347         5796 LOAD_CONST              58 (('TkDefaultFont', 10))
+
+345         5798 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+            5800 CALL                     5
+
+347         5808 LOAD_ATTR                9 (NULL|self + pack)
+            5828 LOAD_GLOBAL              0 (tk)
+            5838 LOAD_ATTR               30 (LEFT)
+            5858 LOAD_CONST              59 ((8, 0))
+            5860 KW_NAMES                17 (('side', 'padx'))
+            5862 CALL                     2
+            5870 POP_TOP
+
+348         5872 LOAD_DEREF               0 (self)
+            5874 LOAD_ATTR              111 (NULL|self + _refresh_penalty_seg)
+            5894 CALL                     0
+            5902 POP_TOP
+
+349         5904 LOAD_DEREF               0 (self)
+            5906 LOAD_ATTR              113 (NULL|self + _refresh_mindraws_seg)
+            5926 CALL                     0
+            5934 POP_TOP
+
+352         5936 LOAD_GLOBAL            115 (NULL + ttk)
+            5946 LOAD_ATTR              116 (LabelFrame)
+            5966 LOAD_DEREF               0 (self)
+            5968 LOAD_ATTR                4 (root)
+            5988 LOAD_CONST              70 ('当前状态')
+            5990 LOAD_CONST              18 (12)
+            5992 KW_NAMES                71 (('text', 'padding'))
+            5994 CALL                     3
+            6002 STORE_FAST              15 (state_frame)
+
+353         6004 LOAD_FAST               15 (state_frame)
+            6006 LOAD_ATTR                9 (NULL|self + pack)
+            6026 LOAD_GLOBAL              0 (tk)
+            6036 LOAD_ATTR               10 (X)
+            6056 LOAD_CONST              72 (10)
+            6058 LOAD_CONST              53 (6)
+            6060 KW_NAMES                73 (('fill', 'padx', 'pady'))
+            6062 CALL                     3
+            6070 POP_TOP
+
+355         6072 LOAD_GLOBAL            115 (NULL + ttk)
+            6082 LOAD_ATTR                2 (Frame)
+            6102 LOAD_FAST               15 (state_frame)
+            6104 CALL                     1
+            6112 STORE_FAST              16 (grid)
+
+356         6114 LOAD_FAST               16 (grid)
+            6116 LOAD_ATTR                9 (NULL|self + pack)
+            6136 LOAD_GLOBAL              0 (tk)
+            6146 LOAD_ATTR               10 (X)
+            6166 KW_NAMES                 4 (('fill',))
+            6168 CALL                     1
+            6176 POP_TOP
+
+358         6178 LOAD_GLOBAL            115 (NULL + ttk)
+            6188 LOAD_ATTR               28 (Label)
+            6208 LOAD_FAST               16 (grid)
+            6210 LOAD_CONST              74 ('手牌:')
+            6212 LOAD_CONST              11 (8)
+            6214 KW_NAMES                75 (('text', 'width'))
+            6216 CALL                     3
+            6224 LOAD_ATTR              119 (NULL|self + grid)
+            6244 LOAD_CONST               6 (0)
+            6246 LOAD_CONST               6 (0)
+            6248 LOAD_CONST              76 ('w')
+            6250 LOAD_CONST              42 (2)
+            6252 LOAD_CONST              42 (2)
+            6254 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            6256 CALL                     5
+            6264 POP_TOP
+
+359         6266 LOAD_GLOBAL              1 (NULL + tk)
+            6276 LOAD_ATTR               24 (StringVar)
+            6296 CALL                     0
+            6304 LOAD_DEREF               0 (self)
+            6306 STORE_ATTR              60 (_hand_var)
+
+360         6316 LOAD_GLOBAL            115 (NULL + ttk)
+            6326 LOAD_ATTR               28 (Label)
+            6346 LOAD_FAST               16 (grid)
+            6348 LOAD_DEREF               0 (self)
+            6350 LOAD_ATTR              120 (_hand_var)
+            6370 KW_NAMES                78 (('textvariable',))
+            6372 CALL                     2
+            6380 LOAD_ATTR              119 (NULL|self + grid)
+            6400 LOAD_CONST               6 (0)
+            6402 LOAD_CONST              79 (1)
+            6404 LOAD_CONST              76 ('w')
+            6406 LOAD_CONST              42 (2)
+            6408 LOAD_CONST              42 (2)
+            6410 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            6412 CALL                     5
+            6420 POP_TOP
+
+362         6422 LOAD_GLOBAL            115 (NULL + ttk)
+            6432 LOAD_ATTR               28 (Label)
+            6452 LOAD_FAST               16 (grid)
+            6454 LOAD_CONST              80 ('副露:')
+            6456 LOAD_CONST              11 (8)
+            6458 KW_NAMES                75 (('text', 'width'))
+            6460 CALL                     3
+            6468 LOAD_ATTR              119 (NULL|self + grid)
+            6488 LOAD_CONST              79 (1)
+            6490 LOAD_CONST               6 (0)
+            6492 LOAD_CONST              76 ('w')
+            6494 LOAD_CONST              42 (2)
+            6496 LOAD_CONST              42 (2)
+            6498 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            6500 CALL                     5
+            6508 POP_TOP
+
+363         6510 LOAD_GLOBAL              1 (NULL + tk)
+            6520 LOAD_ATTR               24 (StringVar)
+            6540 CALL                     0
+            6548 LOAD_DEREF               0 (self)
+            6550 STORE_ATTR              61 (_melds_var)
+
+364         6560 LOAD_GLOBAL            115 (NULL + ttk)
+            6570 LOAD_ATTR               28 (Label)
+            6590 LOAD_FAST               16 (grid)
+            6592 LOAD_DEREF               0 (self)
+            6594 LOAD_ATTR              122 (_melds_var)
+            6614 KW_NAMES                78 (('textvariable',))
+            6616 CALL                     2
+            6624 LOAD_ATTR              119 (NULL|self + grid)
+            6644 LOAD_CONST              79 (1)
+            6646 LOAD_CONST              79 (1)
+            6648 LOAD_CONST              76 ('w')
+            6650 LOAD_CONST              42 (2)
+            6652 LOAD_CONST              42 (2)
+            6654 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            6656 CALL                     5
+            6664 POP_TOP
+
+366         6666 LOAD_GLOBAL            115 (NULL + ttk)
+            6676 LOAD_ATTR               28 (Label)
+            6696 LOAD_FAST               16 (grid)
+            6698 LOAD_CONST              81 ('定缺:')
+            6700 LOAD_CONST              11 (8)
+            6702 KW_NAMES                75 (('text', 'width'))
+            6704 CALL                     3
+            6712 LOAD_ATTR              119 (NULL|self + grid)
+            6732 LOAD_CONST              42 (2)
+            6734 LOAD_CONST               6 (0)
+            6736 LOAD_CONST              76 ('w')
+            6738 LOAD_CONST              42 (2)
+            6740 LOAD_CONST              42 (2)
+            6742 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            6744 CALL                     5
+            6752 POP_TOP
+
+367         6754 LOAD_GLOBAL              1 (NULL + tk)
+            6764 LOAD_ATTR               24 (StringVar)
+            6784 CALL                     0
+            6792 LOAD_DEREF               0 (self)
+            6794 STORE_ATTR              62 (_dingque_var)
+
+368         6804 LOAD_GLOBAL            115 (NULL + ttk)
+            6814 LOAD_ATTR               28 (Label)
+            6834 LOAD_FAST               16 (grid)
+            6836 LOAD_DEREF               0 (self)
+            6838 LOAD_ATTR              124 (_dingque_var)
+            6858 KW_NAMES                78 (('textvariable',))
+            6860 CALL                     2
+            6868 LOAD_ATTR              119 (NULL|self + grid)
+            6888 LOAD_CONST              42 (2)
+            6890 LOAD_CONST              79 (1)
+            6892 LOAD_CONST              76 ('w')
+            6894 LOAD_CONST              42 (2)
+            6896 LOAD_CONST              42 (2)
+            6898 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            6900 CALL                     5
+            6908 POP_TOP
+
+370         6910 LOAD_GLOBAL            115 (NULL + ttk)
+            6920 LOAD_ATTR               28 (Label)
+            6940 LOAD_FAST               16 (grid)
+            6942 LOAD_CONST              82 ('向听:')
+            6944 LOAD_CONST              11 (8)
+            6946 KW_NAMES                75 (('text', 'width'))
+            6948 CALL                     3
+            6956 LOAD_ATTR              119 (NULL|self + grid)
+            6976 LOAD_CONST              51 (3)
+            6978 LOAD_CONST               6 (0)
+            6980 LOAD_CONST              76 ('w')
+            6982 LOAD_CONST              42 (2)
+            6984 LOAD_CONST              42 (2)
+            6986 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            6988 CALL                     5
+            6996 POP_TOP
+
+371         6998 LOAD_GLOBAL              1 (NULL + tk)
+            7008 LOAD_ATTR               24 (StringVar)
+            7028 CALL                     0
+            7036 LOAD_DEREF               0 (self)
+            7038 STORE_ATTR              63 (_shanten_var)
+
+372         7048 LOAD_GLOBAL            115 (NULL + ttk)
+            7058 LOAD_ATTR               28 (Label)
+            7078 LOAD_FAST               16 (grid)
+            7080 LOAD_DEREF               0 (self)
+            7082 LOAD_ATTR              126 (_shanten_var)
+            7102 KW_NAMES                78 (('textvariable',))
+            7104 CALL                     2
+            7112 LOAD_ATTR              119 (NULL|self + grid)
+            7132 LOAD_CONST              51 (3)
+            7134 LOAD_CONST              79 (1)
+            7136 LOAD_CONST              76 ('w')
+            7138 LOAD_CONST              42 (2)
+            7140 LOAD_CONST              42 (2)
+            7142 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            7144 CALL                     5
+            7152 POP_TOP
+
+374         7154 LOAD_GLOBAL            115 (NULL + ttk)
+            7164 LOAD_ATTR               28 (Label)
+            7184 LOAD_FAST               16 (grid)
+            7186 LOAD_CONST              83 ('番数:')
+            7188 LOAD_CONST              11 (8)
+            7190 KW_NAMES                75 (('text', 'width'))
+            7192 CALL                     3
+            7200 LOAD_ATTR              119 (NULL|self + grid)
+            7220 LOAD_CONST              63 (4)
+            7222 LOAD_CONST               6 (0)
+            7224 LOAD_CONST              76 ('w')
+            7226 LOAD_CONST              42 (2)
+            7228 LOAD_CONST              42 (2)
+            7230 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            7232 CALL                     5
+            7240 POP_TOP
+
+375         7242 LOAD_GLOBAL              1 (NULL + tk)
+            7252 LOAD_ATTR               24 (StringVar)
+            7272 CALL                     0
+            7280 LOAD_DEREF               0 (self)
+            7282 STORE_ATTR              64 (_fan_var)
+
+376         7292 LOAD_GLOBAL            115 (NULL + ttk)
+            7302 LOAD_ATTR               28 (Label)
+            7322 LOAD_FAST               16 (grid)
+            7324 LOAD_DEREF               0 (self)
+            7326 LOAD_ATTR              128 (_fan_var)
+            7346 KW_NAMES                78 (('textvariable',))
+            7348 CALL                     2
+            7356 LOAD_ATTR              119 (NULL|self + grid)
+            7376 LOAD_CONST              63 (4)
+            7378 LOAD_CONST              79 (1)
+            7380 LOAD_CONST              76 ('w')
+            7382 LOAD_CONST              42 (2)
+            7384 LOAD_CONST              42 (2)
+            7386 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            7388 CALL                     5
+            7396 POP_TOP
+
+378         7398 LOAD_GLOBAL            115 (NULL + ttk)
+            7408 LOAD_ATTR               28 (Label)
+            7428 LOAD_FAST               16 (grid)
+            7430 LOAD_CONST              84 ('听牌:')
+            7432 LOAD_CONST              11 (8)
+            7434 KW_NAMES                75 (('text', 'width'))
+            7436 CALL                     3
+            7444 LOAD_ATTR              119 (NULL|self + grid)
+            7464 LOAD_CONST              85 (5)
+            7466 LOAD_CONST               6 (0)
+            7468 LOAD_CONST              76 ('w')
+            7470 LOAD_CONST              42 (2)
+            7472 LOAD_CONST              42 (2)
+            7474 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            7476 CALL                     5
+            7484 POP_TOP
+
+379         7486 LOAD_GLOBAL              1 (NULL + tk)
+            7496 LOAD_ATTR               24 (StringVar)
+            7516 CALL                     0
+            7524 LOAD_DEREF               0 (self)
+            7526 STORE_ATTR              65 (_waits_var)
+
+380         7536 LOAD_GLOBAL            115 (NULL + ttk)
+            7546 LOAD_ATTR               28 (Label)
+            7566 LOAD_FAST               16 (grid)
+            7568 LOAD_DEREF               0 (self)
+            7570 LOAD_ATTR              130 (_waits_var)
+            7590 KW_NAMES                78 (('textvariable',))
+            7592 CALL                     2
+            7600 LOAD_ATTR              119 (NULL|self + grid)
+            7620 LOAD_CONST              85 (5)
+            7622 LOAD_CONST              79 (1)
+            7624 LOAD_CONST              76 ('w')
+            7626 LOAD_CONST              42 (2)
+            7628 LOAD_CONST              42 (2)
+            7630 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            7632 CALL                     5
+            7640 POP_TOP
+
+382         7642 LOAD_GLOBAL            115 (NULL + ttk)
+            7652 LOAD_ATTR               28 (Label)
+            7672 LOAD_FAST               16 (grid)
+            7674 LOAD_CONST              86 ('进张:')
+            7676 LOAD_CONST              11 (8)
+            7678 KW_NAMES                75 (('text', 'width'))
+            7680 CALL                     3
+            7688 LOAD_ATTR              119 (NULL|self + grid)
+            7708 LOAD_CONST              53 (6)
+            7710 LOAD_CONST               6 (0)
+            7712 LOAD_CONST              76 ('w')
+            7714 LOAD_CONST              42 (2)
+            7716 LOAD_CONST              42 (2)
+            7718 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            7720 CALL                     5
+            7728 POP_TOP
+
+383         7730 LOAD_GLOBAL              1 (NULL + tk)
+            7740 LOAD_ATTR               24 (StringVar)
+            7760 CALL                     0
+            7768 LOAD_DEREF               0 (self)
+            7770 STORE_ATTR              66 (_ukeire_var)
+
+384         7780 LOAD_GLOBAL            115 (NULL + ttk)
+            7790 LOAD_ATTR               28 (Label)
+            7810 LOAD_FAST               16 (grid)
+            7812 LOAD_DEREF               0 (self)
+            7814 LOAD_ATTR              132 (_ukeire_var)
+            7834 KW_NAMES                78 (('textvariable',))
+            7836 CALL                     2
+            7844 LOAD_ATTR              119 (NULL|self + grid)
+            7864 LOAD_CONST              53 (6)
+            7866 LOAD_CONST              79 (1)
+            7868 LOAD_CONST              76 ('w')
+            7870 LOAD_CONST              42 (2)
+            7872 LOAD_CONST              42 (2)
+            7874 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            7876 CALL                     5
+            7884 POP_TOP
+
+386         7886 LOAD_GLOBAL            115 (NULL + ttk)
+            7896 LOAD_ATTR               28 (Label)
+            7916 LOAD_FAST               16 (grid)
+            7918 LOAD_CONST              87 ('余牌:')
+            7920 LOAD_CONST              11 (8)
+            7922 KW_NAMES                75 (('text', 'width'))
+            7924 CALL                     3
+            7932 LOAD_ATTR              119 (NULL|self + grid)
+            7952 LOAD_CONST              88 (7)
+            7954 LOAD_CONST               6 (0)
+            7956 LOAD_CONST              76 ('w')
+            7958 LOAD_CONST              42 (2)
+            7960 LOAD_CONST              42 (2)
+            7962 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            7964 CALL                     5
+            7972 POP_TOP
+
+387         7974 LOAD_GLOBAL              1 (NULL + tk)
+            7984 LOAD_ATTR               24 (StringVar)
+            8004 CALL                     0
+            8012 LOAD_DEREF               0 (self)
+            8014 STORE_ATTR              67 (_remaining_var)
+
+388         8024 LOAD_GLOBAL            115 (NULL + ttk)
+            8034 LOAD_ATTR               28 (Label)
+            8054 LOAD_FAST               16 (grid)
+            8056 LOAD_DEREF               0 (self)
+            8058 LOAD_ATTR              134 (_remaining_var)
+            8078 KW_NAMES                78 (('textvariable',))
+            8080 CALL                     2
+            8088 LOAD_ATTR              119 (NULL|self + grid)
+            8108 LOAD_CONST              88 (7)
+            8110 LOAD_CONST              79 (1)
+            8112 LOAD_CONST              76 ('w')
+            8114 LOAD_CONST              42 (2)
+            8116 LOAD_CONST              42 (2)
+            8118 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            8120 CALL                     5
+            8128 POP_TOP
+
+390         8130 LOAD_GLOBAL            115 (NULL + ttk)
+            8140 LOAD_ATTR               28 (Label)
+            8160 LOAD_FAST               16 (grid)
+            8162 LOAD_CONST              89 ('胡牌:')
+            8164 LOAD_CONST              11 (8)
+            8166 KW_NAMES                75 (('text', 'width'))
+            8168 CALL                     3
+            8176 LOAD_ATTR              119 (NULL|self + grid)
+            8196 LOAD_CONST              11 (8)
+            8198 LOAD_CONST               6 (0)
+            8200 LOAD_CONST              76 ('w')
+            8202 LOAD_CONST              42 (2)
+            8204 LOAD_CONST              42 (2)
+            8206 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            8208 CALL                     5
+            8216 POP_TOP
+
+391         8218 LOAD_GLOBAL              1 (NULL + tk)
+            8228 LOAD_ATTR               24 (StringVar)
+            8248 CALL                     0
+            8256 LOAD_DEREF               0 (self)
+            8258 STORE_ATTR              68 (_won_var)
+
+392         8268 LOAD_GLOBAL            115 (NULL + ttk)
+            8278 LOAD_ATTR               28 (Label)
+            8298 LOAD_FAST               16 (grid)
+            8300 LOAD_DEREF               0 (self)
+            8302 LOAD_ATTR              136 (_won_var)
+            8322 LOAD_CONST              90 ('#ff6666')
+            8324 KW_NAMES                91 (('textvariable', 'foreground'))
+            8326 CALL                     3
+            8334 LOAD_DEREF               0 (self)
+            8336 STORE_ATTR              69 (_won_label)
+
+393         8346 LOAD_DEREF               0 (self)
+            8348 LOAD_ATTR              138 (_won_label)
+            8368 LOAD_ATTR              119 (NULL|self + grid)
+            8388 LOAD_CONST              11 (8)
+            8390 LOAD_CONST              79 (1)
+            8392 LOAD_CONST              76 ('w')
+            8394 LOAD_CONST              42 (2)
+            8396 LOAD_CONST              42 (2)
+            8398 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            8400 CALL                     5
+            8408 POP_TOP
+
+395         8410 LOAD_GLOBAL            115 (NULL + ttk)
+            8420 LOAD_ATTR               28 (Label)
+            8440 LOAD_FAST               16 (grid)
+            8442 LOAD_CONST              92 ('规则:')
+            8444 LOAD_CONST              11 (8)
+            8446 KW_NAMES                75 (('text', 'width'))
+            8448 CALL                     3
+            8456 LOAD_ATTR              119 (NULL|self + grid)
+
+396         8476 LOAD_CONST              93 (9)
+            8478 LOAD_CONST               6 (0)
+            8480 LOAD_CONST              76 ('w')
+            8482 LOAD_CONST              42 (2)
+            8484 LOAD_CONST              42 (2)
+
+395         8486 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            8488 CALL                     5
+            8496 POP_TOP
+
+397         8498 LOAD_GLOBAL              1 (NULL + tk)
+            8508 LOAD_ATTR               24 (StringVar)
+            8528 CALL                     0
+            8536 LOAD_DEREF               0 (self)
+            8538 STORE_ATTR              70 (_ruleset_var)
+
+398         8548 LOAD_GLOBAL            115 (NULL + ttk)
+            8558 LOAD_ATTR               28 (Label)
+            8578 LOAD_FAST               16 (grid)
+            8580 LOAD_DEREF               0 (self)
+            8582 LOAD_ATTR              140 (_ruleset_var)
+            8602 LOAD_GLOBAL            142 (_ORANGE)
+            8612 KW_NAMES                91 (('textvariable', 'foreground'))
+            8614 CALL                     3
+            8622 LOAD_ATTR              119 (NULL|self + grid)
+
+399         8642 LOAD_CONST              93 (9)
+            8644 LOAD_CONST              79 (1)
+            8646 LOAD_CONST              76 ('w')
+            8648 LOAD_CONST              42 (2)
+            8650 LOAD_CONST              42 (2)
+
+398         8652 KW_NAMES                77 (('row', 'column', 'sticky', 'padx', 'pady'))
+            8654 CALL                     5
+            8662 POP_TOP
+
+402         8664 LOAD_GLOBAL            115 (NULL + ttk)
+            8674 LOAD_ATTR              116 (LabelFrame)
+            8694 LOAD_DEREF               0 (self)
+            8696 LOAD_ATTR                4 (root)
+            8716 LOAD_CONST              94 ('AI建议')
+            8718 LOAD_CONST              18 (12)
+            8720 KW_NAMES                71 (('text', 'padding'))
+            8722 CALL                     3
+            8730 STORE_FAST              17 (action_frame)
+
+403         8732 LOAD_FAST               17 (action_frame)
+            8734 LOAD_ATTR                9 (NULL|self + pack)
+            8754 LOAD_GLOBAL              0 (tk)
+            8764 LOAD_ATTR               10 (X)
+            8784 LOAD_CONST              72 (10)
+            8786 LOAD_CONST              53 (6)
+            8788 KW_NAMES                73 (('fill', 'padx', 'pady'))
+            8790 CALL                     3
+            8798 POP_TOP
+
+405         8800 LOAD_GLOBAL              1 (NULL + tk)
+            8810 LOAD_ATTR               24 (StringVar)
+            8830 LOAD_CONST              95 ('等待中...')
+            8832 KW_NAMES                10 (('value',))
+            8834 CALL                     1
+            8842 LOAD_DEREF               0 (self)
+            8844 STORE_ATTR              72 (_action_var)
+
+406         8854 LOAD_GLOBAL            115 (NULL + ttk)
+            8864 LOAD_ATTR               28 (Label)
+            8884 LOAD_FAST               17 (action_frame)
+            8886 LOAD_DEREF               0 (self)
+            8888 LOAD_ATTR              144 (_action_var)
+
+407         8908 LOAD_CONST              96 ('Action.TLabel')
+
+406         8910 KW_NAMES                97 (('textvariable', 'style'))
+            8912 CALL                     3
+
+407         8920 LOAD_ATTR                9 (NULL|self + pack)
+            8940 LOAD_CONST              76 ('w')
+            8942 KW_NAMES                98 (('anchor',))
+            8944 CALL                     1
+            8952 POP_TOP
+
+412         8954 LOAD_GLOBAL              1 (NULL + tk)
+            8964 LOAD_ATTR               24 (StringVar)
+            8984 LOAD_CONST              99 ('')
+            8986 KW_NAMES                10 (('value',))
+            8988 CALL                     1
+            8996 LOAD_DEREF               0 (self)
+            8998 STORE_ATTR              73 (_mabao_text_var)
+
+413         9008 LOAD_GLOBAL            115 (NULL + ttk)
+            9018 LOAD_ATTR               28 (Label)
+            9038 LOAD_FAST               17 (action_frame)
+            9040 LOAD_DEREF               0 (self)
+            9042 LOAD_ATTR              146 (_mabao_text_var)
+
+414         9062 LOAD_GLOBAL            142 (_ORANGE)
+
+413         9072 KW_NAMES                91 (('textvariable', 'foreground'))
+            9074 CALL                     3
+
+414         9082 LOAD_ATTR                9 (NULL|self + pack)
+            9102 LOAD_CONST              76 ('w')
+            9104 KW_NAMES                98 (('anchor',))
+            9106 CALL                     1
+            9114 POP_TOP
+
+417         9116 LOAD_GLOBAL              1 (NULL + tk)
+            9126 LOAD_ATTR               24 (StringVar)
+            9146 LOAD_CONST              99 ('')
+            9148 KW_NAMES                10 (('value',))
+            9150 CALL                     1
+            9158 LOAD_DEREF               0 (self)
+            9160 STORE_ATTR              74 (_defense_text_var)
+
+418         9170 LOAD_GLOBAL            115 (NULL + ttk)
+            9180 LOAD_ATTR               28 (Label)
+            9200 LOAD_FAST               17 (action_frame)
+            9202 LOAD_DEREF               0 (self)
+            9204 LOAD_ATTR              148 (_defense_text_var)
+
+419         9224 LOAD_GLOBAL            150 (_RED)
+
+418         9234 KW_NAMES                91 (('textvariable', 'foreground'))
+            9236 CALL                     3
+
+419         9244 LOAD_ATTR                9 (NULL|self + pack)
+            9264 LOAD_CONST              76 ('w')
+            9266 KW_NAMES                98 (('anchor',))
+            9268 CALL                     1
+            9276 POP_TOP
+
+422         9278 LOAD_GLOBAL              1 (NULL + tk)
+            9288 LOAD_ATTR                2 (Frame)
+            9308 LOAD_DEREF               0 (self)
+            9310 LOAD_ATTR                4 (root)
+            9330 LOAD_GLOBAL            152 (_FRAME_BG)
+            9340 LOAD_CONST              72 (10)
+            9342 LOAD_CONST              63 (4)
+            9344 KW_NAMES                 3 (('bg', 'padx', 'pady'))
+            9346 CALL                     4
+            9354 STORE_FAST              18 (status_bar)
+
+423         9356 LOAD_FAST               18 (status_bar)
+            9358 LOAD_ATTR                9 (NULL|self + pack)
+            9378 LOAD_GLOBAL              0 (tk)
+            9388 LOAD_ATTR               10 (X)
+            9408 LOAD_GLOBAL              0 (tk)
+            9418 LOAD_ATTR              154 (BOTTOM)
+            9438 KW_NAMES               100 (('fill', 'side'))
+            9440 CALL                     2
+            9448 POP_TOP
+
+426         9450 LOAD_GLOBAL              1 (NULL + tk)
+            9460 LOAD_ATTR                2 (Frame)
+            9480 LOAD_FAST               18 (status_bar)
+            9482 LOAD_GLOBAL            152 (_FRAME_BG)
+            9492 KW_NAMES                26 (('bg',))
+            9494 CALL                     2
+            9502 STORE_FAST              19 (row1)
+
+427         9504 LOAD_FAST               19 (row1)
+            9506 LOAD_ATTR                9 (NULL|self + pack)
+            9526 LOAD_GLOBAL              0 (tk)
+            9536 LOAD_ATTR               10 (X)
+            9556 KW_NAMES                 4 (('fill',))
+            9558 CALL                     1
+            9566 POP_TOP
+
+429         9568 LOAD_GLOBAL              1 (NULL + tk)
+            9578 LOAD_ATTR               24 (StringVar)
+            9598 CALL                     0
+            9606 LOAD_DEREF               0 (self)
+            9608 STORE_ATTR              78 (_device_id_var)
+
+430         9618 LOAD_GLOBAL              1 (NULL + tk)
+            9628 LOAD_ATTR               28 (Label)
+            9648 LOAD_FAST               19 (row1)
+            9650 LOAD_CONST              99 ('')
+
+431         9652 LOAD_CONST             101 ('#888888')
+            9654 LOAD_GLOBAL            152 (_FRAME_BG)
+
+432         9664 LOAD_CONST              58 (('TkDefaultFont', 10))
+
+430         9666 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+            9668 CALL                     5
+            9676 LOAD_DEREF               0 (self)
+            9678 STORE_ATTR              79 (_device_label)
+
+433         9688 LOAD_DEREF               0 (self)
+            9690 LOAD_ATTR              158 (_device_label)
+            9710 LOAD_ATTR                9 (NULL|self + pack)
+            9730 LOAD_GLOBAL              0 (tk)
+            9740 LOAD_ATTR               30 (LEFT)
+            9760 KW_NAMES                33 (('side',))
+            9762 CALL                     1
+            9770 POP_TOP
+
+435         9772 LOAD_CLOSURE             0 (self)
+            9774 BUILD_TUPLE              1
+            9776 LOAD_CONST             102 (<code object _copy_device at 0x000001696BDB9A70, file "ui\control_panel.py", line 435>)
+            9778 MAKE_FUNCTION            8 (closure)
+            9780 STORE_FAST              20 (_copy_device)
+
+442         9782 LOAD_GLOBAL              1 (NULL + tk)
+            9792 LOAD_ATTR               84 (Button)
+            9812 LOAD_FAST               19 (row1)
+            9814 LOAD_CONST             103 ('复制')
+
+443         9816 LOAD_FAST               20 (_copy_device)
+
+444         9818 LOAD_GLOBAL            152 (_FRAME_BG)
+            9828 LOAD_GLOBAL              6 (_ACCENT)
+
+445         9838 LOAD_CONST             104 (('TkDefaultFont', 9))
+
+446         9840 LOAD_GLOBAL              0 (tk)
+            9850 LOAD_ATTR               34 (FLAT)
+            9870 LOAD_CONST              63 (4)
+            9872 LOAD_CONST              43 ('hand2')
+
+442         9874 KW_NAMES               105 (('text', 'command', 'bg', 'fg', 'font', 'relief', 'padx', 'cursor'))
+            9876 CALL                     9
+            9884 LOAD_DEREF               0 (self)
+            9886 STORE_ATTR              80 (_copy_device_btn)
+
+447         9896 LOAD_DEREF               0 (self)
+            9898 LOAD_ATTR              160 (_copy_device_btn)
+            9918 LOAD_ATTR                9 (NULL|self + pack)
+            9938 LOAD_GLOBAL              0 (tk)
+            9948 LOAD_ATTR               30 (LEFT)
+            9968 LOAD_CONST             106 ((6, 0))
+            9970 KW_NAMES                17 (('side', 'padx'))
+            9972 CALL                     2
+            9980 POP_TOP
+
+450         9982 LOAD_GLOBAL              1 (NULL + tk)
+            9992 LOAD_ATTR                2 (Frame)
+           10012 LOAD_FAST               18 (status_bar)
+           10014 LOAD_GLOBAL            152 (_FRAME_BG)
+           10024 KW_NAMES                26 (('bg',))
+           10026 CALL                     2
+           10034 STORE_FAST              21 (row2)
+
+451        10036 LOAD_FAST               21 (row2)
+           10038 LOAD_ATTR                9 (NULL|self + pack)
+           10058 LOAD_GLOBAL              0 (tk)
+           10068 LOAD_ATTR               10 (X)
+           10088 LOAD_CONST             107 ((2, 0))
+           10090 KW_NAMES               108 (('fill', 'pady'))
+           10092 CALL                     2
+           10100 POP_TOP
+
+453        10102 LOAD_GLOBAL              1 (NULL + tk)
+           10112 LOAD_ATTR               28 (Label)
+           10132 LOAD_FAST               21 (row2)
+           10134 LOAD_CONST             109 ('● 游戏窗口: 未找到')
+
+454        10136 LOAD_CONST             110 ('#ff4444')
+           10138 LOAD_GLOBAL            152 (_FRAME_BG)
+
+455        10148 LOAD_CONST              20 (('TkDefaultFont', 11))
+
+453        10150 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+           10152 CALL                     5
+           10160 LOAD_DEREF               0 (self)
+           10162 STORE_ATTR              81 (_window_status)
+
+456        10172 LOAD_DEREF               0 (self)
+           10174 LOAD_ATTR              162 (_window_status)
+           10194 LOAD_ATTR                9 (NULL|self + pack)
+           10214 LOAD_GLOBAL              0 (tk)
+           10224 LOAD_ATTR               30 (LEFT)
+           10244 LOAD_CONST              16 ((0, 8))
+           10246 KW_NAMES                17 (('side', 'padx'))
+           10248 CALL                     2
+           10256 POP_TOP
+
+458        10258 LOAD_GLOBAL              1 (NULL + tk)
+           10268 LOAD_ATTR               28 (Label)
+           10288 LOAD_FAST               21 (row2)
+           10290 LOAD_CONST             111 ('房间: --')
+
+459        10292 LOAD_CONST             101 ('#888888')
+           10294 LOAD_GLOBAL            152 (_FRAME_BG)
+
+460        10304 LOAD_CONST              20 (('TkDefaultFont', 11))
+
+458        10306 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+           10308 CALL                     5
+           10316 LOAD_DEREF               0 (self)
+           10318 STORE_ATTR              82 (_room_status)
+
+461        10328 LOAD_DEREF               0 (self)
+           10330 LOAD_ATTR              164 (_room_status)
+           10350 LOAD_ATTR                9 (NULL|self + pack)
+           10370 LOAD_GLOBAL              0 (tk)
+           10380 LOAD_ATTR               30 (LEFT)
+           10400 LOAD_CONST              16 ((0, 8))
+           10402 KW_NAMES                17 (('side', 'padx'))
+           10404 CALL                     2
+           10412 POP_TOP
+
+463        10414 LOAD_GLOBAL              1 (NULL + tk)
+           10424 LOAD_ATTR               28 (Label)
+           10444 LOAD_FAST               21 (row2)
+           10446 LOAD_CONST              99 ('')
+
+464        10448 LOAD_CONST             101 ('#888888')
+           10450 LOAD_GLOBAL            152 (_FRAME_BG)
+
+465        10460 LOAD_CONST              20 (('TkDefaultFont', 11))
+
+463        10462 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+           10464 CALL                     5
+           10472 LOAD_DEREF               0 (self)
+           10474 STORE_ATTR              83 (_version_status)
+
+466        10484 LOAD_DEREF               0 (self)
+           10486 LOAD_ATTR              166 (_version_status)
+           10506 LOAD_ATTR                9 (NULL|self + pack)
+           10526 LOAD_GLOBAL              0 (tk)
+           10536 LOAD_ATTR               30 (LEFT)
+           10556 LOAD_CONST             112 ((0, 20))
+           10558 KW_NAMES                17 (('side', 'padx'))
+           10560 CALL                     2
+           10568 POP_TOP
+
+468        10570 LOAD_GLOBAL              1 (NULL + tk)
+           10580 LOAD_ATTR               28 (Label)
+           10600 LOAD_FAST               21 (row2)
+           10602 LOAD_CONST             113 ('License: --')
+
+469        10604 LOAD_GLOBAL            142 (_ORANGE)
+           10614 LOAD_GLOBAL            152 (_FRAME_BG)
+
+470        10624 LOAD_CONST              20 (('TkDefaultFont', 11))
+
+468        10626 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+           10628 CALL                     5
+           10636 LOAD_DEREF               0 (self)
+           10638 STORE_ATTR              84 (_license_status)
+
+471        10648 LOAD_DEREF               0 (self)
+           10650 LOAD_ATTR              168 (_license_status)
+           10670 LOAD_ATTR                9 (NULL|self + pack)
+           10690 LOAD_GLOBAL              0 (tk)
+           10700 LOAD_ATTR              170 (RIGHT)
+           10720 KW_NAMES                33 (('side',))
+           10722 CALL                     1
+           10730 POP_TOP
+
+474        10732 LOAD_GLOBAL              1 (NULL + tk)
+           10742 LOAD_ATTR               28 (Label)
+           10762 LOAD_FAST               18 (status_bar)
+           10764 LOAD_CONST              99 ('')
+
+475        10766 LOAD_CONST             110 ('#ff4444')
+           10768 LOAD_GLOBAL            152 (_FRAME_BG)
+
+476        10778 LOAD_CONST             114 (('TkDefaultFont', 11, 'bold'))
+
+474        10780 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+           10782 CALL                     5
+           10790 LOAD_DEREF               0 (self)
+           10792 STORE_ATTR              86 (_hand_alert_label)
+
+479        10802 LOAD_GLOBAL              1 (NULL + tk)
+           10812 LOAD_ATTR               28 (Label)
+           10832 LOAD_FAST               18 (status_bar)
+           10834 LOAD_CONST              99 ('')
+
+480        10836 LOAD_CONST             115 ('#ff8800')
+           10838 LOAD_GLOBAL            152 (_FRAME_BG)
+
+481        10848 LOAD_CONST             114 (('TkDefaultFont', 11, 'bold'))
+
+479        10850 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+           10852 CALL                     5
+           10860 LOAD_DEREF               0 (self)
+           10862 STORE_ATTR              87 (_ruleset_alert_label)
+
+484        10872 LOAD_GLOBAL              1 (NULL + tk)
+           10882 LOAD_ATTR               28 (Label)
+           10902 LOAD_FAST               18 (status_bar)
+           10904 LOAD_CONST              99 ('')
+
+485        10906 LOAD_CONST             116 ('#ff6600')
+           10908 LOAD_GLOBAL            152 (_FRAME_BG)
+
+486        10918 LOAD_CONST             114 (('TkDefaultFont', 11, 'bold'))
+
+484        10920 KW_NAMES                15 (('text', 'fg', 'bg', 'font'))
+           10922 CALL                     5
+           10930 LOAD_DEREF               0 (self)
+           10932 STORE_ATTR              88 (_net_alert_label)
+
+489        10942 LOAD_GLOBAL            115 (NULL + ttk)
+           10952 LOAD_ATTR              116 (LabelFrame)
+           10972 LOAD_DEREF               0 (self)
+           10974 LOAD_ATTR                4 (root)
+           10994 LOAD_CONST             117 ('状态分析')
+           10996 LOAD_CONST              18 (12)
+           10998 KW_NAMES                71 (('text', 'padding'))
+           11000 CALL                     3
+           11008 STORE_FAST              22 (analysis_frame)
+
+490        11010 LOAD_FAST               22 (analysis_frame)
+           11012 LOAD_ATTR                9 (NULL|self + pack)
+           11032 LOAD_GLOBAL              0 (tk)
+           11042 LOAD_ATTR              178 (BOTH)
+           11062 LOAD_CONST             118 (True)
+           11064 LOAD_CONST              72 (10)
+           11066 LOAD_CONST              53 (6)
+           11068 KW_NAMES               119 (('fill', 'expand', 'padx', 'pady'))
+           11070 CALL                     4
+           11078 POP_TOP
+
+492        11080 LOAD_GLOBAL              1 (NULL + tk)
+           11090 LOAD_ATTR                2 (Frame)
+           11110 LOAD_FAST               22 (analysis_frame)
+           11112 LOAD_GLOBAL            180 (_BG)
+           11122 KW_NAMES                26 (('bg',))
+           11124 CALL                     2
+           11132 STORE_FAST              23 (text_frame)
+
+493        11134 LOAD_FAST               23 (text_frame)
+           11136 LOAD_ATTR                9 (NULL|self + pack)
+           11156 LOAD_GLOBAL              0 (tk)
+           11166 LOAD_ATTR              178 (BOTH)
+           11186 LOAD_CONST             118 (True)
+           11188 KW_NAMES               120 (('fill', 'expand'))
+           11190 CALL                     2
+           11198 POP_TOP
+
+495        11200 LOAD_GLOBAL              1 (NULL + tk)
+           11210 LOAD_ATTR              182 (Text)
+           11230 LOAD_FAST               23 (text_frame)
+           11232 LOAD_CONST              31 (30)
+
+496        11234 LOAD_CONST             121 (('Consolas', 11))
+
+497        11236 LOAD_GLOBAL            152 (_FRAME_BG)
+           11246 LOAD_GLOBAL            184 (_FG)
+
+498        11256 LOAD_GLOBAL            184 (_FG)
+
+499        11266 LOAD_GLOBAL              0 (tk)
+           11276 LOAD_ATTR               34 (FLAT)
+           11296 LOAD_CONST               6 (0)
+
+500        11298 LOAD_CONST              53 (6)
+           11300 LOAD_CONST              63 (4)
+
+501        11302 LOAD_GLOBAL            186 (_BORDER)
+
+502        11312 LOAD_GLOBAL              6 (_ACCENT)
+
+503        11322 LOAD_CONST              79 (1)
+
+495        11324 KW_NAMES               122 (('height', 'font', 'bg', 'fg', 'insertbackground', 'relief', 'borderwidth', 'padx', 'pady', 'highlightbackground', 'highlightcolor', 'highlightthickness'))
+           11326 CALL                    13
+           11334 LOAD_DEREF               0 (self)
+           11336 STORE_ATTR              94 (_analysis_text)
+
+504        11346 LOAD_DEREF               0 (self)
+           11348 LOAD_ATTR              188 (_analysis_text)
+           11368 LOAD_ATTR                9 (NULL|self + pack)
+           11388 LOAD_GLOBAL              0 (tk)
+           11398 LOAD_ATTR               30 (LEFT)
+           11418 LOAD_GLOBAL              0 (tk)
+           11428 LOAD_ATTR              178 (BOTH)
+           11448 LOAD_CONST             118 (True)
+           11450 KW_NAMES               123 (('side', 'fill', 'expand'))
+           11452 CALL                     3
+           11460 POP_TOP
+
+505        11462 LOAD_GLOBAL            191 (NULL + tkfont)
+           11472 LOAD_ATTR              192 (Font)
+           11492 LOAD_CONST             124 ('Consolas')
+           11494 LOAD_CONST             125 (11)
+           11496 LOAD_CONST             126 ('bold')
+           11498 KW_NAMES               127 (('family', 'size', 'weight'))
+           11500 CALL                     3
+           11508 STORE_FAST              24 (bold_font)
+
+506        11510 LOAD_DEREF               0 (self)
+           11512 LOAD_ATTR              188 (_analysis_text)
+           11532 LOAD_ATTR              195 (NULL|self + tag_configure)
+           11552 LOAD_CONST             128 ('wait_header')
+
+507        11554 LOAD_FAST               24 (bold_font)
+
+508        11556 LOAD_GLOBAL            196 (_GREEN)
+
+506        11566 KW_NAMES               129 (('font', 'foreground'))
+           11568 CALL                     3
+           11576 POP_TOP
+
+510        11578 LOAD_GLOBAL            115 (NULL + ttk)
+           11588 LOAD_ATTR              198 (Scrollbar)
+           11608 LOAD_FAST               23 (text_frame)
+           11610 LOAD_GLOBAL              0 (tk)
+           11620 LOAD_ATTR              200 (VERTICAL)
+
+511        11640 LOAD_DEREF               0 (self)
+           11642 LOAD_ATTR              188 (_analysis_text)
+           11662 LOAD_ATTR              202 (yview)
+
+510        11682 KW_NAMES               130 (('orient', 'command'))
+           11684 CALL                     3
+           11692 STORE_FAST              25 (scroll)
+
+512        11694 LOAD_FAST               25 (scroll)
+           11696 LOAD_ATTR                9 (NULL|self + pack)
+           11716 LOAD_GLOBAL              0 (tk)
+           11726 LOAD_ATTR              170 (RIGHT)
+           11746 LOAD_GLOBAL              0 (tk)
+           11756 LOAD_ATTR              204 (Y)
+           11776 KW_NAMES               131 (('side', 'fill'))
+           11778 CALL                     2
+           11786 POP_TOP
+
+513        11788 LOAD_DEREF               0 (self)
+           11790 LOAD_ATTR              188 (_analysis_text)
+           11810 LOAD_ATTR              207 (NULL|self + config)
+           11830 LOAD_FAST               25 (scroll)
+           11832 LOAD_ATTR              208 (set)
+           11852 KW_NAMES               132 (('yscrollcommand',))
+           11854 CALL                     1
+           11862 POP_TOP
+           11864 RETURN_CONST             0 (None)
+
+Disassembly of <code object <lambda> at 0x000001696C6896B0, file "ui\control_panel.py", line 207>:
+              0 COPY_FREE_VARS           1
+
+207           2 RESUME                   0
+              4 LOAD_DEREF               1 (self)
+              6 LOAD_ATTR                1 (NULL|self + _on_room_change)
+             26 CALL                     0
+             34 RETURN_VALUE
+
+Disassembly of <code object <lambda> at 0x000001696C6897A0, file "ui\control_panel.py", line 208>:
+              0 COPY_FREE_VARS           1
+
+208           2 RESUME                   0
+              4 LOAD_DEREF               1 (self)
+              6 LOAD_ATTR                1 (NULL|self + _on_room_change)
+             26 CALL                     0
+             34 RETURN_VALUE
+
+Disassembly of <code object <lambda> at 0x000001696C689890, file "ui\control_panel.py", line 303>:
+              0 COPY_FREE_VARS           1
+
+303           2 RESUME                   0
+              4 LOAD_DEREF               1 (self)
+              6 LOAD_ATTR                1 (NULL|self + _on_shanten_select)
+             26 LOAD_FAST                0 (v)
+             28 CALL                     1
+             36 RETURN_VALUE
+
+Disassembly of <code object <lambda> at 0x000001696C689980, file "ui\control_panel.py", line 324>:
+              0 COPY_FREE_VARS           1
+
+324           2 RESUME                   0
+              4 LOAD_DEREF               1 (self)
+              6 LOAD_ATTR                1 (NULL|self + _on_penalty_select)
+             26 LOAD_FAST                0 (v)
+             28 CALL                     1
+             36 RETURN_VALUE
+
+Disassembly of <code object <lambda> at 0x000001696C689B60, file "ui\control_panel.py", line 340>:
+              0 COPY_FREE_VARS           1
+
+340           2 RESUME                   0
+              4 LOAD_DEREF               1 (self)
+              6 LOAD_ATTR                1 (NULL|self + _on_mindraws_select)
+             26 LOAD_FAST                0 (v)
+             28 CALL                     1
+             36 RETURN_VALUE
+
+Disassembly of <code object _copy_device at 0x000001696BDB9A70, file "ui\control_panel.py", line 435>:
+              0 COPY_FREE_VARS           1
+
+435           2 RESUME                   0
+
+436           4 LOAD_DEREF               1 (self)
+              6 LOAD_ATTR                0 (ctrl)
+             26 LOAD_ATTR                3 (NULL|self + display)
+             46 CALL                     0
+             54 STORE_FAST               0 (d)
+
+437          56 LOAD_FAST                0 (d)
+             58 LOAD_ATTR                4 (device_id)
+             78 POP_JUMP_IF_FALSE       98 (to 276)
+
+438          80 LOAD_DEREF               1 (self)
+             82 LOAD_ATTR                6 (root)
+            102 LOAD_ATTR                9 (NULL|self + clipboard_clear)
+            122 CALL                     0
+            130 POP_TOP
+
+439         132 LOAD_DEREF               1 (self)
+            134 LOAD_ATTR                6 (root)
+            154 LOAD_ATTR               11 (NULL|self + clipboard_append)
+            174 LOAD_FAST                0 (d)
+            176 LOAD_ATTR                4 (device_id)
+            196 CALL                     1
+            204 POP_TOP
+
+440         206 LOAD_GLOBAL             13 (NULL + logger)
+            216 LOAD_ATTR               14 (info)
+            236 LOAD_CONST               1 ('[UI] 已复制 DeviceID: ')
+            238 LOAD_FAST                0 (d)
+            240 LOAD_ATTR                4 (device_id)
+            260 FORMAT_VALUE             0
+            262 BUILD_STRING             2
+            264 CALL                     1
+            272 POP_TOP
+            274 RETURN_CONST             0 (None)
+
+437     >>  276 RETURN_CONST             0 (None)
+
+MODULE ui.control_panel QUALNAME ControlPanel._poll_display SOURCE ui\control_panel.py LINE 986
+               0 MAKE_CELL                7 (l)
+
+ 986           2 RESUME                   0
+
+ 987           4 LOAD_FAST                0 (self)
+               6 LOAD_ATTR                0 (ctrl)
+              26 LOAD_ATTR                2 (running)
+              46 POP_JUMP_IF_TRUE         1 (to 50)
+
+ 988          48 RETURN_CONST             0 (None)
+
+ 989     >>   50 NOP
+
+ 990          52 LOAD_FAST                0 (self)
+              54 LOAD_ATTR                0 (ctrl)
+              74 LOAD_ATTR                5 (NULL|self + display)
+              94 CALL                     0
+             102 STORE_FAST               1 (d)
+
+ 991         104 LOAD_FAST                0 (self)
+             106 LOAD_ATTR                7 (NULL|self + _sync_download_dialog)
+             126 LOAD_FAST                1 (d)
+             128 CALL                     1
+             136 POP_TOP
+
+ 992         138 LOAD_FAST                0 (self)
+             140 LOAD_ATTR                9 (NULL|self + _poll_wmpf_alert)
+             160 LOAD_FAST                1 (d)
+             162 CALL                     1
+             170 POP_TOP
+
+ 993         172 LOAD_FAST                0 (self)
+             174 LOAD_ATTR               11 (NULL|self + _poll_hand_alert)
+             194 LOAD_FAST                1 (d)
+             196 CALL                     1
+             204 POP_TOP
+
+ 994         206 LOAD_FAST                0 (self)
+             208 LOAD_ATTR               13 (NULL|self + _poll_ruleset_alert)
+             228 LOAD_FAST                1 (d)
+             230 CALL                     1
+             238 POP_TOP
+
+ 995         240 LOAD_FAST                0 (self)
+             242 LOAD_ATTR               15 (NULL|self + _poll_net_alert)
+             262 LOAD_FAST                1 (d)
+             264 CALL                     1
+             272 POP_TOP
+
+ 996         274 LOAD_FAST                0 (self)
+             276 LOAD_ATTR               16 (_hand_var)
+             296 LOAD_ATTR               19 (NULL|self + set)
+             316 LOAD_FAST                1 (d)
+             318 LOAD_ATTR               20 (hand_tiles)
+             338 CALL                     1
+             346 POP_TOP
+
+ 997         348 LOAD_FAST                0 (self)
+             350 LOAD_ATTR               22 (_melds_var)
+             370 LOAD_ATTR               19 (NULL|self + set)
+             390 LOAD_FAST                1 (d)
+             392 LOAD_ATTR               24 (melds)
+             412 CALL                     1
+             420 POP_TOP
+
+ 998         422 LOAD_FAST                0 (self)
+             424 LOAD_ATTR               26 (_dingque_var)
+             444 LOAD_ATTR               19 (NULL|self + set)
+             464 LOAD_FAST                1 (d)
+             466 LOAD_ATTR               28 (dingque)
+             486 CALL                     1
+             494 POP_TOP
+
+ 999         496 LOAD_FAST                0 (self)
+             498 LOAD_ATTR               30 (_shanten_var)
+             518 LOAD_ATTR               19 (NULL|self + set)
+             538 LOAD_FAST                1 (d)
+             540 LOAD_ATTR               32 (shanten)
+             560 CALL                     1
+             568 POP_TOP
+
+1000         570 LOAD_FAST                0 (self)
+             572 LOAD_ATTR               34 (_fan_var)
+             592 LOAD_ATTR               19 (NULL|self + set)
+             612 LOAD_FAST                1 (d)
+             614 LOAD_ATTR               36 (fan_potential)
+             634 CALL                     1
+             642 POP_TOP
+
+1001         644 LOAD_FAST                0 (self)
+             646 LOAD_ATTR               38 (_waits_var)
+             666 LOAD_ATTR               19 (NULL|self + set)
+             686 LOAD_FAST                1 (d)
+             688 LOAD_ATTR               40 (waits)
+             708 CALL                     1
+             716 POP_TOP
+
+1002         718 LOAD_FAST                0 (self)
+             720 LOAD_ATTR               42 (_ukeire_var)
+             740 LOAD_ATTR               19 (NULL|self + set)
+             760 LOAD_GLOBAL             45 (NULL + str)
+             770 LOAD_FAST                1 (d)
+             772 LOAD_ATTR               46 (ukeire)
+             792 CALL                     1
+             800 CALL                     1
+             808 POP_TOP
+
+1003         810 LOAD_FAST                0 (self)
+             812 LOAD_ATTR               48 (_remaining_var)
+             832 LOAD_ATTR               19 (NULL|self + set)
+             852 LOAD_GLOBAL             45 (NULL + str)
+             862 LOAD_FAST                1 (d)
+             864 LOAD_ATTR               50 (remaining)
+             884 CALL                     1
+             892 CALL                     1
+             900 POP_TOP
+
+1004         902 LOAD_FAST                0 (self)
+             904 LOAD_ATTR               52 (_action_var)
+             924 LOAD_ATTR               19 (NULL|self + set)
+             944 LOAD_FAST                1 (d)
+             946 LOAD_ATTR               54 (action_text)
+             966 CALL                     1
+             974 POP_TOP
+
+1005         976 LOAD_FAST                0 (self)
+             978 LOAD_ATTR               56 (_mabao_text_var)
+             998 LOAD_ATTR               19 (NULL|self + set)
+            1018 LOAD_FAST                1 (d)
+            1020 LOAD_ATTR               58 (mabao_text)
+            1040 CALL                     1
+            1048 POP_TOP
+
+1006        1050 LOAD_FAST                0 (self)
+            1052 LOAD_ATTR               60 (_defense_text_var)
+            1072 LOAD_ATTR               19 (NULL|self + set)
+            1092 LOAD_FAST                1 (d)
+            1094 LOAD_ATTR               62 (defense_text)
+            1114 CALL                     1
+            1122 POP_TOP
+
+1007        1124 LOAD_FAST                0 (self)
+            1126 LOAD_ATTR               64 (_won_var)
+            1146 LOAD_ATTR               19 (NULL|self + set)
+            1166 LOAD_FAST                1 (d)
+            1168 LOAD_ATTR               66 (won_info)
+            1188 CALL                     1
+            1196 POP_TOP
+
+1008        1198 LOAD_CONST               1 (0)
+            1200 LOAD_CONST               2 (('RULE_META',))
+            1202 IMPORT_NAME             34 (core.ruleset_options)
+            1204 IMPORT_FROM             35 (RULE_META)
+            1206 STORE_FAST               2 (_ro_meta)
+            1208 POP_TOP
+
+1009        1210 LOAD_GLOBAL             73 (NULL + getattr)
+            1220 LOAD_FAST                0 (self)
+            1222 LOAD_ATTR                0 (ctrl)
+            1242 LOAD_CONST               3 ('active_ruleset')
+            1244 LOAD_FAST                0 (self)
+            1246 LOAD_ATTR                0 (ctrl)
+            1266 LOAD_ATTR               74 (ruleset)
+            1286 CALL                     3
+            1294 STORE_FAST               3 (active)
+
+1010        1296 LOAD_FAST                0 (self)
+            1298 LOAD_ATTR                0 (ctrl)
+            1318 LOAD_ATTR               74 (ruleset)
+            1338 STORE_FAST               4 (selected)
+
+1011        1340 LOAD_FAST                2 (_ro_meta)
+            1342 LOAD_ATTR               77 (NULL|self + get)
+
+1012        1362 LOAD_FAST                3 (active)
+            1364 BUILD_MAP                0
+
+1011        1366 CALL                     2
+
+1012        1374 LOAD_ATTR               77 (NULL|self + get)
+            1394 LOAD_CONST               4 ('name')
+            1396 LOAD_FAST                3 (active)
+            1398 CALL                     2
+
+1011        1406 STORE_FAST               5 (active_name)
+
+1013        1408 LOAD_FAST                4 (selected)
+            1410 LOAD_FAST                3 (active)
+            1412 COMPARE_OP              55 (!=)
+            1416 POP_JUMP_IF_FALSE       68 (to 1554)
+
+1014        1418 LOAD_FAST                2 (_ro_meta)
+            1420 LOAD_ATTR               77 (NULL|self + get)
+
+1015        1440 LOAD_FAST                4 (selected)
+            1442 BUILD_MAP                0
+
+1014        1444 CALL                     2
+
+1015        1452 LOAD_ATTR               77 (NULL|self + get)
+            1472 LOAD_CONST               4 ('name')
+            1474 LOAD_FAST                4 (selected)
+            1476 CALL                     2
+
+1014        1484 STORE_FAST               6 (selected_name)
+
+1016        1486 LOAD_FAST                0 (self)
+            1488 LOAD_ATTR               78 (_ruleset_var)
+            1508 LOAD_ATTR               19 (NULL|self + set)
+
+1017        1528 LOAD_FAST                5 (active_name)
+            1530 FORMAT_VALUE             0
+            1532 LOAD_CONST               5 ('（下次启动：')
+            1534 LOAD_FAST                6 (selected_name)
+            1536 FORMAT_VALUE             0
+            1538 LOAD_CONST               6 ('）')
+            1540 BUILD_STRING             4
+
+1016        1542 CALL                     1
+            1550 POP_TOP
+            1552 JUMP_FORWARD            27 (to 1608)
+
+1019     >> 1554 LOAD_FAST                0 (self)
+            1556 LOAD_ATTR               78 (_ruleset_var)
+            1576 LOAD_ATTR               19 (NULL|self + set)
+            1596 LOAD_FAST                5 (active_name)
+            1598 CALL                     1
+            1606 POP_TOP
+
+1021     >> 1608 LOAD_FAST                1 (d)
+            1610 LOAD_ATTR               80 (analysis_text)
+            1630 EXTENDED_ARG             2
+            1632 POP_JUMP_IF_FALSE      630 (to 2894)
+
+1022        1634 LOAD_FAST                1 (d)
+            1636 LOAD_ATTR               80 (analysis_text)
+            1656 LOAD_ATTR               83 (NULL|self + splitlines)
+            1676 CALL                     0
+            1684 GET_ITER
+            1686 LOAD_FAST_AND_CLEAR      7 (l)
+            1688 SWAP                     2
+            1690 BUILD_LIST               0
+            1692 SWAP                     2
+         >> 1694 FOR_ITER                12 (to 1722)
+            1698 STORE_FAST               7 (l)
+
+1023        1700 LOAD_CONST               7 ('====================')
+            1702 LOAD_FAST                7 (l)
+            1704 CONTAINS_OP              1
+            1706 POP_JUMP_IF_FALSE        6 (to 1720)
+            1708 LOAD_CONST               8 ('当前状态分析')
+            1710 LOAD_FAST                7 (l)
+            1712 CONTAINS_OP              1
+            1714 POP_JUMP_IF_FALSE        2 (to 1720)
+
+1022        1716 LOAD_FAST                7 (l)
+            1718 LIST_APPEND              2
+         >> 1720 JUMP_BACKWARD           14 (to 1694)
+         >> 1722 END_FOR
+            1724 STORE_FAST               8 (raw)
+            1726 STORE_FAST               7 (l)
+
+1024        1728 LOAD_CONST               9 (('手牌 (', '副露', '定缺', '向听数目', '可以碰的牌'))
+            1730 STORE_FAST               9 (section_skip)
+
+1025        1732 LOAD_CONST              10 (('  番数潜力', '进张数', '剩余牌', '胡牌状态', '  翻型', '缺门手牌剩余'))
+            1734 STORE_FAST              10 (line_skip)
+
+1027        1736 BUILD_LIST               0
+            1738 STORE_FAST              11 (lines)
+
+1028        1740 LOAD_CONST               1 (0)
+            1742 STORE_FAST              12 (i)
+
+1029     >> 1744 LOAD_FAST               12 (i)
+            1746 LOAD_GLOBAL             85 (NULL + len)
+            1756 LOAD_FAST                8 (raw)
+            1758 CALL                     1
+            1766 COMPARE_OP               2 (<)
+            1770 POP_JUMP_IF_FALSE      168 (to 2108)
+
+1030     >> 1772 LOAD_FAST                8 (raw)
+            1774 LOAD_FAST               12 (i)
+            1776 BINARY_SUBSCR
+            1780 STORE_DEREF              7 (l)
+
+1031        1782 LOAD_GLOBAL             87 (NULL + any)
+            1792 LOAD_CLOSURE             7 (l)
+            1794 BUILD_TUPLE              1
+            1796 LOAD_CONST              11 (<code object <genexpr> at 0x000001696C680730, file "ui\control_panel.py", line 1031>)
+            1798 MAKE_FUNCTION            8 (closure)
+            1800 LOAD_FAST                9 (section_skip)
+            1802 GET_ITER
+            1804 CALL                     0
+            1812 CALL                     1
+            1820 POP_JUMP_IF_FALSE       80 (to 1982)
+
+1032        1822 LOAD_FAST               12 (i)
+            1824 LOAD_CONST              12 (1)
+            1826 BINARY_OP               13 (+=)
+            1830 STORE_FAST              12 (i)
+
+1033        1832 LOAD_FAST               12 (i)
+            1834 LOAD_GLOBAL             85 (NULL + len)
+            1844 LOAD_FAST                8 (raw)
+            1846 CALL                     1
+            1854 COMPARE_OP               2 (<)
+            1858 POP_JUMP_IF_FALSE       60 (to 1980)
+            1860 LOAD_FAST                8 (raw)
+            1862 LOAD_FAST               12 (i)
+            1864 BINARY_SUBSCR
+            1868 LOAD_ATTR               89 (NULL|self + startswith)
+            1888 LOAD_CONST              13 (' ')
+            1890 CALL                     1
+            1898 POP_JUMP_IF_FALSE       40 (to 1980)
+
+1034     >> 1900 LOAD_FAST               12 (i)
+            1902 LOAD_CONST              12 (1)
+            1904 BINARY_OP               13 (+=)
+            1908 STORE_FAST              12 (i)
+
+1033        1910 LOAD_FAST               12 (i)
+            1912 LOAD_GLOBAL             85 (NULL + len)
+            1922 LOAD_FAST                8 (raw)
+            1924 CALL                     1
+            1932 COMPARE_OP               2 (<)
+            1936 POP_JUMP_IF_FALSE       21 (to 1980)
+            1938 LOAD_FAST                8 (raw)
+            1940 LOAD_FAST               12 (i)
+            1942 BINARY_SUBSCR
+            1946 LOAD_ATTR               89 (NULL|self + startswith)
+            1966 LOAD_CONST              13 (' ')
+            1968 CALL                     1
+            1976 POP_JUMP_IF_FALSE        1 (to 1980)
+            1978 JUMP_BACKWARD           40 (to 1900)
+
+1035     >> 1980 JUMP_BACKWARD          119 (to 1744)
+
+1036     >> 1982 LOAD_GLOBAL             87 (NULL + any)
+            1992 LOAD_CLOSURE             7 (l)
+            1994 BUILD_TUPLE              1
+            1996 LOAD_CONST              14 (<code object <genexpr> at 0x000001696C680B30, file "ui\control_panel.py", line 1036>)
+            1998 MAKE_FUNCTION            8 (closure)
+            2000 LOAD_FAST               10 (line_skip)
+            2002 GET_ITER
+            2004 CALL                     0
+            2012 CALL                     1
+            2020 POP_JUMP_IF_FALSE        6 (to 2034)
+
+1037        2022 LOAD_FAST               12 (i)
+            2024 LOAD_CONST              12 (1)
+            2026 BINARY_OP               13 (+=)
+            2030 STORE_FAST              12 (i)
+
+1038        2032 JUMP_BACKWARD          145 (to 1744)
+
+1039     >> 2034 LOAD_FAST               11 (lines)
+            2036 LOAD_ATTR               91 (NULL|self + append)
+            2056 LOAD_DEREF               7 (l)
+            2058 CALL                     1
+            2066 POP_TOP
+
+1040        2068 LOAD_FAST               12 (i)
+            2070 LOAD_CONST              12 (1)
+            2072 BINARY_OP               13 (+=)
+            2076 STORE_FAST              12 (i)
+
+1029        2078 LOAD_FAST               12 (i)
+            2080 LOAD_GLOBAL             85 (NULL + len)
+            2090 LOAD_FAST                8 (raw)
+            2092 CALL                     1
+            2100 COMPARE_OP               2 (<)
+            2104 POP_JUMP_IF_FALSE        1 (to 2108)
+            2106 JUMP_BACKWARD          168 (to 1772)
+
+1042     >> 2108 BUILD_LIST               0
+            2110 STORE_FAST              13 (result)
+
+1043        2112 LOAD_CONST              15 (False)
+            2114 STORE_FAST              14 (prev_empty)
+
+1044        2116 LOAD_FAST               11 (lines)
+            2118 GET_ITER
+         >> 2120 FOR_ITER                60 (to 2244)
+            2124 STORE_DEREF              7 (l)
+
+1045        2126 LOAD_DEREF               7 (l)
+            2128 LOAD_ATTR               93 (NULL|self + strip)
+            2148 CALL                     0
+            2156 POP_JUMP_IF_TRUE        23 (to 2204)
+
+1046        2158 LOAD_FAST               14 (prev_empty)
+            2160 POP_JUMP_IF_FALSE        1 (to 2164)
+            2162 JUMP_BACKWARD           22 (to 2120)
+
+1047     >> 2164 LOAD_FAST               13 (result)
+            2166 LOAD_ATTR               91 (NULL|self + append)
+            2186 LOAD_CONST              16 ('')
+            2188 CALL                     1
+            2196 POP_TOP
+
+1048        2198 LOAD_CONST              17 (True)
+            2200 STORE_FAST              14 (prev_empty)
+            2202 JUMP_BACKWARD           42 (to 2120)
+
+1050     >> 2204 LOAD_FAST               13 (result)
+            2206 LOAD_ATTR               91 (NULL|self + append)
+            2226 LOAD_DEREF               7 (l)
+            2228 CALL                     1
+            2236 POP_TOP
+
+1051        2238 LOAD_CONST              15 (False)
+            2240 STORE_FAST              14 (prev_empty)
+            2242 JUMP_BACKWARD           62 (to 2120)
+
+1044     >> 2244 END_FOR
+
+1052        2246 LOAD_CONST              18 ('\n')
+            2248 LOAD_ATTR               95 (NULL|self + join)
+            2268 LOAD_FAST               13 (result)
+            2270 CALL                     1
+            2278 LOAD_ATTR               93 (NULL|self + strip)
+            2298 CALL                     0
+            2306 STORE_FAST              15 (chunk)
+
+1053        2308 LOAD_FAST               15 (chunk)
+            2310 LOAD_FAST                0 (self)
+            2312 LOAD_ATTR               96 (_analysis_text)
+            2332 LOAD_ATTR               77 (NULL|self + get)
+            2352 LOAD_CONST              19 ('1.0')
+            2354 LOAD_GLOBAL             98 (tk)
+            2364 LOAD_ATTR              100 (END)
+            2384 CALL                     2
+            2392 LOAD_ATTR               93 (NULL|self + strip)
+            2412 CALL                     0
+            2420 COMPARE_OP              55 (!=)
+            2424 POP_JUMP_IF_FALSE      234 (to 2894)
+
+1055        2426 LOAD_FAST                0 (self)
+            2428 LOAD_ATTR               96 (_analysis_text)
+            2448 LOAD_ATTR              103 (NULL|self + yview)
+            2468 CALL                     0
+            2476 LOAD_CONST              12 (1)
+            2478 BINARY_SUBSCR
+            2482 LOAD_CONST              20 (0.99)
+            2484 COMPARE_OP              92 (>=)
+            2488 STORE_FAST              16 (at_bottom)
+
+1056        2490 LOAD_FAST                0 (self)
+            2492 LOAD_ATTR               96 (_analysis_text)
+            2512 LOAD_ATTR              105 (NULL|self + delete)
+            2532 LOAD_CONST              19 ('1.0')
+            2534 LOAD_GLOBAL             98 (tk)
+            2544 LOAD_ATTR              100 (END)
+            2564 CALL                     2
+            2572 POP_TOP
+
+1057        2574 LOAD_FAST                0 (self)
+            2576 LOAD_ATTR               96 (_analysis_text)
+            2596 LOAD_ATTR              107 (NULL|self + insert)
+            2616 LOAD_CONST              19 ('1.0')
+            2618 LOAD_FAST               15 (chunk)
+            2620 CALL                     2
+            2628 POP_TOP
+
+1059        2630 LOAD_CONST              19 ('1.0')
+            2632 STORE_FAST              17 (pos)
+
+1060        2634 NOP
+
+1061     >> 2636 LOAD_FAST                0 (self)
+            2638 LOAD_ATTR               96 (_analysis_text)
+            2658 LOAD_ATTR              109 (NULL|self + search)
+            2678 LOAD_CONST              21 ('听牌等待')
+            2680 LOAD_FAST               17 (pos)
+            2682 LOAD_GLOBAL             98 (tk)
+            2692 LOAD_ATTR              100 (END)
+            2712 CALL                     3
+            2720 STORE_FAST              17 (pos)
+
+1062        2722 LOAD_FAST               17 (pos)
+            2724 POP_JUMP_IF_TRUE         1 (to 2728)
+
+1063        2726 JUMP_FORWARD            40 (to 2808)
+
+1064     >> 2728 LOAD_FAST               17 (pos)
+            2730 LOAD_CONST              22 (' lineend')
+            2732 BINARY_OP                0 (+)
+            2736 STORE_FAST              18 (line_end)
+
+1065        2738 LOAD_FAST                0 (self)
+            2740 LOAD_ATTR               96 (_analysis_text)
+            2760 LOAD_ATTR              111 (NULL|self + tag_add)
+            2780 LOAD_CONST              23 ('wait_header')
+            2782 LOAD_FAST               17 (pos)
+            2784 LOAD_FAST               18 (line_end)
+            2786 CALL                     3
+            2794 POP_TOP
+
+1066        2796 LOAD_FAST               18 (line_end)
+            2798 LOAD_CONST              24 ('+1c')
+            2800 BINARY_OP                0 (+)
+            2804 STORE_FAST              17 (pos)
+
+1060        2806 JUMP_BACKWARD           86 (to 2636)
+
+1067     >> 2808 LOAD_FAST               16 (at_bottom)
+            2810 POP_JUMP_IF_FALSE       41 (to 2894)
+
+1068        2812 LOAD_FAST                0 (self)
+            2814 LOAD_ATTR               96 (_analysis_text)
+            2834 LOAD_ATTR              113 (NULL|self + see)
+            2854 LOAD_GLOBAL             98 (tk)
+            2864 LOAD_ATTR              100 (END)
+            2884 CALL                     1
+            2892 POP_TOP
+
+1070     >> 2894 LOAD_FAST                0 (self)
+            2896 LOAD_ATTR              114 (_auto_var)
+            2916 LOAD_ATTR               77 (NULL|self + get)
+            2936 CALL                     0
+            2944 LOAD_FAST                0 (self)
+            2946 LOAD_ATTR                0 (ctrl)
+            2966 LOAD_ATTR              116 (auto_play)
+            2986 COMPARE_OP              55 (!=)
+            2990 POP_JUMP_IF_FALSE       47 (to 3086)
+
+1071        2992 LOAD_FAST                0 (self)
+            2994 LOAD_ATTR              114 (_auto_var)
+            3014 LOAD_ATTR               19 (NULL|self + set)
+            3034 LOAD_FAST                0 (self)
+            3036 LOAD_ATTR                0 (ctrl)
+            3056 LOAD_ATTR              116 (auto_play)
+            3076 CALL                     1
+            3084 POP_TOP
+
+1074     >> 3086 LOAD_FAST                1 (d)
+            3088 LOAD_ATTR              118 (window_found)
+            3108 POP_JUMP_IF_FALSE       34 (to 3178)
+
+1075        3110 LOAD_FAST                0 (self)
+            3112 LOAD_ATTR              120 (_window_status)
+            3132 LOAD_ATTR              123 (NULL|self + config)
+            3152 LOAD_CONST              25 ('● 游戏窗口: 已连接')
+            3154 LOAD_GLOBAL            124 (_GREEN)
+            3164 KW_NAMES                26 (('text', 'fg'))
+            3166 CALL                     2
+            3174 POP_TOP
+            3176 JUMP_FORWARD            29 (to 3236)
+
+1077     >> 3178 LOAD_FAST                0 (self)
+            3180 LOAD_ATTR              120 (_window_status)
+            3200 LOAD_ATTR              123 (NULL|self + config)
+            3220 LOAD_CONST              27 ('● 游戏窗口: 未找到')
+            3222 LOAD_CONST              28 ('#ff4444')
+            3224 KW_NAMES                26 (('text', 'fg'))
+            3226 CALL                     2
+            3234 POP_TOP
+
+1080     >> 3236 LOAD_FAST                1 (d)
+            3238 LOAD_ATTR              126 (detected_room)
+            3258 POP_JUMP_IF_FALSE       80 (to 3420)
+
+1081        3260 LOAD_CONST              29 ('房间: ')
+            3262 LOAD_FAST                1 (d)
+            3264 LOAD_ATTR              126 (detected_room)
+            3284 FORMAT_VALUE             0
+            3286 BUILD_STRING             2
+            3288 STORE_FAST              19 (_rtxt)
+
+1082        3290 LOAD_FAST                1 (d)
+            3292 LOAD_ATTR              128 (room_type)
+            3312 POP_JUMP_IF_FALSE       19 (to 3352)
+
+1083        3314 LOAD_FAST               19 (_rtxt)
+            3316 LOAD_CONST              30 (' (')
+            3318 LOAD_FAST                1 (d)
+            3320 LOAD_ATTR              128 (room_type)
+            3340 FORMAT_VALUE             0
+            3342 LOAD_CONST              31 (')')
+            3344 BUILD_STRING             3
+            3346 BINARY_OP               13 (+=)
+            3350 STORE_FAST              19 (_rtxt)
+
+1084     >> 3352 LOAD_FAST                0 (self)
+            3354 LOAD_ATTR              130 (_room_status)
+            3374 LOAD_ATTR              123 (NULL|self + config)
+            3394 LOAD_FAST               19 (_rtxt)
+            3396 LOAD_GLOBAL            124 (_GREEN)
+            3406 KW_NAMES                26 (('text', 'fg'))
+            3408 CALL                     2
+            3416 POP_TOP
+            3418 JUMP_FORWARD            29 (to 3478)
+
+1086     >> 3420 LOAD_FAST                0 (self)
+            3422 LOAD_ATTR              130 (_room_status)
+            3442 LOAD_ATTR              123 (NULL|self + config)
+            3462 LOAD_CONST              32 ('房间: --')
+            3464 LOAD_CONST              33 ('#888888')
+            3466 KW_NAMES                26 (('text', 'fg'))
+            3468 CALL                     2
+            3476 POP_TOP
+
+1088     >> 3478 LOAD_FAST                1 (d)
+            3480 LOAD_ATTR              132 (license_info)
+            3500 POP_JUMP_IF_FALSE       46 (to 3594)
+
+1089        3502 LOAD_FAST                0 (self)
+            3504 LOAD_ATTR              134 (_license_status)
+            3524 LOAD_ATTR              123 (NULL|self + config)
+            3544 LOAD_CONST              34 ('License: ')
+            3546 LOAD_FAST                1 (d)
+            3548 LOAD_ATTR              132 (license_info)
+            3568 FORMAT_VALUE             0
+            3570 BUILD_STRING             2
+            3572 LOAD_GLOBAL            124 (_GREEN)
+            3582 KW_NAMES                26 (('text', 'fg'))
+            3584 CALL                     2
+            3592 POP_TOP
+
+1091     >> 3594 LOAD_FAST                1 (d)
+            3596 LOAD_ATTR              136 (device_id)
+            3616 POP_JUMP_IF_FALSE       83 (to 3784)
+
+1092        3618 LOAD_FAST                0 (self)
+            3620 LOAD_ATTR              138 (_device_id_var)
+            3640 LOAD_ATTR               19 (NULL|self + set)
+            3660 LOAD_FAST                1 (d)
+            3662 LOAD_ATTR              136 (device_id)
+            3682 CALL                     1
+            3690 POP_TOP
+
+1093        3692 LOAD_FAST                0 (self)
+            3694 LOAD_ATTR              140 (_device_label)
+            3714 LOAD_ATTR              123 (NULL|self + config)
+            3734 LOAD_CONST              35 ('DeviceID: ')
+            3736 LOAD_FAST                1 (d)
+            3738 LOAD_ATTR              136 (device_id)
+            3758 LOAD_CONST               0 (None)
+            3760 LOAD_CONST              36 (12)
+            3762 BINARY_SLICE
+            3764 FORMAT_VALUE             0
+            3766 LOAD_CONST              37 ('...')
+            3768 BUILD_STRING             3
+            3770 KW_NAMES                38 (('text',))
+            3772 CALL                     1
+            3780 POP_TOP
+            3782 JUMP_FORWARD            28 (to 3840)
+
+1095     >> 3784 LOAD_FAST                0 (self)
+            3786 LOAD_ATTR              140 (_device_label)
+            3806 LOAD_ATTR              123 (NULL|self + config)
+            3826 LOAD_CONST              16 ('')
+            3828 KW_NAMES                38 (('text',))
+            3830 CALL                     1
+            3838 POP_TOP
+
+1100     >> 3840 NOP
+
+1101        3842 LOAD_FAST                0 (self)
+            3844 LOAD_ATTR              144 (root)
+            3864 LOAD_ATTR              147 (NULL|self + after)
+            3884 LOAD_CONST              39 (200)
+            3886 LOAD_FAST                0 (self)
+            3888 LOAD_ATTR              148 (_poll_display)
+            3908 CALL                     2
+            3916 POP_TOP
+            3918 RETURN_CONST             0 (None)
+         >> 3920 SWAP                     2
+            3922 POP_TOP
+
+1022        3924 SWAP                     2
+            3926 STORE_FAST               7 (l)
+            3928 RERAISE                  0
+         >> 3930 PUSH_EXC_INFO
+
+1097        3932 LOAD_GLOBAL             98 (tk)
+            3942 LOAD_ATTR              142 (TclError)
+            3962 CHECK_EXC_MATCH
+            3964 POP_JUMP_IF_FALSE        3 (to 3972)
+            3966 POP_TOP
+
+1098        3968 POP_EXCEPT
+            3970 RETURN_CONST             0 (None)
+
+1097     >> 3972 RERAISE                  0
+         >> 3974 COPY                     3
+            3976 POP_EXCEPT
+            3978 RERAISE                  1
+         >> 3980 PUSH_EXC_INFO
+
+1102        3982 LOAD_GLOBAL             98 (tk)
+            3992 LOAD_ATTR              142 (TclError)
+            4012 CHECK_EXC_MATCH
+            4014 POP_JUMP_IF_FALSE        3 (to 4022)
+            4016 POP_TOP
+
+1103        4018 POP_EXCEPT
+            4020 RETURN_CONST             0 (None)
+
+1102     >> 4022 RERAISE                  0
+         >> 4024 COPY                     3
+            4026 POP_EXCEPT
+            4028 RERAISE                  1
+ExceptionTable:
+  52 to 1688 -> 3930 [0]
+  1690 to 1722 -> 3920 [2]
+  1724 to 1976 -> 3930 [0]
+  1980 to 2104 -> 3930 [0]
+  2108 to 2160 -> 3930 [0]
+  2164 to 3838 -> 3930 [0]
+  3842 to 3916 -> 3980 [0]
+  3920 to 3928 -> 3930 [0]
+  3930 to 3966 -> 3974 [1] lasti
+  3972 to 3972 -> 3974 [1] lasti
+  3980 to 4016 -> 4024 [1] lasti
+  4022 to 4022 -> 4024 [1] lasti
+
+Disassembly of <code object <genexpr> at 0x000001696C680730, file "ui\control_panel.py", line 1031>:
+               0 COPY_FREE_VARS           1
+
+1031           2 RETURN_GENERATOR
+               4 POP_TOP
+               6 RESUME                   0
+               8 LOAD_FAST                0 (.0)
+         >>   10 FOR_ITER                21 (to 56)
+              14 STORE_FAST               1 (p)
+              16 LOAD_DEREF               2 (l)
+              18 LOAD_ATTR                1 (NULL|self + startswith)
+              38 LOAD_FAST                1 (p)
+              40 CALL                     1
+              48 YIELD_VALUE              1
+              50 RESUME                   1
+              52 POP_TOP
+              54 JUMP_BACKWARD           23 (to 10)
+         >>   56 END_FOR
+              58 RETURN_CONST             0 (None)
+         >>   60 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+              62 RERAISE                  1
+ExceptionTable:
+  6 to 58 -> 60 [0] lasti
+
+Disassembly of <code object <genexpr> at 0x000001696C680B30, file "ui\control_panel.py", line 1036>:
+               0 COPY_FREE_VARS           1
+
+1036           2 RETURN_GENERATOR
+               4 POP_TOP
+               6 RESUME                   0
+               8 LOAD_FAST                0 (.0)
+         >>   10 FOR_ITER                21 (to 56)
+              14 STORE_FAST               1 (p)
+              16 LOAD_DEREF               2 (l)
+              18 LOAD_ATTR                1 (NULL|self + startswith)
+              38 LOAD_FAST                1 (p)
+              40 CALL                     1
+              48 YIELD_VALUE              1
+              50 RESUME                   1
+              52 POP_TOP
+              54 JUMP_BACKWARD           23 (to 10)
+         >>   56 END_FOR
+              58 RETURN_CONST             0 (None)
+         >>   60 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+              62 RERAISE                  1
+ExceptionTable:
+  6 to 58 -> 60 [0] lasti
+
+MODULE ui.shared_state QUALNAME DisplayState SOURCE ui\shared_state.py LINE 7
+  7           0 RESUME                   0
+              2 LOAD_NAME                0 (__name__)
+              4 STORE_NAME               1 (__module__)
+              6 LOAD_CONST               0 ('DisplayState')
+              8 STORE_NAME               2 (__qualname__)
+             10 SETUP_ANNOTATIONS
+
+  9          12 LOAD_CONST               1 ('')
+             14 STORE_NAME               3 (hand_tiles)
+             16 LOAD_NAME                4 (str)
+             18 LOAD_NAME                5 (__annotations__)
+             20 LOAD_CONST               2 ('hand_tiles')
+             22 STORE_SUBSCR
+
+ 10          26 LOAD_CONST               1 ('')
+             28 STORE_NAME               6 (melds)
+             30 LOAD_NAME                4 (str)
+             32 LOAD_NAME                5 (__annotations__)
+             34 LOAD_CONST               3 ('melds')
+             36 STORE_SUBSCR
+
+ 11          40 LOAD_CONST               1 ('')
+             42 STORE_NAME               7 (shanten)
+             44 LOAD_NAME                4 (str)
+             46 LOAD_NAME                5 (__annotations__)
+             48 LOAD_CONST               4 ('shanten')
+             50 STORE_SUBSCR
+
+ 12          54 LOAD_CONST               1 ('')
+             56 STORE_NAME               8 (fan_potential)
+             58 LOAD_NAME                4 (str)
+             60 LOAD_NAME                5 (__annotations__)
+             62 LOAD_CONST               5 ('fan_potential')
+             64 STORE_SUBSCR
+
+ 13          68 LOAD_CONST               1 ('')
+             70 STORE_NAME               9 (waits)
+             72 LOAD_NAME                4 (str)
+             74 LOAD_NAME                5 (__annotations__)
+             76 LOAD_CONST               6 ('waits')
+             78 STORE_SUBSCR
+
+ 14          82 LOAD_CONST               7 (0)
+             84 STORE_NAME              10 (ukeire)
+             86 LOAD_NAME               11 (int)
+             88 LOAD_NAME                5 (__annotations__)
+             90 LOAD_CONST               8 ('ukeire')
+             92 STORE_SUBSCR
+
+ 15          96 LOAD_CONST               1 ('')
+             98 STORE_NAME              12 (dingque)
+            100 LOAD_NAME                4 (str)
+            102 LOAD_NAME                5 (__annotations__)
+            104 LOAD_CONST               9 ('dingque')
+            106 STORE_SUBSCR
+
+ 16         110 LOAD_CONST               7 (0)
+            112 STORE_NAME              13 (remaining)
+            114 LOAD_NAME               11 (int)
+            116 LOAD_NAME                5 (__annotations__)
+            118 LOAD_CONST              10 ('remaining')
+            120 STORE_SUBSCR
+
+ 17         124 LOAD_CONST               1 ('')
+            126 STORE_NAME              14 (action_text)
+            128 LOAD_NAME                4 (str)
+            130 LOAD_NAME                5 (__annotations__)
+            132 LOAD_CONST              11 ('action_text')
+            134 STORE_SUBSCR
+
+ 18         138 LOAD_CONST               1 ('')
+            140 STORE_NAME              15 (mabao_text)
+            142 LOAD_NAME                4 (str)
+            144 LOAD_NAME                5 (__annotations__)
+            146 LOAD_CONST              12 ('mabao_text')
+            148 STORE_SUBSCR
+
+ 19         152 LOAD_CONST               1 ('')
+            154 STORE_NAME              16 (defense_text)
+            156 LOAD_NAME                4 (str)
+            158 LOAD_NAME                5 (__annotations__)
+            160 LOAD_CONST              13 ('defense_text')
+            162 STORE_SUBSCR
+
+ 20         166 LOAD_CONST               1 ('')
+            168 STORE_NAME              17 (available)
+            170 LOAD_NAME                4 (str)
+            172 LOAD_NAME                5 (__annotations__)
+            174 LOAD_CONST              14 ('available')
+            176 STORE_SUBSCR
+
+ 21         180 LOAD_CONST               1 ('')
+            182 STORE_NAME              18 (analysis_text)
+            184 LOAD_NAME                4 (str)
+            186 LOAD_NAME                5 (__annotations__)
+            188 LOAD_CONST              15 ('analysis_text')
+            190 STORE_SUBSCR
+
+ 22         194 LOAD_CONST              16 ('等待中...')
+            196 STORE_NAME              19 (status)
+            198 LOAD_NAME                4 (str)
+            200 LOAD_NAME                5 (__annotations__)
+            202 LOAD_CONST              17 ('status')
+            204 STORE_SUBSCR
+
+ 23         208 LOAD_CONST               1 ('')
+            210 STORE_NAME              20 (won_info)
+            212 LOAD_NAME                4 (str)
+            214 LOAD_NAME                5 (__annotations__)
+            216 LOAD_CONST              18 ('won_info')
+            218 STORE_SUBSCR
+
+ 24         222 LOAD_CONST              19 (False)
+            224 STORE_NAME              21 (window_found)
+            226 LOAD_NAME               22 (bool)
+            228 LOAD_NAME                5 (__annotations__)
+            230 LOAD_CONST              20 ('window_found')
+            232 STORE_SUBSCR
+
+ 25         236 LOAD_CONST               1 ('')
+            238 STORE_NAME              23 (license_info)
+            240 LOAD_NAME                4 (str)
+            242 LOAD_NAME                5 (__annotations__)
+            244 LOAD_CONST              21 ('license_info')
+            246 STORE_SUBSCR
+
+ 26         250 LOAD_CONST               1 ('')
+            252 STORE_NAME              24 (device_id)
+            254 LOAD_NAME                4 (str)
+            256 LOAD_NAME                5 (__annotations__)
+            258 LOAD_CONST              22 ('device_id')
+            260 STORE_SUBSCR
+
+ 27         264 LOAD_CONST               1 ('')
+            266 STORE_NAME              25 (room)
+            268 LOAD_NAME                4 (str)
+            270 LOAD_NAME                5 (__annotations__)
+            272 LOAD_CONST              23 ('room')
+            274 STORE_SUBSCR
+
+ 28         278 LOAD_CONST               1 ('')
+            280 STORE_NAME              26 (detected_room)
+            282 LOAD_NAME                4 (str)
+            284 LOAD_NAME                5 (__annotations__)
+            286 LOAD_CONST              24 ('detected_room')
+            288 STORE_SUBSCR
+
+ 29         292 LOAD_CONST               1 ('')
+            294 STORE_NAME              27 (room_type)
+            296 LOAD_NAME                4 (str)
+            298 LOAD_NAME                5 (__annotations__)
+            300 LOAD_CONST              25 ('room_type')
+            302 STORE_SUBSCR
+
+ 31         306 LOAD_CONST              19 (False)
+            308 STORE_NAME              28 (download_active)
+            310 LOAD_NAME               22 (bool)
+            312 LOAD_NAME                5 (__annotations__)
+            314 LOAD_CONST              26 ('download_active')
+            316 STORE_SUBSCR
+
+ 32         320 LOAD_CONST              27 (-1)
+            322 STORE_NAME              29 (download_pct)
+            324 LOAD_NAME               11 (int)
+            326 LOAD_NAME                5 (__annotations__)
+            328 LOAD_CONST              28 ('download_pct')
+            330 STORE_SUBSCR
+
+ 33         334 LOAD_CONST               1 ('')
+            336 STORE_NAME              30 (download_text)
+            338 LOAD_NAME                4 (str)
+            340 LOAD_NAME                5 (__annotations__)
+            342 LOAD_CONST              29 ('download_text')
+            344 STORE_SUBSCR
+
+ 35         348 LOAD_CONST               1 ('')
+            350 STORE_NAME              31 (wmpf_alert)
+            352 LOAD_NAME                4 (str)
+            354 LOAD_NAME                5 (__annotations__)
+            356 LOAD_CONST              30 ('wmpf_alert')
+            358 STORE_SUBSCR
+
+ 38         362 LOAD_CONST               1 ('')
+            364 STORE_NAME              32 (hand_alert)
+            366 LOAD_NAME                4 (str)
+            368 LOAD_NAME                5 (__annotations__)
+            370 LOAD_CONST              31 ('hand_alert')
+            372 STORE_SUBSCR
+
+ 42         376 LOAD_CONST               1 ('')
+            378 STORE_NAME              33 (ruleset_alert)
+            380 LOAD_NAME                4 (str)
+            382 LOAD_NAME                5 (__annotations__)
+            384 LOAD_CONST              32 ('ruleset_alert')
+            386 STORE_SUBSCR
+
+ 45         390 LOAD_CONST               1 ('')
+            392 STORE_NAME              34 (net_alert)
+            394 LOAD_NAME                4 (str)
+            396 LOAD_NAME                5 (__annotations__)
+            398 LOAD_CONST              33 ('net_alert')
+            400 STORE_SUBSCR
+            404 RETURN_CONST            34 (None)
+
+MODULE ui.shared_state QUALNAME UIControl.__init__ SOURCE ui\shared_state.py LINE 49
+ 49           0 RESUME                   0
+
+ 50           2 LOAD_GLOBAL              1 (NULL + threading)
+             12 LOAD_ATTR                2 (Lock)
+             32 CALL                     0
+             40 LOAD_FAST                0 (self)
+             42 STORE_ATTR               2 (_lock)
+
+ 53          52 LOAD_CONST               1 (False)
+             54 LOAD_FAST                0 (self)
+             56 STORE_ATTR               3 (auto_play)
+
+ 56          66 LOAD_CONST               1 (False)
+             68 LOAD_FAST                0 (self)
+             70 STORE_ATTR               4 (use_rl)
+
+ 59          80 LOAD_CONST               1 (False)
+             82 LOAD_FAST                0 (self)
+             84 STORE_ATTR               5 (use_mabao)
+
+ 62          94 LOAD_CONST               2 (True)
+             96 LOAD_FAST                0 (self)
+             98 STORE_ATTR               6 (disable_risk_penalty)
+
+ 66         108 LOAD_CONST               1 (False)
+            110 LOAD_FAST                0 (self)
+            112 STORE_ATTR               7 (coop_huanpai)
+
+ 68         122 LOAD_CONST               3 (2)
+            124 LOAD_FAST                0 (self)
+            126 STORE_ATTR               8 (shanten_tolerance)
+
+ 70         136 LOAD_CONST               4 (0.5)
+            138 LOAD_FAST                0 (self)
+            140 STORE_ATTR               9 (fan_trade_step_penalty)
+
+ 71         150 LOAD_CONST               5 (8)
+            152 LOAD_FAST                0 (self)
+            154 STORE_ATTR              10 (fan_trade_min_draws)
+
+ 73         164 LOAD_CONST               6 ('sichuan')
+            166 LOAD_FAST                0 (self)
+            168 STORE_ATTR              11 (ruleset)
+
+ 76         178 LOAD_CONST               6 ('sichuan')
+            180 LOAD_FAST                0 (self)
+            182 STORE_ATTR              12 (active_ruleset)
+
+ 77         192 LOAD_CONST               0 (None)
+            194 LOAD_FAST                0 (self)
+            196 STORE_ATTR              13 (_pending_action)
+
+ 78         206 LOAD_GLOBAL              1 (NULL + threading)
+            216 LOAD_ATTR               28 (Event)
+            236 CALL                     0
+            244 LOAD_FAST                0 (self)
+            246 STORE_ATTR              15 (_action_approved)
+
+ 79         256 LOAD_GLOBAL             33 (NULL + DisplayState)
+            266 CALL                     0
+            274 LOAD_FAST                0 (self)
+            276 STORE_ATTR              17 (_display)
+
+ 80         286 LOAD_CONST               2 (True)
+            288 LOAD_FAST                0 (self)
+            290 STORE_ATTR              18 (_running)
+
+ 81         300 LOAD_CONST               0 (None)
+            302 LOAD_FAST                0 (self)
+            304 STORE_ATTR              19 (hand_client)
+
+ 83         314 LOAD_CONST               0 (None)
+            316 LOAD_FAST                0 (self)
+            318 STORE_ATTR              20 (on_report_problem)
+            328 RETURN_CONST             0 (None)
+
+MODULE ui.shared_state QUALNAME UIControl.update_display SOURCE ui\shared_state.py LINE 97
+ 97           0 RESUME                   0
+
+ 98           2 LOAD_FAST                0 (self)
+              4 LOAD_ATTR                0 (_lock)
+             24 BEFORE_WITH
+             26 POP_TOP
+
+ 99          28 LOAD_FAST                1 (kwargs)
+             30 LOAD_ATTR                3 (NULL|self + items)
+             50 CALL                     0
+             58 GET_ITER
+        >>   60 FOR_ITER                51 (to 166)
+             64 UNPACK_SEQUENCE          2
+             68 STORE_FAST               2 (k)
+             70 STORE_FAST               3 (v)
+
+100          72 LOAD_GLOBAL              5 (NULL + hasattr)
+             82 LOAD_FAST                0 (self)
+             84 LOAD_ATTR                6 (_display)
+            104 LOAD_FAST                2 (k)
+            106 CALL                     2
+            114 POP_JUMP_IF_TRUE         1 (to 118)
+            116 JUMP_BACKWARD           29 (to 60)
+
+101     >>  118 LOAD_GLOBAL              9 (NULL + setattr)
+            128 LOAD_FAST                0 (self)
+            130 LOAD_ATTR                6 (_display)
+            150 LOAD_FAST                2 (k)
+            152 LOAD_FAST                3 (v)
+            154 CALL                     3
+            162 POP_TOP
+            164 JUMP_BACKWARD           53 (to 60)
+
+ 99     >>  166 END_FOR
+            168 NOP
+
+ 98         170 LOAD_CONST               0 (None)
+            172 LOAD_CONST               0 (None)
+            174 LOAD_CONST               0 (None)
+            176 CALL                     2
+            184 POP_TOP
+            186 RETURN_CONST             0 (None)
+        >>  188 PUSH_EXC_INFO
+            190 WITH_EXCEPT_START
+            192 POP_JUMP_IF_TRUE         1 (to 196)
+            194 RERAISE                  2
+        >>  196 POP_TOP
+            198 POP_EXCEPT
+            200 POP_TOP
+            202 POP_TOP
+            204 RETURN_CONST             0 (None)
+        >>  206 COPY                     3
+            208 POP_EXCEPT
+            210 RERAISE                  1
+ExceptionTable:
+  26 to 114 -> 188 [1] lasti
+  118 to 166 -> 188 [1] lasti
+  188 to 196 -> 206 [3] lasti
+
+MODULE ui.shared_state QUALNAME UIControl.set_pending SOURCE ui\shared_state.py LINE 103
+103           0 RESUME                   0
+
+104           2 LOAD_FAST                0 (self)
+              4 LOAD_ATTR                0 (_lock)
+             24 BEFORE_WITH
+             26 POP_TOP
+
+105          28 LOAD_FAST                1 (action)
+             30 LOAD_FAST                0 (self)
+             32 STORE_ATTR               1 (_pending_action)
+
+106          42 LOAD_FAST                2 (text)
+             44 LOAD_FAST                0 (self)
+             46 LOAD_ATTR                4 (_display)
+             66 STORE_ATTR               3 (action_text)
+
+104          76 LOAD_CONST               0 (None)
+             78 LOAD_CONST               0 (None)
+             80 LOAD_CONST               0 (None)
+             82 CALL                     2
+             90 POP_TOP
+
+107     >>   92 LOAD_FAST                0 (self)
+             94 LOAD_ATTR                8 (_action_approved)
+            114 LOAD_ATTR               11 (NULL|self + clear)
+            134 CALL                     0
+            142 POP_TOP
+            144 RETURN_CONST             0 (None)
+
+104     >>  146 PUSH_EXC_INFO
+            148 WITH_EXCEPT_START
+            150 POP_JUMP_IF_TRUE         1 (to 154)
+            152 RERAISE                  2
+        >>  154 POP_TOP
+            156 POP_EXCEPT
+            158 POP_TOP
+            160 POP_TOP
+            162 JUMP_BACKWARD           36 (to 92)
+        >>  164 COPY                     3
+            166 POP_EXCEPT
+            168 RERAISE                  1
+ExceptionTable:
+  26 to 74 -> 146 [1] lasti
+  146 to 154 -> 164 [3] lasti
+
+MODULE comms.remote_decider QUALNAME RemoteStateDecider._remote_decide SOURCE comms\remote_decider.py LINE 542
+542           0 RESUME                   0
+
+543           2 LOAD_GLOBAL              1 (NULL + set)
+             12 LOAD_FAST                2 (available)
+             14 COPY                     1
+             16 POP_JUMP_IF_TRUE         2 (to 22)
+             18 POP_TOP
+             20 BUILD_LIST               0
+        >>   22 CALL                     1
+             30 STORE_FAST               3 (_avail)
+
+545          32 LOAD_CONST               1 ('huanpai')
+             34 LOAD_FAST                3 (_avail)
+             36 CONTAINS_OP              0
+             38 COPY                     1
+             40 POP_JUMP_IF_FALSE       22 (to 86)
+             42 POP_TOP
+             44 LOAD_GLOBAL              3 (NULL + bool)
+             54 LOAD_GLOBAL              5 (NULL + getattr)
+             64 LOAD_FAST                0 (self)
+             66 LOAD_CONST               2 ('coop_huanpai')
+             68 LOAD_CONST               3 (False)
+             70 CALL                     3
+             78 CALL                     1
+        >>   86 STORE_FAST               4 (_is_hp_coop)
+
+548          88 LOAD_FAST                4 (_is_hp_coop)
+             90 POP_JUMP_IF_FALSE       92 (to 276)
+             92 LOAD_GLOBAL              5 (NULL + getattr)
+            102 LOAD_FAST                0 (self)
+            104 LOAD_CONST               4 ('_coop_hp_logged')
+            106 LOAD_CONST               3 (False)
+            108 CALL                     3
+            116 POP_JUMP_IF_TRUE        79 (to 276)
+
+549         118 LOAD_CONST               5 (True)
+            120 LOAD_FAST                0 (self)
+            122 STORE_ATTR               3 (_coop_hp_logged)
+
+550         132 LOAD_GLOBAL              5 (NULL + getattr)
+            142 LOAD_FAST                1 (state)
+            144 LOAD_CONST               6 ('seat_array')
+            146 LOAD_CONST               0 (None)
+            148 CALL                     3
+            156 STORE_FAST               5 (_sa)
+
+551         158 LOAD_GLOBAL              5 (NULL + getattr)
+            168 LOAD_FAST                1 (state)
+            170 LOAD_CONST               7 ('seat_array_uid')
+            172 LOAD_CONST               0 (None)
+            174 CALL                     3
+            182 STORE_FAST               6 (_sau)
+
+552         184 LOAD_GLOBAL              9 (NULL + logger)
+            194 LOAD_ATTR               10 (info)
+
+553         214 LOAD_CONST               8 ('[RemoteDecideState] 换三张阶段: coop_huanpai=True 随请求上送, my_index=')
+
+554         216 LOAD_GLOBAL              5 (NULL + getattr)
+            226 LOAD_FAST                1 (state)
+            228 LOAD_CONST               9 ('my_index')
+            230 LOAD_CONST              10 (-1)
+            232 CALL                     3
+            240 FORMAT_VALUE             0
+            242 LOAD_CONST              11 (', seat_array=')
+
+555         244 LOAD_FAST                5 (_sa)
+            246 POP_JUMP_IF_FALSE        2 (to 252)
+            248 LOAD_FAST                5 (_sa)
+            250 JUMP_FORWARD             1 (to 254)
+        >>  252 LOAD_CONST              12 ('空(服务端无法交叉校验定位座位)')
+        >>  254 FORMAT_VALUE             0
+            256 LOAD_CONST              13 (', seat_array_uid=')
+
+556         258 LOAD_FAST                6 (_sau)
+            260 FORMAT_VALUE             0
+            262 LOAD_CONST              14 (', 等待服务端联合穷举选牌')
+
+553         264 BUILD_STRING             7
+
+552         266 CALL                     1
+            274 POP_TOP
+
+557     >>  276 LOAD_GLOBAL             13 (NULL + json)
+            286 LOAD_ATTR               14 (dumps)
+
+558         306 LOAD_GLOBAL             17 (NULL + serialize_state)
+            316 LOAD_FAST                1 (state)
+            318 CALL                     1
+
+559         326 LOAD_GLOBAL             19 (NULL + list)
+            336 LOAD_FAST                2 (available)
+            338 COPY                     1
+            340 POP_JUMP_IF_TRUE         2 (to 346)
+            342 POP_TOP
+            344 BUILD_LIST               0
+        >>  346 CALL                     1
+
+560         354 LOAD_FAST                0 (self)
+            356 LOAD_ATTR               20 (device_id)
+
+561         376 LOAD_FAST                0 (self)
+            378 LOAD_ATTR               22 (room)
+
+562         398 LOAD_GLOBAL              3 (NULL + bool)
+            408 LOAD_GLOBAL              5 (NULL + getattr)
+            418 LOAD_FAST                0 (self)
+            420 LOAD_CONST              15 ('use_rl')
+            422 LOAD_CONST               3 (False)
+            424 CALL                     3
+            432 CALL                     1
+
+564         440 LOAD_GLOBAL              3 (NULL + bool)
+            450 LOAD_GLOBAL              5 (NULL + getattr)
+            460 LOAD_FAST                0 (self)
+            462 LOAD_CONST              16 ('use_mabao')
+            464 LOAD_CONST               3 (False)
+            466 CALL                     3
+            474 CALL                     1
+
+565         482 LOAD_GLOBAL              3 (NULL + bool)
+            492 LOAD_GLOBAL              5 (NULL + getattr)
+            502 LOAD_FAST                0 (self)
+            504 LOAD_CONST              17 ('disable_risk_penalty')
+            506 LOAD_CONST               3 (False)
+            508 CALL                     3
+            516 CALL                     1
+
+566         524 LOAD_GLOBAL              5 (NULL + getattr)
+            534 LOAD_FAST                0 (self)
+            536 LOAD_CONST              18 ('ruleset')
+            538 LOAD_CONST              19 ('')
+            540 CALL                     3
+
+567         548 LOAD_FAST                0 (self)
+            550 LOAD_ATTR               25 (NULL|self + _rule_overrides)
+            570 CALL                     0
+
+569         578 LOAD_GLOBAL              3 (NULL + bool)
+            588 LOAD_GLOBAL              5 (NULL + getattr)
+            598 LOAD_FAST                0 (self)
+            600 LOAD_CONST              20 ('cooperative')
+            602 LOAD_CONST               3 (False)
+            604 CALL                     3
+            612 CALL                     1
+
+571         620 LOAD_GLOBAL              3 (NULL + bool)
+            630 LOAD_GLOBAL              5 (NULL + getattr)
+            640 LOAD_FAST                0 (self)
+            642 LOAD_CONST               2 ('coop_huanpai')
+            644 LOAD_CONST               3 (False)
+            646 CALL                     3
+            654 CALL                     1
+
+557         662 LOAD_CONST              21 (('state', 'available', 'device_id', 'room', 'use_rl', 'use_mabao', 'disable_risk_penalty', 'ruleset', 'overrides', 'cooperative', 'coop_huanpai'))
+            664 BUILD_CONST_KEY_MAP     11
+            666 CALL                     1
+
+572         674 LOAD_ATTR               27 (NULL|self + encode)
+            694 LOAD_CONST              22 ('utf-8')
+            696 CALL                     1
+
+557         704 STORE_FAST               7 (payload)
+
+577         706 LOAD_FAST                4 (_is_hp_coop)
+            708 POP_JUMP_IF_TRUE         6 (to 722)
+            710 LOAD_GLOBAL             28 (_VERBOSE_IO)
+            720 POP_JUMP_IF_FALSE       71 (to 864)
+
+578     >>  722 LOAD_FAST                7 (payload)
+            724 LOAD_ATTR               31 (NULL|self + decode)
+            744 LOAD_CONST              22 ('utf-8')
+            746 LOAD_CONST              23 ('replace')
+            748 CALL                     2
+            756 STORE_FAST               8 (_req_text)
+
+579         758 LOAD_GLOBAL             28 (_VERBOSE_IO)
+            768 POP_JUMP_IF_TRUE        16 (to 802)
+            770 LOAD_GLOBAL              5 (NULL + getattr)
+            780 LOAD_FAST                0 (self)
+            782 LOAD_CONST              24 ('_last_req_io')
+            784 LOAD_CONST               0 (None)
+            786 CALL                     3
+            794 LOAD_FAST                8 (_req_text)
+            796 COMPARE_OP              55 (!=)
+            800 POP_JUMP_IF_FALSE       31 (to 864)
+
+580     >>  802 LOAD_FAST                8 (_req_text)
+            804 LOAD_FAST                0 (self)
+            806 STORE_ATTR              16 (_last_req_io)
+
+581         816 LOAD_GLOBAL              9 (NULL + logger)
+            826 LOAD_ATTR               10 (info)
+            846 LOAD_CONST              25 ('[RemoteIO:REQ] ')
+            848 LOAD_FAST                8 (_req_text)
+            850 FORMAT_VALUE             0
+            852 BUILD_STRING             2
+            854 CALL                     1
+            862 POP_TOP
+
+583     >>  864 LOAD_GLOBAL             35 (NULL + _post_json)
+            874 LOAD_FAST                0 (self)
+            876 LOAD_ATTR               36 (_pool)
+            896 LOAD_CONST              26 ('/decide_state')
+            898 LOAD_FAST                7 (payload)
+
+584         900 LOAD_FAST                0 (self)
+            902 LOAD_ATTR               38 (timeout)
+            922 LOAD_FAST                0 (self)
+            924 LOAD_ATTR               40 (token)
+            944 LOAD_FAST                0 (self)
+            946 LOAD_ATTR               42 (_refresh_token)
+
+583         966 CALL                     6
+            974 STORE_FAST               9 (data)
+
+590         976 LOAD_FAST                4 (_is_hp_coop)
+            978 POP_JUMP_IF_TRUE         6 (to 992)
+            980 LOAD_GLOBAL             28 (_VERBOSE_IO)
+            990 POP_JUMP_IF_FALSE      144 (to 1280)
+        >>  992 LOAD_GLOBAL             45 (NULL + isinstance)
+           1002 LOAD_FAST                9 (data)
+           1004 LOAD_GLOBAL             46 (dict)
+           1014 CALL                     2
+           1022 POP_JUMP_IF_FALSE      128 (to 1280)
+
+591        1024 LOAD_GLOBAL             13 (NULL + json)
+           1034 LOAD_ATTR               14 (dumps)
+           1054 LOAD_FAST                9 (data)
+           1056 LOAD_CONST               3 (False)
+           1058 LOAD_GLOBAL             48 (str)
+           1068 KW_NAMES                27 (('ensure_ascii', 'default'))
+           1070 CALL                     3
+           1078 STORE_FAST              10 (_resp_text)
+
+592        1080 LOAD_FAST                9 (data)
+           1082 LOAD_ATTR               51 (NULL|self + get)
+           1102 LOAD_CONST              28 ('action_type')
+           1104 CALL                     1
+
+593        1112 LOAD_GLOBAL             53 (NULL + tuple)
+           1122 LOAD_FAST                9 (data)
+           1124 LOAD_ATTR               51 (NULL|self + get)
+           1144 LOAD_CONST              29 ('huanpai_tiles')
+           1146 CALL                     1
+           1154 COPY                     1
+           1156 POP_JUMP_IF_TRUE         2 (to 1162)
+           1158 POP_TOP
+           1160 BUILD_LIST               0
+        >> 1162 CALL                     1
+
+592        1170 BUILD_TUPLE              2
+           1172 STORE_FAST              11 (_resp_key)
+
+594        1174 LOAD_GLOBAL             28 (_VERBOSE_IO)
+           1184 POP_JUMP_IF_TRUE        16 (to 1218)
+           1186 LOAD_GLOBAL              5 (NULL + getattr)
+           1196 LOAD_FAST                0 (self)
+           1198 LOAD_CONST              30 ('_last_resp_io')
+           1200 LOAD_CONST               0 (None)
+           1202 CALL                     3
+           1210 LOAD_FAST               11 (_resp_key)
+           1212 COMPARE_OP              55 (!=)
+           1216 POP_JUMP_IF_FALSE       31 (to 1280)
+
+595     >> 1218 LOAD_FAST               11 (_resp_key)
+           1220 LOAD_FAST                0 (self)
+           1222 STORE_ATTR              27 (_last_resp_io)
+
+596        1232 LOAD_GLOBAL              9 (NULL + logger)
+           1242 LOAD_ATTR               10 (info)
+           1262 LOAD_CONST              31 ('[RemoteIO:RESP] ')
+           1264 LOAD_FAST               10 (_resp_text)
+           1266 FORMAT_VALUE             0
+           1268 BUILD_STRING             2
+           1270 CALL                     1
+           1278 POP_TOP
+
+598     >> 1280 LOAD_FAST                9 (data)
+           1282 LOAD_ATTR               51 (NULL|self + get)
+           1302 LOAD_CONST              28 ('action_type')
+           1304 LOAD_CONST              19 ('')
+           1306 CALL                     2
+           1314 STORE_FAST              12 (atype)
+
+599        1316 LOAD_FAST               12 (atype)
+           1318 POP_JUMP_IF_TRUE         1 (to 1322)
+
+600        1320 RETURN_CONST             0 (None)
+
+601     >> 1322 LOAD_GLOBAL             57 (NULL + Action)
+           1332 LOAD_FAST               12 (atype)
+           1334 LOAD_GLOBAL             59 (NULL + _parse_tile)
+           1344 LOAD_FAST                9 (data)
+           1346 LOAD_ATTR               51 (NULL|self + get)
+           1366 LOAD_CONST              32 ('tile_label')
+           1368 CALL                     1
+           1376 CALL                     1
+           1384 KW_NAMES                33 (('type', 'tile'))
+           1386 CALL                     2
+           1394 STORE_FAST              13 (action)
+
+604        1396 LOAD_FAST                9 (data)
+           1398 LOAD_ATTR               51 (NULL|self + get)
+           1418 LOAD_CONST              34 ('decider')
+           1420 CALL                     1
+           1428 STORE_FAST              14 (_decider)
+
+605        1430 LOAD_FAST               14 (_decider)
+           1432 POP_JUMP_IF_FALSE       15 (to 1464)
+
+606        1434 LOAD_FAST               14 (_decider)
+           1436 LOAD_FAST               13 (action)
+           1438 LOAD_ATTR               60 (extra)
+           1458 LOAD_CONST              34 ('decider')
+           1460 STORE_SUBSCR
+
+610     >> 1464 LOAD_FAST                9 (data)
+           1466 LOAD_ATTR               51 (NULL|self + get)
+           1486 LOAD_CONST              29 ('huanpai_tiles')
+           1488 CALL                     1
+           1496 STORE_FAST              15 (hts)
+
+611        1498 LOAD_GLOBAL             45 (NULL + isinstance)
+           1508 LOAD_FAST               15 (hts)
+           1510 LOAD_GLOBAL             18 (list)
+           1520 CALL                     2
+           1528 POP_JUMP_IF_FALSE       65 (to 1660)
+           1530 LOAD_FAST               15 (hts)
+           1532 POP_JUMP_IF_FALSE       63 (to 1660)
+
+612        1534 LOAD_CONST              35 (<code object <genexpr> at 0x000001696C683B30, file "comms\remote_decider.py", line 612>)
+           1536 MAKE_FUNCTION            0
+           1538 LOAD_FAST               15 (hts)
+           1540 GET_ITER
+           1542 CALL                     0
+           1550 GET_ITER
+           1552 LOAD_FAST_AND_CLEAR     16 (t)
+           1554 SWAP                     2
+           1556 BUILD_LIST               0
+           1558 SWAP                     2
+        >> 1560 FOR_ITER                 6 (to 1576)
+           1564 STORE_FAST              16 (t)
+
+613        1566 LOAD_FAST               16 (t)
+           1568 POP_JUMP_IF_NONE         2 (to 1574)
+
+612        1570 LOAD_FAST               16 (t)
+           1572 LIST_APPEND              2
+        >> 1574 JUMP_BACKWARD            8 (to 1560)
+        >> 1576 END_FOR
+           1578 STORE_FAST              17 (tiles)
+           1580 STORE_FAST              16 (t)
+
+614        1582 LOAD_GLOBAL             63 (NULL + len)
+           1592 LOAD_FAST               17 (tiles)
+           1594 CALL                     1
+           1602 LOAD_GLOBAL             63 (NULL + len)
+           1612 LOAD_FAST               15 (hts)
+           1614 CALL                     1
+           1622 COMPARE_OP              40 (==)
+           1626 POP_JUMP_IF_FALSE       91 (to 1810)
+
+615        1628 LOAD_FAST               17 (tiles)
+           1630 LOAD_FAST               13 (action)
+           1632 LOAD_ATTR               60 (extra)
+           1652 LOAD_CONST              29 ('huanpai_tiles')
+           1654 STORE_SUBSCR
+           1658 JUMP_FORWARD            75 (to 1810)
+
+616     >> 1660 LOAD_FAST               13 (action)
+           1662 LOAD_ATTR               64 (type)
+           1682 LOAD_CONST               1 ('huanpai')
+           1684 COMPARE_OP              40 (==)
+           1688 POP_JUMP_IF_FALSE       60 (to 1810)
+
+617        1690 LOAD_GLOBAL              3 (NULL + bool)
+           1700 LOAD_GLOBAL              5 (NULL + getattr)
+           1710 LOAD_FAST                0 (self)
+           1712 LOAD_CONST               2 ('coop_huanpai')
+           1714 LOAD_CONST               3 (False)
+           1716 CALL                     3
+           1724 CALL                     1
+           1732 POP_JUMP_IF_FALSE       38 (to 1810)
+
+618        1734 LOAD_CONST               1 ('huanpai')
+           1736 LOAD_GLOBAL              1 (NULL + set)
+           1746 LOAD_FAST                2 (available)
+           1748 COPY                     1
+           1750 POP_JUMP_IF_TRUE         2 (to 1756)
+           1752 POP_TOP
+           1754 BUILD_LIST               0
+        >> 1756 CALL                     1
+           1764 CONTAINS_OP              0
+           1766 POP_JUMP_IF_FALSE       21 (to 1810)
+
+622        1768 LOAD_GLOBAL              9 (NULL + logger)
+           1778 LOAD_ATTR               10 (info)
+
+623        1798 LOAD_CONST              36 ('[RemoteDecideState] coop_huanpai=True 但响应未带 huanpai_tiles(服务端未出方案, 原因见服务端 [Huanpai] 日志), 回退本地选牌')
+
+622        1800 CALL                     1
+           1808 POP_TOP
+
+628     >> 1810 LOAD_FAST                9 (data)
+           1812 LOAD_ATTR               51 (NULL|self + get)
+           1832 LOAD_CONST              37 ('analysis')
+           1834 CALL                     1
+           1842 STORE_FAST              18 (analysis)
+
+629        1844 LOAD_GLOBAL             45 (NULL + isinstance)
+           1854 LOAD_FAST               18 (analysis)
+           1856 LOAD_GLOBAL             46 (dict)
+           1866 CALL                     2
+           1874 POP_JUMP_IF_FALSE       55 (to 1986)
+
+632        1876 LOAD_FAST               18 (analysis)
+           1878 LOAD_ATTR               51 (NULL|self + get)
+           1898 LOAD_CONST              38 ('model_version')
+           1900 CALL                     1
+           1908 STORE_FAST              19 (mv)
+
+633        1910 LOAD_GLOBAL             45 (NULL + isinstance)
+           1920 LOAD_FAST               19 (mv)
+           1922 LOAD_GLOBAL             48 (str)
+           1932 CALL                     2
+           1940 POP_JUMP_IF_FALSE        9 (to 1960)
+           1942 LOAD_FAST               19 (mv)
+           1944 POP_JUMP_IF_FALSE        7 (to 1960)
+
+634        1946 LOAD_FAST               19 (mv)
+           1948 LOAD_FAST                0 (self)
+           1950 STORE_ATTR              33 (model_version)
+
+635     >> 1960 NOP
+
+636        1962 LOAD_GLOBAL             69 (NULL + _apply_analysis)
+           1972 LOAD_FAST                1 (state)
+           1974 LOAD_FAST               18 (analysis)
+           1976 CALL                     2
+           1984 POP_TOP
+
+640     >> 1986 LOAD_GLOBAL              9 (NULL + logger)
+           1996 LOAD_ATTR               10 (info)
+           2016 LOAD_CONST              40 ('[RemoteDecideState] 服务端决策: ')
+           2018 LOAD_FAST               13 (action)
+           2020 FORMAT_VALUE             0
+           2022 BUILD_STRING             2
+           2024 CALL                     1
+           2032 POP_TOP
+
+641        2034 LOAD_FAST               13 (action)
+           2036 RETURN_VALUE
+        >> 2038 SWAP                     2
+           2040 POP_TOP
+
+612        2042 SWAP                     2
+           2044 STORE_FAST              16 (t)
+           2046 RERAISE                  0
+        >> 2048 PUSH_EXC_INFO
+
+637        2050 LOAD_GLOBAL             70 (Exception)
+           2060 CHECK_EXC_MATCH
+           2062 POP_JUMP_IF_FALSE       34 (to 2132)
+           2064 STORE_FAST              20 (e)
+
+638        2066 LOAD_GLOBAL              9 (NULL + logger)
+           2076 LOAD_ATTR               72 (warning)
+           2096 LOAD_CONST              39 ('[RemoteDecideState] 分析数据回写失败: ')
+           2098 LOAD_FAST               20 (e)
+           2100 FORMAT_VALUE             0
+           2102 BUILD_STRING             2
+           2104 CALL                     1
+           2112 POP_TOP
+           2114 POP_EXCEPT
+           2116 LOAD_CONST               0 (None)
+           2118 STORE_FAST              20 (e)
+           2120 DELETE_FAST             20 (e)
+           2122 JUMP_BACKWARD           69 (to 1986)
+        >> 2124 LOAD_CONST               0 (None)
+           2126 STORE_FAST              20 (e)
+           2128 DELETE_FAST             20 (e)
+           2130 RERAISE                  1
+
+637     >> 2132 RERAISE                  0
+        >> 2134 COPY                     3
+           2136 POP_EXCEPT
+           2138 RERAISE                  1
+ExceptionTable:
+  1556 to 1576 -> 2038 [2]
+  1962 to 1984 -> 2048 [0]
+  2048 to 2064 -> 2134 [1] lasti
+  2066 to 2112 -> 2124 [1] lasti
+  2124 to 2132 -> 2134 [1] lasti
+
+Disassembly of <code object <genexpr> at 0x000001696C683B30, file "comms\remote_decider.py", line 612>:
+612           0 RETURN_GENERATOR
+              2 POP_TOP
+              4 RESUME                   0
+              6 LOAD_FAST                0 (.0)
+        >>    8 FOR_ITER                15 (to 42)
+             12 STORE_FAST               1 (s)
+             14 LOAD_GLOBAL              1 (NULL + _parse_tile)
+             24 LOAD_FAST                1 (s)
+             26 CALL                     1
+             34 YIELD_VALUE              1
+             36 RESUME                   1
+             38 POP_TOP
+             40 JUMP_BACKWARD           17 (to 8)
+        >>   42 END_FOR
+             44 RETURN_CONST             0 (None)
+        >>   46 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+             48 RERAISE                  1
+ExceptionTable:
+  4 to 44 -> 46 [0] lasti
+
+MODULE comms.remote_decider QUALNAME _apply_analysis SOURCE comms\remote_decider.py LINE 686
+              0 MAKE_CELL               13 (label_to_tile)
+
+686           2 RESUME                   0
+
+692           4 LOAD_CONST               1 (0)
+              6 LOAD_CONST               2 (('TileAnalysis',))
+              8 IMPORT_NAME              0 (core.interfaces.state_manager)
+             10 IMPORT_FROM              1 (TileAnalysis)
+             12 STORE_FAST               2 (TileAnalysis)
+             14 POP_TOP
+
+693          16 LOAD_CONST               1 (0)
+             18 LOAD_CONST               3 (('label_to_tile',))
+             20 IMPORT_NAME              2 (core.tile_dict)
+             22 IMPORT_FROM              3 (label_to_tile)
+             24 STORE_DEREF             13 (label_to_tile)
+             26 POP_TOP
+
+695          28 LOAD_CONST               4 ('shanten')
+             30 LOAD_FAST                1 (analysis)
+             32 CONTAINS_OP              0
+             34 POP_JUMP_IF_FALSE       19 (to 74)
+
+696          36 LOAD_GLOBAL              9 (NULL + int)
+             46 LOAD_FAST                1 (analysis)
+             48 LOAD_CONST               4 ('shanten')
+             50 BINARY_SUBSCR
+             54 CALL                     1
+             62 LOAD_FAST                0 (state)
+             64 STORE_ATTR               5 (shanten)
+
+697     >>   74 LOAD_FAST                1 (analysis)
+             76 LOAD_ATTR               13 (NULL|self + get)
+             96 LOAD_CONST               5 ('an_gang_candidates')
+             98 CALL                     1
+            106 STORE_FAST               3 (cands)
+
+698         108 LOAD_GLOBAL             15 (NULL + isinstance)
+            118 LOAD_FAST                3 (cands)
+            120 LOAD_GLOBAL             16 (list)
+            130 CALL                     2
+            138 POP_JUMP_IF_FALSE       33 (to 206)
+
+700         140 LOAD_CLOSURE            13 (label_to_tile)
+            142 BUILD_TUPLE              1
+            144 LOAD_CONST               6 (<code object <genexpr> at 0x000001696C784030, file "comms\remote_decider.py", line 700>)
+            146 MAKE_FUNCTION            8 (closure)
+            148 LOAD_FAST                3 (cands)
+            150 GET_ITER
+            152 CALL                     0
+            160 GET_ITER
+
+699         162 LOAD_FAST_AND_CLEAR      4 (t)
+            164 SWAP                     2
+            166 BUILD_LIST               0
+            168 SWAP                     2
+
+700     >>  170 FOR_ITER                 7 (to 188)
+            174 STORE_FAST               4 (t)
+            176 LOAD_FAST                4 (t)
+            178 POP_JUMP_IF_NOT_NONE     1 (to 182)
+            180 JUMP_BACKWARD            6 (to 170)
+        >>  182 LOAD_FAST                4 (t)
+            184 LIST_APPEND              2
+            186 JUMP_BACKWARD            9 (to 170)
+        >>  188 END_FOR
+
+699         190 SWAP                     2
+            192 STORE_FAST               4 (t)
+            194 LOAD_FAST                0 (state)
+            196 STORE_ATTR               9 (an_gang_candidates)
+
+701     >>  206 LOAD_FAST                1 (analysis)
+            208 LOAD_ATTR               13 (NULL|self + get)
+            228 LOAD_CONST               8 ('waits')
+            230 CALL                     1
+            238 STORE_FAST               5 (waits)
+
+702         240 LOAD_GLOBAL             15 (NULL + isinstance)
+            250 LOAD_FAST                5 (waits)
+            252 LOAD_GLOBAL             20 (dict)
+            262 CALL                     2
+            270 POP_JUMP_IF_FALSE       59 (to 390)
+
+703         272 LOAD_FAST                5 (waits)
+            274 LOAD_ATTR               23 (NULL|self + items)
+            294 CALL                     0
+            302 GET_ITER
+            304 LOAD_FAST_AND_CLEAR      6 (k)
+            306 LOAD_FAST_AND_CLEAR      7 (v)
+            308 SWAP                     3
+            310 BUILD_MAP                0
+            312 SWAP                     2
+        >>  314 FOR_ITER                26 (to 370)
+            318 UNPACK_SEQUENCE          2
+            322 STORE_FAST               6 (k)
+            324 STORE_FAST               7 (v)
+            326 LOAD_GLOBAL             25 (NULL + str)
+            336 LOAD_FAST                6 (k)
+            338 CALL                     1
+            346 LOAD_GLOBAL              9 (NULL + int)
+            356 LOAD_FAST                7 (v)
+            358 CALL                     1
+            366 MAP_ADD                  2
+            368 JUMP_BACKWARD           28 (to 314)
+        >>  370 END_FOR
+            372 SWAP                     3
+            374 STORE_FAST               7 (v)
+            376 STORE_FAST               6 (k)
+            378 LOAD_FAST                0 (state)
+            380 STORE_ATTR              13 (waits)
+
+704     >>  390 LOAD_FAST                1 (analysis)
+            392 LOAD_ATTR               13 (NULL|self + get)
+            412 LOAD_CONST               9 ('tile_analysis')
+            414 CALL                     1
+            422 STORE_FAST               8 (ta)
+
+705         424 LOAD_GLOBAL             15 (NULL + isinstance)
+            434 LOAD_FAST                8 (ta)
+            436 LOAD_GLOBAL             20 (dict)
+            446 CALL                     2
+            454 POP_JUMP_IF_FALSE      193 (to 842)
+
+706         456 BUILD_MAP                0
+            458 STORE_FAST               9 (parsed)
+
+707         460 LOAD_FAST                8 (ta)
+            462 LOAD_ATTR               23 (NULL|self + items)
+            482 CALL                     0
+            490 GET_ITER
+        >>  492 FOR_ITER               163 (to 822)
+            496 UNPACK_SEQUENCE          2
+            500 STORE_FAST              10 (label)
+            502 STORE_FAST               7 (v)
+
+708         504 LOAD_GLOBAL             15 (NULL + isinstance)
+            514 LOAD_FAST                7 (v)
+            516 LOAD_GLOBAL             20 (dict)
+            526 CALL                     2
+            534 POP_JUMP_IF_TRUE         1 (to 538)
+            536 JUMP_BACKWARD           23 (to 492)
+
+709     >>  538 PUSH_NULL
+            540 LOAD_FAST                2 (TileAnalysis)
+
+710         542 LOAD_GLOBAL              9 (NULL + int)
+            552 LOAD_FAST                7 (v)
+            554 LOAD_ATTR               13 (NULL|self + get)
+            574 LOAD_CONST              10 ('discard_shanten')
+            576 LOAD_CONST               1 (0)
+            578 CALL                     2
+            586 CALL                     1
+
+711         594 LOAD_GLOBAL              9 (NULL + int)
+            604 LOAD_FAST                7 (v)
+            606 LOAD_ATTR               13 (NULL|self + get)
+            626 LOAD_CONST              11 ('ukeire')
+            628 LOAD_CONST               1 (0)
+            630 CALL                     2
+            638 CALL                     1
+
+712         646 LOAD_GLOBAL             29 (NULL + float)
+            656 LOAD_FAST                7 (v)
+            658 LOAD_ATTR               13 (NULL|self + get)
+            678 LOAD_CONST              12 ('deal_in_risk')
+            680 LOAD_CONST              13 (0.0)
+            682 CALL                     2
+            690 CALL                     1
+
+713         698 LOAD_GLOBAL             29 (NULL + float)
+            708 LOAD_FAST                7 (v)
+            710 LOAD_ATTR               13 (NULL|self + get)
+            730 LOAD_CONST              14 ('fan_potential')
+            732 LOAD_CONST              13 (0.0)
+            734 CALL                     2
+            742 CALL                     1
+
+714         750 LOAD_GLOBAL             25 (NULL + str)
+            760 LOAD_FAST                7 (v)
+            762 LOAD_ATTR               13 (NULL|self + get)
+            782 LOAD_CONST              15 ('fan_potential_name')
+            784 LOAD_CONST              16 ('')
+            786 CALL                     2
+            794 CALL                     1
+
+709         802 KW_NAMES                17 (('discard_shanten', 'ukeire', 'deal_in_risk', 'fan_potential', 'fan_potential_name'))
+            804 CALL                     5
+            812 LOAD_FAST                9 (parsed)
+            814 LOAD_FAST               10 (label)
+            816 STORE_SUBSCR
+            820 JUMP_BACKWARD          165 (to 492)
+
+707     >>  822 END_FOR
+
+716         824 LOAD_FAST                9 (parsed)
+            826 POP_JUMP_IF_FALSE        7 (to 842)
+
+717         828 LOAD_FAST                9 (parsed)
+            830 LOAD_FAST                0 (state)
+            832 STORE_ATTR              15 (tile_analysis)
+
+718     >>  842 LOAD_CONST              14 ('fan_potential')
+            844 LOAD_FAST                1 (analysis)
+            846 CONTAINS_OP              0
+            848 POP_JUMP_IF_FALSE       19 (to 888)
+
+719         850 LOAD_GLOBAL             29 (NULL + float)
+            860 LOAD_FAST                1 (analysis)
+            862 LOAD_CONST              14 ('fan_potential')
+            864 BINARY_SUBSCR
+            868 CALL                     1
+            876 LOAD_FAST                0 (state)
+            878 STORE_ATTR              16 (fan_potential)
+
+720     >>  888 LOAD_CONST              15 ('fan_potential_name')
+            890 LOAD_FAST                1 (analysis)
+            892 CONTAINS_OP              0
+            894 POP_JUMP_IF_FALSE       19 (to 934)
+
+721         896 LOAD_GLOBAL             25 (NULL + str)
+            906 LOAD_FAST                1 (analysis)
+            908 LOAD_CONST              15 ('fan_potential_name')
+            910 BINARY_SUBSCR
+            914 CALL                     1
+            922 LOAD_FAST                0 (state)
+            924 STORE_ATTR              17 (fan_potential_name)
+
+725     >>  934 LOAD_FAST                1 (analysis)
+            936 LOAD_ATTR               13 (NULL|self + get)
+            956 LOAD_CONST              18 ('defense_dangers')
+            958 CALL                     1
+            966 STORE_FAST              11 (dd)
+
+726         968 LOAD_GLOBAL             15 (NULL + isinstance)
+            978 LOAD_FAST               11 (dd)
+            980 LOAD_GLOBAL             20 (dict)
+            990 CALL                     2
+            998 POP_JUMP_IF_FALSE       59 (to 1118)
+
+727        1000 LOAD_FAST               11 (dd)
+           1002 LOAD_ATTR               23 (NULL|self + items)
+           1022 CALL                     0
+           1030 GET_ITER
+           1032 LOAD_FAST_AND_CLEAR      6 (k)
+           1034 LOAD_FAST_AND_CLEAR      7 (v)
+           1036 SWAP                     3
+           1038 BUILD_MAP                0
+           1040 SWAP                     2
+        >> 1042 FOR_ITER                26 (to 1098)
+           1046 UNPACK_SEQUENCE          2
+           1050 STORE_FAST               6 (k)
+           1052 STORE_FAST               7 (v)
+           1054 LOAD_GLOBAL             25 (NULL + str)
+           1064 LOAD_FAST                6 (k)
+           1066 CALL                     1
+           1074 LOAD_GLOBAL             29 (NULL + float)
+           1084 LOAD_FAST                7 (v)
+           1086 CALL                     1
+           1094 MAP_ADD                  2
+           1096 JUMP_BACKWARD           28 (to 1042)
+        >> 1098 END_FOR
+           1100 SWAP                     3
+           1102 STORE_FAST               7 (v)
+           1104 STORE_FAST               6 (k)
+           1106 LOAD_FAST                0 (state)
+           1108 STORE_ATTR              18 (_server_defense)
+
+729     >> 1118 LOAD_FAST                1 (analysis)
+           1120 LOAD_ATTR               13 (NULL|self + get)
+           1140 LOAD_CONST              19 ('ally_analysis')
+           1142 CALL                     1
+           1150 STORE_FAST              12 (aa)
+
+730        1152 LOAD_GLOBAL             15 (NULL + isinstance)
+           1162 LOAD_FAST               12 (aa)
+           1164 LOAD_GLOBAL             20 (dict)
+           1174 CALL                     2
+           1182 POP_JUMP_IF_FALSE       68 (to 1320)
+
+732        1184 LOAD_FAST               12 (aa)
+           1186 LOAD_ATTR               23 (NULL|self + items)
+           1206 CALL                     0
+           1214 GET_ITER
+
+731        1216 LOAD_FAST_AND_CLEAR      6 (k)
+           1218 LOAD_FAST_AND_CLEAR      7 (v)
+           1220 SWAP                     3
+           1222 BUILD_MAP                0
+           1224 SWAP                     2
+
+732     >> 1226 FOR_ITER                34 (to 1298)
+           1230 UNPACK_SEQUENCE          2
+           1234 STORE_FAST               6 (k)
+           1236 STORE_FAST               7 (v)
+           1238 LOAD_GLOBAL             15 (NULL + isinstance)
+           1248 LOAD_FAST                7 (v)
+           1250 LOAD_GLOBAL             20 (dict)
+           1260 CALL                     2
+           1268 POP_JUMP_IF_TRUE         1 (to 1272)
+           1270 JUMP_BACKWARD           23 (to 1226)
+        >> 1272 LOAD_GLOBAL              9 (NULL + int)
+           1282 LOAD_FAST                6 (k)
+           1284 CALL                     1
+           1292 LOAD_FAST                7 (v)
+           1294 MAP_ADD                  2
+           1296 JUMP_BACKWARD           36 (to 1226)
+        >> 1298 END_FOR
+
+731        1300 SWAP                     3
+           1302 STORE_FAST               7 (v)
+           1304 STORE_FAST               6 (k)
+           1306 LOAD_FAST                0 (state)
+           1308 STORE_ATTR              19 (ally_analysis)
+           1318 RETURN_CONST             7 (None)
+
+730     >> 1320 RETURN_CONST             7 (None)
+        >> 1322 SWAP                     2
+           1324 POP_TOP
+
+699        1326 SWAP                     2
+           1328 STORE_FAST               4 (t)
+           1330 RERAISE                  0
+        >> 1332 SWAP                     2
+           1334 POP_TOP
+
+703        1336 SWAP                     3
+           1338 STORE_FAST               7 (v)
+           1340 STORE_FAST               6 (k)
+           1342 RERAISE                  0
+        >> 1344 SWAP                     2
+           1346 POP_TOP
+
+727        1348 SWAP                     3
+           1350 STORE_FAST               7 (v)
+           1352 STORE_FAST               6 (k)
+           1354 RERAISE                  0
+        >> 1356 SWAP                     2
+           1358 POP_TOP
+
+731        1360 SWAP                     3
+           1362 STORE_FAST               7 (v)
+           1364 STORE_FAST               6 (k)
+           1366 RERAISE                  0
+ExceptionTable:
+  166 to 178 -> 1322 [2]
+  182 to 188 -> 1322 [2]
+  310 to 370 -> 1332 [3]
+  1038 to 1098 -> 1344 [3]
+  1222 to 1268 -> 1356 [3]
+  1272 to 1298 -> 1356 [3]
+
+Disassembly of <code object <genexpr> at 0x000001696C784030, file "comms\remote_decider.py", line 700>:
+              0 COPY_FREE_VARS           1
+
+700           2 RETURN_GENERATOR
+              4 POP_TOP
+              6 RESUME                   0
+              8 LOAD_FAST                0 (.0)
+        >>   10 FOR_ITER                12 (to 38)
+             14 STORE_FAST               1 (c)
+             16 PUSH_NULL
+             18 LOAD_DEREF               2 (label_to_tile)
+             20 LOAD_FAST                1 (c)
+             22 CALL                     1
+             30 YIELD_VALUE              1
+             32 RESUME                   1
+             34 POP_TOP
+             36 JUMP_BACKWARD           14 (to 10)
+        >>   38 END_FOR
+             40 RETURN_CONST             0 (None)
+        >>   42 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+             44 RERAISE                  1
+ExceptionTable:
+  6 to 40 -> 42 [0] lasti
+
+MODULE pyimod02_importers QUALNAME PyiFrozenFinder.find_spec
+262           0 RESUME                   0
+
+270           2 LOAD_GLOBAL              1 (NULL + trace)
+             12 LOAD_FAST                0 (self)
+             14 FORMAT_VALUE             0
+             16 LOAD_CONST               1 (': find_spec: called with fullname=')
+             18 LOAD_FAST                1 (fullname)
+             20 FORMAT_VALUE             2 (repr)
+             22 LOAD_CONST               2 (', target=')
+             24 LOAD_FAST                1 (fullname)
+             26 FORMAT_VALUE             2 (repr)
+             28 BUILD_STRING             5
+             30 CALL                     1
+             38 POP_TOP
+
+273          40 LOAD_FAST                0 (self)
+             42 LOAD_ATTR                3 (NULL|self + _compute_pyz_entry_name)
+             62 LOAD_FAST                1 (fullname)
+             64 CALL                     1
+             72 STORE_FAST               3 (pyz_entry_name)
+
+276          74 LOAD_FAST                0 (self)
+             76 LOAD_ATTR                4 (_pyz_archive)
+             96 LOAD_ATTR                6 (toc)
+            116 LOAD_ATTR                9 (NULL|self + get)
+            136 LOAD_FAST                3 (pyz_entry_name)
+            138 CALL                     1
+            146 STORE_FAST               4 (entry_data)
+
+277         148 LOAD_FAST                4 (entry_data)
+            150 POP_JUMP_IF_NOT_NONE   118 (to 388)
+
+280         152 LOAD_GLOBAL              1 (NULL + trace)
+            162 LOAD_FAST                0 (self)
+            164 FORMAT_VALUE             0
+            166 LOAD_CONST               4 (': find_spec: ')
+            168 LOAD_FAST                1 (fullname)
+            170 FORMAT_VALUE             2 (repr)
+            172 LOAD_CONST               5 (' not found in PYZ...')
+            174 BUILD_STRING             4
+            176 CALL                     1
+            184 POP_TOP
+
+282         186 LOAD_FAST                0 (self)
+            188 LOAD_ATTR               10 (fallback_finder)
+            208 POP_JUMP_IF_NONE        74 (to 358)
+
+283         210 LOAD_GLOBAL              1 (NULL + trace)
+            220 LOAD_FAST                0 (self)
+            222 FORMAT_VALUE             0
+            224 LOAD_CONST               6 (': find_spec: attempting resolve using fallback finder ')
+            226 LOAD_FAST                0 (self)
+            228 LOAD_ATTR               10 (fallback_finder)
+            248 FORMAT_VALUE             2 (repr)
+            250 LOAD_CONST               7 ('.')
+            252 BUILD_STRING             4
+            254 CALL                     1
+            262 POP_TOP
+
+284         264 LOAD_FAST                0 (self)
+            266 LOAD_ATTR               10 (fallback_finder)
+            286 LOAD_ATTR               13 (NULL|self + find_spec)
+            306 LOAD_FAST                1 (fullname)
+            308 LOAD_FAST                2 (target)
+            310 CALL                     2
+            318 STORE_FAST               5 (fallback_spec)
+
+285         320 LOAD_GLOBAL              1 (NULL + trace)
+            330 LOAD_FAST                0 (self)
+            332 FORMAT_VALUE             0
+            334 LOAD_CONST               8 (': find_spec: fallback finder returned spec: ')
+            336 LOAD_FAST                5 (fallback_spec)
+            338 FORMAT_VALUE             2 (repr)
+            340 LOAD_CONST               7 ('.')
+            342 BUILD_STRING             4
+            344 CALL                     1
+            352 POP_TOP
+
+286         354 LOAD_FAST                5 (fallback_spec)
+            356 RETURN_VALUE
+
+288     >>  358 LOAD_GLOBAL              1 (NULL + trace)
+            368 LOAD_FAST                0 (self)
+            370 FORMAT_VALUE             0
+            372 LOAD_CONST               9 (': find_spec: fallback finder is not available.')
+            374 BUILD_STRING             2
+            376 CALL                     1
+            384 POP_TOP
+
+290         386 RETURN_CONST             3 (None)
+
+293     >>  388 LOAD_FAST                4 (entry_data)
+            390 LOAD_CONST              10 (0)
+            392 BINARY_SUBSCR
+            396 STORE_FAST               6 (typecode)
+
+294         398 LOAD_GLOBAL              1 (NULL + trace)
+            408 LOAD_FAST                0 (self)
+            410 FORMAT_VALUE             0
+            412 LOAD_CONST              11 (': find_spec: found ')
+            414 LOAD_FAST                1 (fullname)
+            416 FORMAT_VALUE             2 (repr)
+            418 LOAD_CONST              12 (' in PYZ as ')
+            420 LOAD_FAST                3 (pyz_entry_name)
+            422 FORMAT_VALUE             2 (repr)
+            424 LOAD_CONST              13 (', typecode=')
+            426 LOAD_FAST                6 (typecode)
+            428 FORMAT_VALUE             0
+            430 BUILD_STRING             7
+            432 CALL                     1
+            440 POP_TOP
+
+296         442 LOAD_FAST                6 (typecode)
+            444 LOAD_GLOBAL             14 (pyimod01_archive)
+            454 LOAD_ATTR               16 (PYZ_ITEM_NSPKG)
+            474 COMPARE_OP              40 (==)
+            478 POP_JUMP_IF_FALSE      116 (to 712)
+
+300         480 LOAD_GLOBAL             19 (NULL + _frozen_importlib)
+            490 LOAD_ATTR               20 (ModuleSpec)
+            510 LOAD_FAST                1 (fullname)
+            512 LOAD_CONST               3 (None)
+            514 CALL                     2
+            522 STORE_FAST               7 (spec)
+
+304         524 LOAD_GLOBAL             22 (os)
+            534 LOAD_ATTR               24 (path)
+            554 LOAD_ATTR               27 (NULL|self + join)
+            574 LOAD_GLOBAL             28 (sys)
+            584 LOAD_ATTR               30 (_MEIPASS)
+            604 LOAD_FAST                3 (pyz_entry_name)
+            606 LOAD_ATTR               33 (NULL|self + replace)
+            626 LOAD_CONST               7 ('.')
+            628 LOAD_GLOBAL             22 (os)
+            638 LOAD_ATTR               24 (path)
+            658 LOAD_ATTR               34 (sep)
+            678 CALL                     2
+            686 CALL                     2
+
+301         694 BUILD_LIST               1
+            696 LOAD_FAST                7 (spec)
+            698 STORE_ATTR              18 (submodule_search_locations)
+
+306         708 LOAD_FAST                7 (spec)
+            710 RETURN_VALUE
+
+308     >>  712 LOAD_FAST                6 (typecode)
+            714 LOAD_GLOBAL             14 (pyimod01_archive)
+            724 LOAD_ATTR               38 (PYZ_ITEM_PKG)
+            744 COMPARE_OP              40 (==)
+            748 STORE_FAST               8 (is_package)
+
+311         750 LOAD_GLOBAL             41 (NULL + PyiFrozenLoader)
+
+312         760 LOAD_FAST                1 (fullname)
+
+313         762 LOAD_FAST                0 (self)
+            764 LOAD_ATTR                4 (_pyz_archive)
+
+314         784 LOAD_FAST                3 (pyz_entry_name)
+
+315         786 LOAD_FAST                8 (is_package)
+
+311         788 KW_NAMES                14 (('name', 'pyz_archive', 'pyz_entry_name', 'is_package'))
+            790 CALL                     4
+            798 STORE_FAST               9 (loader)
+
+319         800 LOAD_FAST                9 (loader)
+            802 LOAD_ATTR               24 (path)
+            822 STORE_FAST              10 (origin)
+
+322         824 LOAD_GLOBAL             19 (NULL + _frozen_importlib)
+            834 LOAD_ATTR               20 (ModuleSpec)
+
+323         854 LOAD_FAST                1 (fullname)
+
+324         856 LOAD_FAST                9 (loader)
+
+325         858 LOAD_FAST                8 (is_package)
+
+326         860 LOAD_FAST               10 (origin)
+
+322         862 KW_NAMES                15 (('is_package', 'origin'))
+            864 CALL                     4
+            872 STORE_FAST               7 (spec)
+
+333         874 LOAD_CONST              16 (True)
+            876 LOAD_FAST                7 (spec)
+            878 STORE_ATTR              21 (has_location)
+
+337         888 LOAD_FAST                8 (is_package)
+            890 POP_JUMP_IF_FALSE       37 (to 966)
+
+338         892 LOAD_GLOBAL             22 (os)
+            902 LOAD_ATTR               24 (path)
+            922 LOAD_ATTR               45 (NULL|self + dirname)
+            942 LOAD_FAST               10 (origin)
+            944 CALL                     1
+            952 BUILD_LIST               1
+            954 LOAD_FAST                7 (spec)
+            956 STORE_ATTR              18 (submodule_search_locations)
+
+340     >>  966 LOAD_FAST                7 (spec)
+            968 RETURN_VALUE
