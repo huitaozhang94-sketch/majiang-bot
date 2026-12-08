@@ -24,8 +24,22 @@ def install(*, staged=False):
 
     def core(body):
         import room_rules as rules
-        if rules.fingerprint((body.get('state') or {}).get('room_options') or {}) != RULES_SHA256:
-            return old_advice(body)
+        state = body.get('state') or {}
+        options = state.get('room_options') or {}
+        fp = rules.fingerprint(options)
+        if fp != RULES_SHA256:
+            # P1 房规兜底：指纹不匹配时，用当前房规现场打一个 fallback 绑定，
+            # 让收益模型先能跑起来，结算字段按实际房规计算，而不是一刀切退回旧模型。
+            # 仅当房规字段完全缺失（room_rules_missing）才退回旧模型，避免误导性收益估算。
+            if not options:
+                return old_advice(body)
+            response = original(body)
+            response.setdefault('analysis', {})['win_cash_status'] = dict(
+                enabled=True, reason_code='room_rules_fallback',
+                human_confirmation_required=True,
+                observed_fingerprint=fp, reference_fingerprint=RULES_SHA256,
+                message='房规指纹与参考房规不同，收益模型按当前房规兜底估算，胡牌仍由你确认。')
+            return response
         response = original(body)
         response.setdefault('analysis', {})['win_cash_status'] = dict(
             enabled=False, reason_code='native_evening_win_advice', human_confirmation_required=True,
