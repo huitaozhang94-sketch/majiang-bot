@@ -1,0 +1,161 @@
+{
+  "state": {
+    "hand": [
+      {
+        "suit": 0,
+        "rank": 1
+      },
+      {
+        "suit": 0,
+        "rank": 2
+      },
+      {
+        "suit": 0,
+        "rank": 2
+      },
+      {
+        "suit": 0,
+        "rank": 6
+      },
+      {
+        "suit": 0,
+        "rank": 9
+      },
+      {
+        "suit": 2,
+        "rank": 2
+      },
+      {
+        "suit": 2,
+        "rank": 8
+      },
+      {
+        "suit": 2,
+        "rank": 9
+      },
+      {
+        "suit": 1,
+        "rank": 1
+      },
+      {
+        "suit": 1,
+        "rank": 1
+      },
+      {
+        "suit": 1,
+        "rank": 3
+      },
+      {
+        "suit": 1,
+        "rank": 7
+      },
+      {
+        "suit": 1,
+        "rank": 7
+      },
+      {
+        "suit": 1,
+        "rank": 9
+      }
+    ],
+    "melds": [],
+    "discards": {},
+    "river": [],
+    "my_index": 1,
+    "is_my_turn": true,
+    "round_number": 5,
+    "room_number": "",
+    "turn_counts": {},
+    "remaining_tiles": 55,
+    "allies": [],
+    "allies_hands": {},
+    "swap_out_cards": [
+      {
+        "suit": 2,
+        "rank": 3
+      },
+      {
+        "suit": 2,
+        "rank": 5
+      },
+      {
+        "suit": 2,
+        "rank": 6
+      }
+    ],
+    "change_type": 1,
+    "game_over": false,
+    "dingque_suit": null,
+    "dingque_suits": {},
+    "present_seats": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "won_players": [],
+    "zimo_tiles": {},
+    "opponent_melds": {},
+    "pending_actions": [],
+    "pending_tile": null,
+    "rule_context": {
+      "opened": false,
+      "has_dou": false
+    },
+    "room_options": {
+      "byIsGps": 1,
+      "byIsYuYin": 0,
+      "byIsDaiKai": 0,
+      "byVersion": 23,
+      "byPaiShu": 13,
+      "byFengDing": 5,
+      "byDianGangHua": 1,
+      "byZiMoJiaBei": 2,
+      "byHuanSanZhang": 1,
+      "byHuJiaoZhuanYi": 1,
+      "byJiShiYu": 1,
+      "byMenQingZhongZhang": 1,
+      "byYaoJiuJiangDui": 1,
+      "byTianDiHu": 1,
+      "byLunZhuang": 0,
+      "byCaGua": 1,
+      "byKaErTiao": 0,
+      "byKaXinWu": 1,
+      "by2FenQiHu": 0,
+      "byDianPaoKePingHu": 1,
+      "byDuiDuiHu2Fan": 1,
+      "byShowLiuShui": 1,
+      "byHaiDiLao": 1,
+      "byJinGouDiao": 1,
+      "byDingQue": 1,
+      "bySiDui": 1,
+      "byLaiZiWanFa": 0,
+      "byWuLaiZiJiaFan": 0,
+      "byGuoZhuangGuoHu": 0,
+      "byChaHuaZhu": 1,
+      "byChaHuaZhuXianZhi": 0,
+      "byGuoPengGuoQuan": 1,
+      "byYiTiaoLong": 1,
+      "byBiHuAtFourCard": 0,
+      "byGuoShouJFKHu": 1,
+      "byHuJueZhangJiaFan": 1,
+      "bySiJiaoBSJiao": 0,
+      "cbOptVoice": 0,
+      "cbOfflineTime": 0,
+      "byPlayerCount": 4,
+      "byGamePlayerCount": 4,
+      "byPiaoFen": 255
+    },
+    "drawn_tile": null,
+    "seat_array": [
+      279761065,
+      929576442,
+      312236520,
+      385301330
+    ],
+    "seat_array_uid": 929576442
+  },
+  "available": [
+    "huanpai"
+  ]
+}

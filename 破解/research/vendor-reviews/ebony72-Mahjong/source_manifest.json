@@ -1,0 +1,42 @@
+[
+  {
+    "local": "license.md.txt",
+    "sha256": "20b7d2ddbd084a84030ba985d5cb7011c406e75edcd40ddc5f974a3bc46b07f3",
+    "bytes": 1055
+  },
+  {
+    "local": "strategyz0614.py.txt",
+    "sha256": "ddb00bba5dad82cfc538856d067f9027b0a4db796dde5d498c8d5c4a67be25f4",
+    "bytes": 56954
+  },
+  {
+    "local": "tree.json",
+    "sha256": "0e9bd862a27d87373ea84495223046d6e6fb663340ce848f2e69c374805c2176",
+    "bytes": 28797
+  },
+  {
+    "local": "xzplayer.py.txt",
+    "sha256": "b4fa2d725a4a259dd390889a3cf2ae7356a846705c9edfd876ed2a18dfbe231d",
+    "bytes": 13859
+  },
+  {
+    "local": "xzround.py.txt",
+    "sha256": "7521efa5bbd7c6fd7b563b4cec253dfe81c182288d40b1df3bcdd9a9aae3b942",
+    "bytes": 26776
+  },
+  {
+    "local": "utils\\xzscore.py.txt",
+    "sha256": "4a4ceabdbcbea23835e01de475e770474419813f563716038da69e1265ad81c8",
+    "bytes": 15208
+  },
+  {
+    "local": "utils\\xzutils.py.txt",
+    "sha256": "81ef9c8faed63df845cee4be71a16bbf124f6deadeffa9a18979c173a4f28968",
+    "bytes": 15567
+  },
+  {
+    "local": "webgame\\game_core.py.txt",
+    "sha256": "e749f7a8f4ef9db4a06a596757cab5f7a3549b18a25f9652bcd909d2d51b40a9",
+    "bytes": 25555
+  }
+]

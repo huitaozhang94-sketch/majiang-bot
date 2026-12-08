@@ -1,0 +1,320 @@
+[
+  {
+    "local": "LICENSE",
+    "original_path": "LICENSE",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "local": "main.py.txt",
+    "original_path": "main.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "local": "README.md",
+    "original_path": "README.md",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "local": "releases.json",
+    "original_path": "releases.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "local": "requirements.txt",
+    "original_path": "requirements.txt",
+    "bytes": 197,
+    "sha256": "82d06e2cff57e9069c2466ef9f834a51be1fb9c5c5f9186bf55c93fabfdc49fe"
+  },
+  {
+    "local": "setup.py.txt",
+    "original_path": "setup.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "local": "tree.json",
+    "original_path": "tree.json",
+    "bytes": 54172,
+    "sha256": "5dc7d3b7aff13ded9e0942938a5ddbe540a4aa9358b7dd7c106c2485ea253f01"
+  },
+  {
+    "local": "main\\match.py.txt",
+    "original_path": "main\\match.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "local": "main\\__init__.py.txt",
+    "original_path": "main\\__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "local": "test\\tmp.py.txt",
+    "original_path": "test\\tmp.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "local": "test\\yolo_demo_cpu.py.txt",
+    "original_path": "test\\yolo_demo_cpu.py",
+    "bytes": 1129,
+    "sha256": "3342e8ad9faeceaac1eb86334244c7cf966a4305d9bd06c95e00434fcbb9ff60"
+  },
+  {
+    "local": "test\\yolo_demo_gpu.py.txt",
+    "original_path": "test\\yolo_demo_gpu.py",
+    "bytes": 1059,
+    "sha256": "622969382116aeb43313437f20e21d43e9cbc34cda36725545c7b1d48d8a0867"
+  },
+  {
+    "local": "test\\__init__.py.txt",
+    "original_path": "test\\__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "local": "utils\\capture_utils.py.txt",
+    "original_path": "utils\\capture_utils.py",
+    "bytes": 728,
+    "sha256": "8e154a00b6639f9aaa36b15facb2b9b67191ce92b6b2d371a71ce9d6ab4ff50b"
+  },
+  {
+    "local": "utils\\__init__.py.txt",
+    "original_path": "utils\\__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "local": "tools\\generate_dataset\\generate_screenshot.py.txt",
+    "original_path": "tools\\generate_dataset\\generate_screenshot.py",
+    "bytes": 2766,
+    "sha256": "2ba408cda0b629bf2e254d207cc3d4535221aba158d86b73f781ee0c9883bb79"
+  },
+  {
+    "local": "tools\\generate_dataset\\__init__.py.txt",
+    "original_path": "tools\\generate_dataset\\__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "local": "tools\\labelImg\\issue_template.md",
+    "original_path": "tools\\labelImg\\issue_template.md",
+    "bytes": 145,
+    "sha256": "eb27ab50368fba958446569584710ca1425c4210906fe92e3b9f4240c0abcc9f"
+  },
+  {
+    "local": "tools\\labelImg\\labelImg.py.txt",
+    "original_path": "tools\\labelImg\\labelImg.py",
+    "bytes": 71877,
+    "sha256": "905687224eaf108706aae81c38891f3401be8e4dcbb6a8f1cfdfb92dc9cfab7f"
+  },
+  {
+    "local": "tools\\labelImg\\setup.py.txt",
+    "original_path": "tools\\labelImg\\setup.py",
+    "bytes": 3565,
+    "sha256": "f0d8a3ea6e6c37b8da9652a8111de4502ec4c85a07ab98e7dfdea3a8c1c9a7b9"
+  },
+  {
+    "local": "tools\\labelImg\\__init__.py.txt",
+    "original_path": "tools\\labelImg\\__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "local": "tools\\labelImg\\.github\\no-response.yml",
+    "original_path": "tools\\labelImg\\.github\\no-response.yml",
+    "bytes": 453,
+    "sha256": "81c1bd0065f8068c3112e728f2a7d2306541ffcb81417c9f4fc8c7a3129c9753"
+  },
+  {
+    "local": "tools\\labelImg\\build-tools\\README.md",
+    "original_path": "tools\\labelImg\\build-tools\\README.md",
+    "bytes": 454,
+    "sha256": "fd00d371b57a22cd9412c4941a18ad4a77a3977ca58e02318acd225eca7eed14"
+  },
+  {
+    "local": "tools\\labelImg\\data\\predefined_classes.txt",
+    "original_path": "tools\\labelImg\\data\\predefined_classes.txt",
+    "bytes": 145,
+    "sha256": "5d806fea876e6024401b0c93cbe2e90ce52d959ebc4371825b07542af2346447"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\canvas.py.txt",
+    "original_path": "tools\\labelImg\\libs\\canvas.py",
+    "bytes": 28570,
+    "sha256": "6a34714a6e357bde50255515a6e061948e851f27bd3511f68ed4fb83e449e972"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\colorDialog.py.txt",
+    "original_path": "tools\\labelImg\\libs\\colorDialog.py",
+    "bytes": 1295,
+    "sha256": "6356263f9c247825fa3e367b35e9a2eefdb4c2820d3371e824c9449dc57c7a7d"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\combobox.py.txt",
+    "original_path": "tools\\labelImg\\libs\\combobox.py",
+    "bytes": 967,
+    "sha256": "51920e80fe75a6db0058a673522ff38c284e437ac3be283bdbb90b07122ee8b1"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\constants.py.txt",
+    "original_path": "tools\\labelImg\\libs\\constants.py",
+    "bytes": 668,
+    "sha256": "a3d79509edec5c0d05177594b0928c2e8cae4df16eb16249d4c0b92781feac03"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\create_ml_io.py.txt",
+    "original_path": "tools\\labelImg\\libs\\create_ml_io.py",
+    "bytes": 3978,
+    "sha256": "07c5d10d14353d48dfb87d90ab0ee3caf19b3baa0207b3b2d9685caa279a0e9a"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\default_label_combobox.py.txt",
+    "original_path": "tools\\labelImg\\libs\\default_label_combobox.py",
+    "bytes": 880,
+    "sha256": "4255d664c632d281e3b2046214161bc2fd88af5d2a92e0e316ee6f3683810894"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\hashableQListWidgetItem.py.txt",
+    "original_path": "tools\\labelImg\\libs\\hashableQListWidgetItem.py",
+    "bytes": 784,
+    "sha256": "79ea6fa1d910ce6223dae9cf6b006fad1376c937d86bdc6f255f4dc60ae5b546"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\labelDialog.py.txt",
+    "original_path": "tools\\labelImg\\libs\\labelDialog.py",
+    "bytes": 3613,
+    "sha256": "54e8069dc4ace28c0a6dfccdeedab8ddc0b134418562ed07c3a5d8346cf9f8c6"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\labelFile.py.txt",
+    "original_path": "tools\\labelImg\\libs\\labelFile.py",
+    "bytes": 6267,
+    "sha256": "814bbeb09590e10ec18028e58bab78978949d1cd329f3bd5d200bd4151cdf5b8"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\lightWidget.py.txt",
+    "original_path": "tools\\labelImg\\libs\\lightWidget.py",
+    "bytes": 964,
+    "sha256": "c87ab6fac96f59c0adf3a36aed20896cae9cc9a4d0fc0adfededc554dd7da680"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\pascal_voc_io.py.txt",
+    "original_path": "tools\\labelImg\\libs\\pascal_voc_io.py",
+    "bytes": 6324,
+    "sha256": "207c28be5f29a7eafdc2213cd3f5bf09073a18649bd4c363e94e3eb2765d29f3"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\settings.py.txt",
+    "original_path": "tools\\labelImg\\libs\\settings.py",
+    "bytes": 1227,
+    "sha256": "db71bbb2bd4a6a9eda9282481c86a6396ec4ec492dddae95ebe342aa858c8da3"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\shape.py.txt",
+    "original_path": "tools\\labelImg\\libs\\shape.py",
+    "bytes": 6693,
+    "sha256": "d46c4cff4e5728e22d576f61faac3b6df79f3b329b8579a9edaf008f69d7a763"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\stringBundle.py.txt",
+    "original_path": "tools\\labelImg\\libs\\stringBundle.py",
+    "bytes": 2527,
+    "sha256": "f923c961a1ed7283db0c0d04fdc3720808dfacce0c90a56dec4507c35ee1a751"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\toolBar.py.txt",
+    "original_path": "tools\\labelImg\\libs\\toolBar.py",
+    "bytes": 1192,
+    "sha256": "36c1e10055821301fd9800671cfc9db320f8882878adaf393e826774ce1481f0"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\ustr.py.txt",
+    "original_path": "tools\\labelImg\\libs\\ustr.py",
+    "bytes": 534,
+    "sha256": "b2bfd39137d9c78509dd3bbc67b22fc311526329039b4bfbe3bee2711a09c112"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\utils.py.txt",
+    "original_path": "tools\\labelImg\\libs\\utils.py",
+    "bytes": 2897,
+    "sha256": "c006b652a7f0dc4a87cec02148b97199b8b566ae92bd193342a62bf44af1b432"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\yolo_io.py.txt",
+    "original_path": "tools\\labelImg\\libs\\yolo_io.py",
+    "bytes": 4877,
+    "sha256": "0309b82ca61666beaca78f31fa38a17860bf198f28cb5675f25e6baae9c2e6bd"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\zoomWidget.py.txt",
+    "original_path": "tools\\labelImg\\libs\\zoomWidget.py",
+    "bytes": 780,
+    "sha256": "fbf2db3219cd319a2bda678b62ae37cba6a98978bf449e3ac22bfe09cd1405f8"
+  },
+  {
+    "local": "tools\\labelImg\\libs\\__init__.py.txt",
+    "original_path": "tools\\labelImg\\libs\\__init__.py",
+    "bytes": 76,
+    "sha256": "6a8c0f701b526492447dd5cea13e17f80ae0f04dad9579be0819e38deb97923f"
+  },
+  {
+    "local": "tools\\labelImg\\requirements\\requirements-linux-python3.txt",
+    "original_path": "tools\\labelImg\\requirements\\requirements-linux-python3.txt",
+    "bytes": 26,
+    "sha256": "2cda3bdd69f54518e02d7b9a7c7233cf8c7638face0322b6d0a3b9462945cf19"
+  },
+  {
+    "local": "tools\\labelImg\\tests\\test_io.py.txt",
+    "original_path": "tools\\labelImg\\tests\\test_io.py",
+    "bytes": 4096,
+    "sha256": "d454018f9a4b7514fa20ce75a0b7e813e9b80917188e15ca9b5f300820f32bab"
+  },
+  {
+    "local": "tools\\labelImg\\tests\\test_qt.py.txt",
+    "original_path": "tools\\labelImg\\tests\\test_qt.py",
+    "bytes": 310,
+    "sha256": "c9915c57dc0de360b826a3495897f58e265c2a25b22089b6c12441f2a9ad9a16"
+  },
+  {
+    "local": "tools\\labelImg\\tests\\test_settings.py.txt",
+    "original_path": "tools\\labelImg\\tests\\test_settings.py",
+    "bytes": 782,
+    "sha256": "e3225fa26d6891a61f1d1fe603024237dfb41c6b04bbd7f356c31b222b8fde39"
+  },
+  {
+    "local": "tools\\labelImg\\tests\\test_stringBundle.py.txt",
+    "original_path": "tools\\labelImg\\tests\\test_stringBundle.py",
+    "bytes": 1053,
+    "sha256": "baefe7f2eca3df58db0e707d8d74431df93f36ed0aefb654cd2a0cc48dc30d87"
+  },
+  {
+    "local": "tools\\labelImg\\tests\\test_utils.py.txt",
+    "original_path": "tools\\labelImg\\tests\\test_utils.py",
+    "bytes": 723,
+    "sha256": "564cab81e7de665043c177a9535d9941f5a1784b3e116d4c29327cfe90e6e777"
+  },
+  {
+    "local": "tools\\labelImg\\tools\\label_to_csv.py.txt",
+    "original_path": "tools\\labelImg\\tools\\label_to_csv.py",
+    "bytes": 7089,
+    "sha256": "8293a5b93569ada743447a42d33eeea09244c8eff35a3ce707c234945f2add12"
+  },
+  {
+    "local": "tools\\labelImg\\tools\\README.md",
+    "original_path": "tools\\labelImg\\tools\\README.md",
+    "bytes": 3028,
+    "sha256": "4d548c5031972ba38459e3477a3e3b66d8b8e6afdd48023a8c5846db8be600f4"
+  },
+  {
+    "local": "tools\\labelImg\\.github\\workflows\\package.yml",
+    "original_path": "tools\\labelImg\\.github\\workflows\\package.yml",
+    "bytes": 1985,
+    "sha256": "952f8759a06ab57920dbca49f2fd5bf5cfbbda3abb48ddf2e992c7cc91bb4fc9"
+  }
+]

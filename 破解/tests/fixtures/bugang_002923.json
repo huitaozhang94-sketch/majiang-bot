@@ -1,0 +1,506 @@
+{
+  "state": {
+    "hand": [
+      {
+        "suit": 0,
+        "rank": 2
+      },
+      {
+        "suit": 0,
+        "rank": 3
+      },
+      {
+        "suit": 0,
+        "rank": 4
+      },
+      {
+        "suit": 0,
+        "rank": 5
+      },
+      {
+        "suit": 0,
+        "rank": 5
+      },
+      {
+        "suit": 0,
+        "rank": 6
+      },
+      {
+        "suit": 2,
+        "rank": 6
+      },
+      {
+        "suit": 2,
+        "rank": 7
+      }
+    ],
+    "melds": [
+      {
+        "type": "peng",
+        "tiles": [
+          {
+            "suit": 2,
+            "rank": 6
+          },
+          {
+            "suit": 2,
+            "rank": 6
+          },
+          {
+            "suit": 2,
+            "rank": 6
+          }
+        ],
+        "from_who": 2
+      },
+      {
+        "type": "peng",
+        "tiles": [
+          {
+            "suit": 0,
+            "rank": 1
+          },
+          {
+            "suit": 0,
+            "rank": 1
+          },
+          {
+            "suit": 0,
+            "rank": 1
+          }
+        ],
+        "from_who": 3
+      }
+    ],
+    "discards": {
+      "3": [
+        {
+          "suit": 2,
+          "rank": 7
+        },
+        {
+          "suit": 2,
+          "rank": 5
+        },
+        {
+          "suit": 2,
+          "rank": 2
+        },
+        {
+          "suit": 2,
+          "rank": 4
+        },
+        {
+          "suit": 2,
+          "rank": 1
+        },
+        {
+          "suit": 1,
+          "rank": 1
+        },
+        {
+          "suit": 0,
+          "rank": 3
+        },
+        {
+          "suit": 2,
+          "rank": 9
+        },
+        {
+          "suit": 0,
+          "rank": 1
+        },
+        {
+          "suit": 0,
+          "rank": 4
+        },
+        {
+          "suit": 1,
+          "rank": 2
+        }
+      ],
+      "0": [
+        {
+          "suit": 1,
+          "rank": 9
+        },
+        {
+          "suit": 1,
+          "rank": 8
+        },
+        {
+          "suit": 1,
+          "rank": 9
+        },
+        {
+          "suit": 1,
+          "rank": 3
+        },
+        {
+          "suit": 1,
+          "rank": 7
+        },
+        {
+          "suit": 1,
+          "rank": 1
+        },
+        {
+          "suit": 2,
+          "rank": 1
+        },
+        {
+          "suit": 1,
+          "rank": 4
+        },
+        {
+          "suit": 2,
+          "rank": 9
+        },
+        {
+          "suit": 2,
+          "rank": 7
+        },
+        {
+          "suit": 2,
+          "rank": 9
+        }
+      ],
+      "1": [
+        {
+          "suit": 0,
+          "rank": 7
+        },
+        {
+          "suit": 0,
+          "rank": 7
+        },
+        {
+          "suit": 0,
+          "rank": 9
+        },
+        {
+          "suit": 0,
+          "rank": 8
+        },
+        {
+          "suit": 0,
+          "rank": 2
+        },
+        {
+          "suit": 0,
+          "rank": 3
+        },
+        {
+          "suit": 1,
+          "rank": 1
+        },
+        {
+          "suit": 0,
+          "rank": 2
+        },
+        {
+          "suit": 2,
+          "rank": 4
+        },
+        {
+          "suit": 0,
+          "rank": 7
+        },
+        {
+          "suit": 2,
+          "rank": 4
+        }
+      ],
+      "2": [
+        {
+          "suit": 2,
+          "rank": 9
+        },
+        {
+          "suit": 2,
+          "rank": 5
+        },
+        {
+          "suit": 2,
+          "rank": 6
+        },
+        {
+          "suit": 2,
+          "rank": 3
+        },
+        {
+          "suit": 2,
+          "rank": 5
+        },
+        {
+          "suit": 2,
+          "rank": 7
+        },
+        {
+          "suit": 2,
+          "rank": 2
+        },
+        {
+          "suit": 2,
+          "rank": 2
+        },
+        {
+          "suit": 2,
+          "rank": 1
+        }
+      ]
+    },
+    "river": [
+      {
+        "suit": 2,
+        "rank": 7
+      },
+      {
+        "suit": 1,
+        "rank": 9
+      },
+      {
+        "suit": 0,
+        "rank": 7
+      },
+      {
+        "suit": 2,
+        "rank": 9
+      },
+      {
+        "suit": 2,
+        "rank": 5
+      },
+      {
+        "suit": 1,
+        "rank": 8
+      },
+      {
+        "suit": 0,
+        "rank": 7
+      },
+      {
+        "suit": 2,
+        "rank": 5
+      },
+      {
+        "suit": 2,
+        "rank": 2
+      },
+      {
+        "suit": 1,
+        "rank": 9
+      },
+      {
+        "suit": 2,
+        "rank": 4
+      },
+      {
+        "suit": 1,
+        "rank": 3
+      },
+      {
+        "suit": 2,
+        "rank": 1
+      },
+      {
+        "suit": 1,
+        "rank": 7
+      },
+      {
+        "suit": 0,
+        "rank": 2
+      },
+      {
+        "suit": 1,
+        "rank": 1
+      },
+      {
+        "suit": 0,
+        "rank": 3
+      },
+      {
+        "suit": 2,
+        "rank": 3
+      },
+      {
+        "suit": 1,
+        "rank": 1
+      },
+      {
+        "suit": 2,
+        "rank": 1
+      },
+      {
+        "suit": 1,
+        "rank": 1
+      },
+      {
+        "suit": 2,
+        "rank": 5
+      },
+      {
+        "suit": 0,
+        "rank": 3
+      },
+      {
+        "suit": 1,
+        "rank": 4
+      },
+      {
+        "suit": 0,
+        "rank": 2
+      },
+      {
+        "suit": 2,
+        "rank": 7
+      },
+      {
+        "suit": 2,
+        "rank": 9
+      },
+      {
+        "suit": 2,
+        "rank": 9
+      },
+      {
+        "suit": 2,
+        "rank": 4
+      },
+      {
+        "suit": 2,
+        "rank": 2
+      },
+      {
+        "suit": 2,
+        "rank": 7
+      },
+      {
+        "suit": 0,
+        "rank": 7
+      },
+      {
+        "suit": 2,
+        "rank": 2
+      },
+      {
+        "suit": 0,
+        "rank": 4
+      },
+      {
+        "suit": 2,
+        "rank": 9
+      },
+      {
+        "suit": 2,
+        "rank": 4
+      },
+      {
+        "suit": 2,
+        "rank": 1
+      },
+      {
+        "suit": 1,
+        "rank": 2
+      }
+    ],
+    "my_index": 0,
+    "is_my_turn": true,
+    "round_number": 3,
+    "room_number": "031647",
+    "turn_counts": {
+      "3": 11,
+      "0": 11,
+      "1": 11,
+      "2": 9
+    },
+    "remaining_tiles": 17,
+    "allies": [],
+    "allies_hands": {},
+    "swap_out_cards": [
+      {
+        "suit": 1,
+        "rank": 4
+      },
+      {
+        "suit": 1,
+        "rank": 5
+      },
+      {
+        "suit": 1,
+        "rank": 8
+      }
+    ],
+    "change_type": 2,
+    "game_over": false,
+    "dingque_suit": 1,
+    "dingque_suits": {
+      "0": 1,
+      "1": 0,
+      "2": 2,
+      "3": 2
+    },
+    "present_seats": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "won_players": [],
+    "zimo_tiles": {},
+    "opponent_melds": {
+      "3": [
+        {
+          "type": "peng",
+          "tiles": [
+            {
+              "suit": 0,
+              "rank": 9
+            },
+            {
+              "suit": 0,
+              "rank": 9
+            },
+            {
+              "suit": 0,
+              "rank": 9
+            }
+          ],
+          "from_who": 1
+        },
+        {
+          "type": "peng",
+          "tiles": [
+            {
+              "suit": 0,
+              "rank": 8
+            },
+            {
+              "suit": 0,
+              "rank": 8
+            },
+            {
+              "suit": 0,
+              "rank": 8
+            }
+          ],
+          "from_who": 1
+        }
+      ]
+    },
+    "pending_actions": [],
+    "pending_tile": null,
+    "rule_context": {
+      "opened": true,
+      "has_dou": false
+    },
+    "drawn_tile": {
+      "suit": 2,
+      "rank": 6
+    }
+  },
+  "available": [
+    "gang",
+    "pass"
+  ]
+}

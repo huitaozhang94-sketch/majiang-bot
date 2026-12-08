@@ -1,0 +1,773 @@
+{
+  "sha": "2d46ffa0ba84f486c336935d8f3e105f4e39e5a2",
+  "url": "https://api.github.com/repos/ebony72/Mahjong/git/trees/2d46ffa0ba84f486c336935d8f3e105f4e39e5a2",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a932b2e3024cbdea295c00d4a15202c6a987e7a7",
+      "size": 366,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/a932b2e3024cbdea295c00d4a15202c6a987e7a7"
+    },
+    {
+      "path": "CLAUDE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42e35baf9ce4334dc54338108c330676aa4b9aa9",
+      "size": 11862,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/42e35baf9ce4334dc54338108c330676aa4b9aa9"
+    },
+    {
+      "path": "Ini_Games",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a4805857842300e911039ef3807451e9924a5057",
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/trees/a4805857842300e911039ef3807451e9924a5057"
+    },
+    {
+      "path": "Ini_Games/game_batch_0302_1000.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab5e52b41dbffcb2508e6df26c67e8debbce5ed2",
+      "size": 876000,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/ab5e52b41dbffcb2508e6df26c67e8debbce5ed2"
+    },
+    {
+      "path": "dfncy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "35eccd0d5fe0088facc63017814df0469a287479",
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/trees/35eccd0d5fe0088facc63017814df0469a287479"
+    },
+    {
+      "path": "dfncy/__pycache__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "99f3c28b44ee98c15740bbecaac1f4b7e353aeae",
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/trees/99f3c28b44ee98c15740bbecaac1f4b7e353aeae"
+    },
+    {
+      "path": "dfncy/__pycache__/block_dfncy.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e1b46ecdf4b0e34fc08de4f86b9ed870ba5f29e",
+      "size": 16684,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/5e1b46ecdf4b0e34fc08de4f86b9ed870ba5f29e"
+    },
+    {
+      "path": "dfncy/__pycache__/block_dfncy_7attr.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a669eee63c6ebd0fa20ffc30e341ead75db9d7c",
+      "size": 16965,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/8a669eee63c6ebd0fa20ffc30e341ead75db9d7c"
+    },
+    {
+      "path": "dfncy/block_dfncy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0db6af20063b703b1c4248d11eb391053ebb919",
+      "size": 26030,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/c0db6af20063b703b1c4248d11eb391053ebb919"
+    },
+    {
+      "path": "dfncy/readme.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "657f7c33bca7b9f3291ea61050711fa867b966a3",
+      "size": 461,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/657f7c33bca7b9f3291ea61050711fa867b966a3"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0a9e40fb45ba8c82d1286b95ecb9d4a63fc15caa",
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/trees/0a9e40fb45ba8c82d1286b95ecb9d4a63fc15caa"
+    },
+    {
+      "path": "docs/2026-07-theory-and-design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0754dd19a7625343a73d44166883684ba9ea98d6",
+      "size": 18157,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/0754dd19a7625343a73d44166883684ba9ea98d6"
+    },
+    {
+      "path": "hytreekong.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ffcb7e779642214e75e2f83bd7678433b9a46cdc",
+      "size": 23802,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/ffcb7e779642214e75e2f83bd7678433b9a46cdc"
+    },
+    {
+      "path": "license.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1452baa3d82b09cdc7add8ac555e03e4178c0f4",
+      "size": 1055,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/b1452baa3d82b09cdc7add8ac555e03e4178c0f4"
+    },
+    {
+      "path": "readme.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9569f8173ff165fce17dfd5857a6edb6320021c",
+      "size": 5190,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/f9569f8173ff165fce17dfd5857a6edb6320021c"
+    },
+    {
+      "path": "strategy_defense.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cbc3cbcfa1a6cf41e82654fd767d133facbd024d",
+      "size": 6239,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/cbc3cbcfa1a6cf41e82654fd767d133facbd024d"
+    },
+    {
+      "path": "strategy_huev.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9fd9b41775602bf0ba983a0a4cfd97a287c72dd",
+      "size": 1115,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/d9fd9b41775602bf0ba983a0a4cfd97a287c72dd"
+    },
+    {
+      "path": "strategy_initial21_7attr.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4a044e27ad828bdb242fd5b607f1e4b1bd40ad4",
+      "size": 15203,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/d4a044e27ad828bdb242fd5b607f1e4b1bd40ad4"
+    },
+    {
+      "path": "strategyz0614.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c5e5d3a3137960418455c0e11496f677bcb8eb21",
+      "size": 56954,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/c5e5d3a3137960418455c0e11496f677bcb8eb21"
+    },
+    {
+      "path": "testRecord",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1b464231bb92aa630b477d694c4e49c59ab31d85",
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/trees/1b464231bb92aa630b477d694c4e49c59ab31d85"
+    },
+    {
+      "path": "testRecord/example_game_10.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "114d1ec66540afecd71bba01a95c1dfd41d63885",
+      "size": 79164,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/114d1ec66540afecd71bba01a95c1dfd41d63885"
+    },
+    {
+      "path": "testRecord/game_1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e9048f2bfa3183420fe9c884936157901b4d760",
+      "size": 124441,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/8e9048f2bfa3183420fe9c884936157901b4d760"
+    },
+    {
+      "path": "testRecord/game_10.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "014c3f1866036dea38328c8b40cd4bc268d6ae39",
+      "size": 120614,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/014c3f1866036dea38328c8b40cd4bc268d6ae39"
+    },
+    {
+      "path": "testRecord/game_2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08e39e82a9ef9232401945f134c9eea148621c4f",
+      "size": 103734,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/08e39e82a9ef9232401945f134c9eea148621c4f"
+    },
+    {
+      "path": "testRecord/game_3.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f015fc127fd9bf52982ed04f4bb92263f455e06",
+      "size": 131570,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/9f015fc127fd9bf52982ed04f4bb92263f455e06"
+    },
+    {
+      "path": "testRecord/game_4.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c0a9c60e36b1500ccddcc61e2399001d0fe7e8b",
+      "size": 101208,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/9c0a9c60e36b1500ccddcc61e2399001d0fe7e8b"
+    },
+    {
+      "path": "testRecord/game_5.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c65ffa0cf16164674f647254b4884d96f6b70689",
+      "size": 126120,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/c65ffa0cf16164674f647254b4884d96f6b70689"
+    },
+    {
+      "path": "testRecord/game_6.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17522090bd8f9c4a0bb62b3a10cccd00980a345a",
+      "size": 138323,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/17522090bd8f9c4a0bb62b3a10cccd00980a345a"
+    },
+    {
+      "path": "testRecord/game_7.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45af1d5a487426d328e5862fb28dfc8c2cddadfc",
+      "size": 122507,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/45af1d5a487426d328e5862fb28dfc8c2cddadfc"
+    },
+    {
+      "path": "testRecord/game_8.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00b6831201f4a203b6f5832946082ece93f1a48e",
+      "size": 127655,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/00b6831201f4a203b6f5832946082ece93f1a48e"
+    },
+    {
+      "path": "testRecord/game_9.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f97690e5f0536382e441d679d423adf84106f018",
+      "size": 47914,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/f97690e5f0536382e441d679d423adf84106f018"
+    },
+    {
+      "path": "testRecord/game_GameRecord_10_.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca2764f9519fd49528c24ad039862fd7e661384a",
+      "size": 3195,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/ca2764f9519fd49528c24ad039862fd7e661384a"
+    },
+    {
+      "path": "testRecord/game_GameRecord_1_.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a197dd12c39cc86ceadcd144274143be86358e8a",
+      "size": 3133,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/a197dd12c39cc86ceadcd144274143be86358e8a"
+    },
+    {
+      "path": "testRecord/game_GameRecord_2_.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a62cf9d333e58f2aa9e52975ccf2bb483172cb2",
+      "size": 2973,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/1a62cf9d333e58f2aa9e52975ccf2bb483172cb2"
+    },
+    {
+      "path": "testRecord/game_GameRecord_3_.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8109a5a66b681eec5ac6d5d3b18d391b89879f77",
+      "size": 3247,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/8109a5a66b681eec5ac6d5d3b18d391b89879f77"
+    },
+    {
+      "path": "testRecord/game_GameRecord_4_.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7ce5063b5c7e473c5cba78d614c84d140587420",
+      "size": 2903,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/e7ce5063b5c7e473c5cba78d614c84d140587420"
+    },
+    {
+      "path": "testRecord/game_GameRecord_5_.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56155a4f2134e75759522869299e6ccb16a54028",
+      "size": 3223,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/56155a4f2134e75759522869299e6ccb16a54028"
+    },
+    {
+      "path": "testRecord/game_GameRecord_6_.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f01927b0d4f7213682c628c0172f581a89ed6b2",
+      "size": 3382,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/6f01927b0d4f7213682c628c0172f581a89ed6b2"
+    },
+    {
+      "path": "testRecord/game_GameRecord_7_.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "122367f6089f1810cff02ebb97c1328690ac3246",
+      "size": 3074,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/122367f6089f1810cff02ebb97c1328690ac3246"
+    },
+    {
+      "path": "testRecord/game_GameRecord_8_.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e3451d1b1a92b319df15e2d24c0c6ddf3ca1c5d",
+      "size": 3178,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/5e3451d1b1a92b319df15e2d24c0c6ddf3ca1c5d"
+    },
+    {
+      "path": "testRecord/game_GameRecord_9_.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61f4d5373ad2f47cf6986bc32543293964218c43",
+      "size": 2163,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/61f4d5373ad2f47cf6986bc32543293964218c43"
+    },
+    {
+      "path": "testRecord/game_summary.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a87cc8578e2331e15813ebf304049b1c5f3b26ac",
+      "size": 10651,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/a87cc8578e2331e15813ebf304049b1c5f3b26ac"
+    },
+    {
+      "path": "utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "faa1cd7d1a34eede07d09aa9b3c96f54262d5146",
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/trees/faa1cd7d1a34eede07d09aa9b3c96f54262d5146"
+    },
+    {
+      "path": "utils/__pycache__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5f3a0d10b0673d2f74061c4585275ea6feb5a628",
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/trees/5f3a0d10b0673d2f74061c4585275ea6feb5a628"
+    },
+    {
+      "path": "utils/__pycache__/constants.cpython-37.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a09461f25596b952ef757e4ac3d175de6995f17",
+      "size": 1104,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/9a09461f25596b952ef757e4ac3d175de6995f17"
+    },
+    {
+      "path": "utils/__pycache__/constants.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a66047499b874f452fe0df473f462a19597cfdd4",
+      "size": 1114,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/a66047499b874f452fe0df473f462a19597cfdd4"
+    },
+    {
+      "path": "utils/__pycache__/daque.cpython-37.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88a1ade75b899e6f7a2c3abcd7c0f1b0ee3383ef",
+      "size": 7374,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/88a1ade75b899e6f7a2c3abcd7c0f1b0ee3383ef"
+    },
+    {
+      "path": "utils/__pycache__/daque.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d203d0129d8fc85fa1808c5f3d866c0809fc242",
+      "size": 7387,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/9d203d0129d8fc85fa1808c5f3d866c0809fc242"
+    },
+    {
+      "path": "utils/__pycache__/hutype.cpython-37.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "189266517121886fdf96b998eb418c5e331bec5f",
+      "size": 2972,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/189266517121886fdf96b998eb418c5e331bec5f"
+    },
+    {
+      "path": "utils/__pycache__/hysolx.cpython-37.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8456fad93f43cfbd202f250139e7a658b3714d15",
+      "size": 2363,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/8456fad93f43cfbd202f250139e7a658b3714d15"
+    },
+    {
+      "path": "utils/__pycache__/hysolx.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b3ae9b4d81a1dae746fd03fca4bbdbb641b4799",
+      "size": 2365,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/7b3ae9b4d81a1dae746fd03fca4bbdbb641b4799"
+    },
+    {
+      "path": "utils/__pycache__/pusolx.cpython-37.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1dd81c9e0dea8fab47deca0fcc91b7ad609c1059",
+      "size": 10216,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/1dd81c9e0dea8fab47deca0fcc91b7ad609c1059"
+    },
+    {
+      "path": "utils/__pycache__/pusolx.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99fed97571ca1b27a391023d95642a8c995cbbe6",
+      "size": 10190,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/99fed97571ca1b27a391023d95642a8c995cbbe6"
+    },
+    {
+      "path": "utils/__pycache__/xzcard.cpython-37.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85ec9ff29ba37b82f84e5f598347edccfd7e794f",
+      "size": 1554,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/85ec9ff29ba37b82f84e5f598347edccfd7e794f"
+    },
+    {
+      "path": "utils/__pycache__/xzcard.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34e1e8df93f2413bf2e41c2a594ed9dd4d3f5244",
+      "size": 1550,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/34e1e8df93f2413bf2e41c2a594ed9dd4d3f5244"
+    },
+    {
+      "path": "utils/__pycache__/xzscore.cpython-37.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0db2b156dd515ac480fa9a7f5c092e8de9de44c",
+      "size": 9645,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/f0db2b156dd515ac480fa9a7f5c092e8de9de44c"
+    },
+    {
+      "path": "utils/__pycache__/xzscore.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "961fd79147ccb31ac695e3e770a248fc6333e565",
+      "size": 9526,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/961fd79147ccb31ac695e3e770a248fc6333e565"
+    },
+    {
+      "path": "utils/__pycache__/xzutils.cpython-37.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c489d2c941ac645b2b6c63b0edfd7a912734dbd",
+      "size": 15870,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/6c489d2c941ac645b2b6c63b0edfd7a912734dbd"
+    },
+    {
+      "path": "utils/__pycache__/xzutils.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aed7e6a3f33a6fc23845a2e3d51da79629c193fa",
+      "size": 15828,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/aed7e6a3f33a6fc23845a2e3d51da79629c193fa"
+    },
+    {
+      "path": "utils/constants.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e55b316e93ff774ce238966c9edc211820aff6d7",
+      "size": 837,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/e55b316e93ff774ce238966c9edc211820aff6d7"
+    },
+    {
+      "path": "utils/daque.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af328068f421caef6e0b937cf7a7ec75f94c2480",
+      "size": 11613,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/af328068f421caef6e0b937cf7a7ec75f94c2480"
+    },
+    {
+      "path": "utils/hutype.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6ef0b8fe525c1aaf6fe6730a0b8acdf72fc760e",
+      "size": 3617,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/a6ef0b8fe525c1aaf6fe6730a0b8acdf72fc760e"
+    },
+    {
+      "path": "utils/hysolx.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b1683e092e42edf0651d45a30891ec2eb7cc727",
+      "size": 2238,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/4b1683e092e42edf0651d45a30891ec2eb7cc727"
+    },
+    {
+      "path": "utils/pusolx.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59ded0a0a4d5b3463d64ae35e40a80e563184d42",
+      "size": 12353,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/59ded0a0a4d5b3463d64ae35e40a80e563184d42"
+    },
+    {
+      "path": "utils/xzcard.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb63ed55c315ec2492e71dd6b73e79d7c9de83f1",
+      "size": 1257,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/fb63ed55c315ec2492e71dd6b73e79d7c9de83f1"
+    },
+    {
+      "path": "utils/xzscore.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc39b356eb7b4688e5d2c0a5e41cbb42418ee6b2",
+      "size": 15208,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/dc39b356eb7b4688e5d2c0a5e41cbb42418ee6b2"
+    },
+    {
+      "path": "utils/xzutils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7b52c2fce3ad3445449bd974122159298a25ffa",
+      "size": 15567,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/d7b52c2fce3ad3445449bd974122159298a25ffa"
+    },
+    {
+      "path": "webgame",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "36ab14c0f27c6ca0ca41a1c1ad10e5556e327d31",
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/trees/36ab14c0f27c6ca0ca41a1c1ad10e5556e327d31"
+    },
+    {
+      "path": "webgame/app.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc569679d338b96d8989c9ff0e433abd834c6661",
+      "size": 6722,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/cc569679d338b96d8989c9ff0e433abd834c6661"
+    },
+    {
+      "path": "webgame/compare_ai.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53ac58b35f8ad039159fc7c55d22b4ff70ea4525",
+      "size": 8451,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/53ac58b35f8ad039159fc7c55d22b4ff70ea4525"
+    },
+    {
+      "path": "webgame/game.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6f0e389292d97f7086e8189dcfa192c9606acde",
+      "size": 24679,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/b6f0e389292d97f7086e8189dcfa192c9606acde"
+    },
+    {
+      "path": "webgame/game_core.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e66015e193e892959894195ced8c8b3d50334f3",
+      "size": 25555,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/3e66015e193e892959894195ced8c8b3d50334f3"
+    },
+    {
+      "path": "webgame/icons",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0fd3603255fe5a7c4774b0e8b222fca8b4dac0fd",
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/trees/0fd3603255fe5a7c4774b0e8b222fca8b4dac0fd"
+    },
+    {
+      "path": "webgame/icons/icon-180.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2babcd97f18887c5c85c3c7bcf2e9f4144d489cd",
+      "size": 1114,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/2babcd97f18887c5c85c3c7bcf2e9f4144d489cd"
+    },
+    {
+      "path": "webgame/icons/icon-192.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e178f7af6f1e3baeea8e20e52e0b86276b954b4",
+      "size": 1203,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/8e178f7af6f1e3baeea8e20e52e0b86276b954b4"
+    },
+    {
+      "path": "webgame/icons/icon-512.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd03f86c7944fdc8555895f4cabc8cb960ac811e",
+      "size": 3462,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/fd03f86c7944fdc8555895f4cabc8cb960ac811e"
+    },
+    {
+      "path": "webgame/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bee7695f9019c6c6a07162dd494fe0e3768d328",
+      "size": 5730,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/6bee7695f9019c6c6a07162dd494fe0e3768d328"
+    },
+    {
+      "path": "webgame/mac_app",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "270d8db85fba366e1aefdb552c4b5d6db4574f57",
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/trees/270d8db85fba366e1aefdb552c4b5d6db4574f57"
+    },
+    {
+      "path": "webgame/mac_app/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bb45635d5e6589f0a12a00a366fc771684132e6",
+      "size": 2905,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/6bb45635d5e6589f0a12a00a366fc771684132e6"
+    },
+    {
+      "path": "webgame/mac_app/build.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0cc29b68e19ad7d85c04b52cf939d03a23a72c2c",
+      "size": 1017,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/0cc29b68e19ad7d85c04b52cf939d03a23a72c2c"
+    },
+    {
+      "path": "webgame/mac_app/icon.icns",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7607734221a1e8f989c8c1bac843e798ccddfd6e",
+      "size": 46502,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/7607734221a1e8f989c8c1bac843e798ccddfd6e"
+    },
+    {
+      "path": "webgame/mac_app/launcher.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c57bfc826b16b04c45d4993aa6ffd49555ac8da",
+      "size": 1274,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/3c57bfc826b16b04c45d4993aa6ffd49555ac8da"
+    },
+    {
+      "path": "webgame/manifest.webmanifest",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d58c04ca482c07aa09da303d05f836467d0bf733",
+      "size": 718,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/d58c04ca482c07aa09da303d05f836467d0bf733"
+    },
+    {
+      "path": "webgame/pwa_bridge.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a240ea2ecc13f7ffaca22a95f511dbde610822fd",
+      "size": 2174,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/a240ea2ecc13f7ffaca22a95f511dbde610822fd"
+    },
+    {
+      "path": "webgame/rollout_oracle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4e16be0a697985ccb46ce08276647778cd2022d",
+      "size": 13254,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/d4e16be0a697985ccb46ce08276647778cd2022d"
+    },
+    {
+      "path": "webgame/server.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "209951d5262fd5d6d75025ba1ebcae419b77f2a6",
+      "size": 7309,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/209951d5262fd5d6d75025ba1ebcae419b77f2a6"
+    },
+    {
+      "path": "webgame/style.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "044c8acf24c6b52ddb1c0f3f0f9311a71cc140f7",
+      "size": 11878,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/044c8acf24c6b52ddb1c0f3f0f9311a71cc140f7"
+    },
+    {
+      "path": "webgame/sw.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fb9fcc6a8ddbe55440b2375886caf08a740a191",
+      "size": 2019,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/1fb9fcc6a8ddbe55440b2375886caf08a740a191"
+    },
+    {
+      "path": "webgame/transport_fetch.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68211e1e29e8a7f0c2c5abe161829e343fcb7787",
+      "size": 439,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/68211e1e29e8a7f0c2c5abe161829e343fcb7787"
+    },
+    {
+      "path": "webgame/transport_pyodide.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "819d16b251781796cb5512a5c8686ff53d9ff4f3",
+      "size": 1708,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/819d16b251781796cb5512a5c8686ff53d9ff4f3"
+    },
+    {
+      "path": "webgame/worker.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4ec40cd8fff14490c97f0f64a942fe1f9752d71",
+      "size": 3391,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/d4ec40cd8fff14490c97f0f64a942fe1f9752d71"
+    },
+    {
+      "path": "xzdealer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef6f72db9f40bd59324b9346124519aaeadc7674",
+      "size": 9647,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/ef6f72db9f40bd59324b9346124519aaeadc7674"
+    },
+    {
+      "path": "xzgame.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0f0d166ab385260877f9aa7712de1fab7d996f6",
+      "size": 17458,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/d0f0d166ab385260877f9aa7712de1fab7d996f6"
+    },
+    {
+      "path": "xzgame_generator.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f797aba40dd32c99038720618edcbcda7d5d3eca",
+      "size": 4158,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/f797aba40dd32c99038720618edcbcda7d5d3eca"
+    },
+    {
+      "path": "xzjudger.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff2b863e3497140cf113b17d2fc8b1c4e88471bc",
+      "size": 3892,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/ff2b863e3497140cf113b17d2fc8b1c4e88471bc"
+    },
+    {
+      "path": "xzplayer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b549b293a30828478a9c9faaea41c4fda781fe3b",
+      "size": 13859,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/b549b293a30828478a9c9faaea41c4fda781fe3b"
+    },
+    {
+      "path": "xzround.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6dc328d8ca83c1a187e0a32951e7ec189e4db4b",
+      "size": 26776,
+      "url": "https://api.github.com/repos/ebony72/Mahjong/git/blobs/d6dc328d8ca83c1a187e0a32951e7ec189e4db4b"
+    }
+  ],
+  "truncated": false
+}

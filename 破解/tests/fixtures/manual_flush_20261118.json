@@ -1,0 +1,2412 @@
+[
+  {
+    "ts": "2026-11-18 20:20:26",
+    "body": {
+      "state": {
+        "hand": [
+          {
+            "suit": 2,
+            "rank": 1
+          },
+          {
+            "suit": 2,
+            "rank": 2
+          },
+          {
+            "suit": 2,
+            "rank": 3
+          },
+          {
+            "suit": 2,
+            "rank": 4
+          },
+          {
+            "suit": 2,
+            "rank": 5
+          },
+          {
+            "suit": 2,
+            "rank": 6
+          },
+          {
+            "suit": 2,
+            "rank": 8
+          },
+          {
+            "suit": 2,
+            "rank": 8
+          },
+          {
+            "suit": 2,
+            "rank": 9
+          },
+          {
+            "suit": 1,
+            "rank": 5
+          },
+          {
+            "suit": 1,
+            "rank": 8
+          }
+        ],
+        "melds": [
+          {
+            "type": "peng",
+            "tiles": [
+              {
+                "suit": 2,
+                "rank": 1
+              },
+              {
+                "suit": 2,
+                "rank": 1
+              },
+              {
+                "suit": 2,
+                "rank": 1
+              }
+            ],
+            "from_who": 0
+          }
+        ],
+        "discards": {
+          "1": [
+            {
+              "suit": 0,
+              "rank": 2
+            },
+            {
+              "suit": 1,
+              "rank": 9
+            },
+            {
+              "suit": 1,
+              "rank": 3
+            },
+            {
+              "suit": 1,
+              "rank": 1
+            },
+            {
+              "suit": 1,
+              "rank": 7
+            }
+          ],
+          "2": [
+            {
+              "suit": 0,
+              "rank": 8
+            },
+            {
+              "suit": 2,
+              "rank": 2
+            },
+            {
+              "suit": 0,
+              "rank": 4
+            },
+            {
+              "suit": 0,
+              "rank": 3
+            }
+          ],
+          "3": [
+            {
+              "suit": 1,
+              "rank": 2
+            },
+            {
+              "suit": 1,
+              "rank": 1
+            },
+            {
+              "suit": 2,
+              "rank": 3
+            },
+            {
+              "suit": 2,
+              "rank": 3
+            },
+            {
+              "suit": 1,
+              "rank": 1
+            },
+            {
+              "suit": 0,
+              "rank": 2
+            }
+          ],
+          "0": [
+            {
+              "suit": 0,
+              "rank": 7
+            },
+            {
+              "suit": 0,
+              "rank": 6
+            },
+            {
+              "suit": 0,
+              "rank": 9
+            },
+            {
+              "suit": 2,
+              "rank": 1
+            },
+            {
+              "suit": 0,
+              "rank": 6
+            },
+            {
+              "suit": 1,
+              "rank": 5
+            },
+            {
+              "suit": 0,
+              "rank": 4
+            }
+          ]
+        },
+        "river": [
+          {
+            "suit": 0,
+            "rank": 2
+          },
+          {
+            "suit": 0,
+            "rank": 8
+          },
+          {
+            "suit": 1,
+            "rank": 2
+          },
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 0,
+            "rank": 6
+          },
+          {
+            "suit": 2,
+            "rank": 3
+          },
+          {
+            "suit": 2,
+            "rank": 2
+          },
+          {
+            "suit": 2,
+            "rank": 3
+          },
+          {
+            "suit": 0,
+            "rank": 6
+          },
+          {
+            "suit": 1,
+            "rank": 3
+          },
+          {
+            "suit": 0,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 1,
+            "rank": 5
+          },
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 0,
+            "rank": 2
+          },
+          {
+            "suit": 0,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 7
+          }
+        ],
+        "my_index": 2,
+        "is_my_turn": true,
+        "round_number": 2,
+        "room_number": "",
+        "turn_counts": {
+          "1": 5,
+          "2": 4,
+          "3": 6,
+          "0": 7
+        },
+        "remaining_tiles": 42,
+        "allies": [],
+        "allies_hands": {},
+        "swap_out_cards": [
+          {
+            "suit": 1,
+            "rank": 3
+          },
+          {
+            "suit": 1,
+            "rank": 7
+          },
+          {
+            "suit": 1,
+            "rank": 9
+          }
+        ],
+        "change_type": 0,
+        "game_over": false,
+        "dingque_suit": 0,
+        "dingque_suits": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1
+        },
+        "present_seats": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "won_players": [],
+        "zimo_tiles": {},
+        "opponent_melds": {
+          "1": [
+            {
+              "type": "gang",
+              "tiles": [
+                {
+                  "suit": 2,
+                  "rank": 7
+                },
+                {
+                  "suit": 2,
+                  "rank": 7
+                },
+                {
+                  "suit": 2,
+                  "rank": 7
+                },
+                {
+                  "suit": 2,
+                  "rank": 7
+                }
+              ],
+              "from_who": 1
+            }
+          ],
+          "3": [
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 0,
+                  "rank": 7
+                },
+                {
+                  "suit": 0,
+                  "rank": 7
+                },
+                {
+                  "suit": 0,
+                  "rank": 7
+                }
+              ],
+              "from_who": 0
+            },
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 0,
+                  "rank": 9
+                },
+                {
+                  "suit": 0,
+                  "rank": 9
+                },
+                {
+                  "suit": 0,
+                  "rank": 9
+                }
+              ],
+              "from_who": 0
+            },
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 0,
+                  "rank": 3
+                },
+                {
+                  "suit": 0,
+                  "rank": 3
+                },
+                {
+                  "suit": 0,
+                  "rank": 3
+                }
+              ],
+              "from_who": 2
+            }
+          ],
+          "0": [
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 1,
+                  "rank": 9
+                },
+                {
+                  "suit": 1,
+                  "rank": 9
+                },
+                {
+                  "suit": 1,
+                  "rank": 9
+                }
+              ],
+              "from_who": 1
+            },
+            {
+              "type": "gang",
+              "tiles": [
+                {
+                  "suit": 1,
+                  "rank": 6
+                },
+                {
+                  "suit": 1,
+                  "rank": 6
+                },
+                {
+                  "suit": 1,
+                  "rank": 6
+                },
+                {
+                  "suit": 1,
+                  "rank": 6
+                }
+              ],
+              "from_who": 0
+            }
+          ]
+        },
+        "pending_actions": [],
+        "pending_tile": null,
+        "rule_context": {
+          "opened": true,
+          "has_dou": false
+        },
+        "room_options": {},
+        "drawn_tile": {
+          "suit": 1,
+          "rank": 8
+        },
+        "seat_array": [
+          402669568,
+          10505,
+          44569,
+          929576442
+        ],
+        "seat_array_uid": 929576442
+      },
+      "available": [
+        "discard"
+      ],
+      "device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521",
+      "room": "091557",
+      "use_rl": false,
+      "use_mabao": false,
+      "disable_risk_penalty": true,
+      "ruleset": "sichuan",
+      "overrides": {},
+      "cooperative": false,
+      "coop_huanpai": false,
+      "manual_plan": {
+        "mode": "flush",
+        "suit": 2,
+        "generation": 21,
+        "scope_id": "174f0c2c5c8e488db650bd5da382d861"
+      },
+      "manual_hu": false,
+      "big_hand": {
+        "level": 1,
+        "step_penalty": 0.6,
+        "min_draws": 6
+      }
+    },
+    "response": {
+      "action_type": "discard",
+      "tile_label": "Tile(tiao,1)",
+      "decider": "local",
+      "analysis": {
+        "shanten": 2,
+        "an_gang_candidates": [],
+        "waits": {},
+        "tile_analysis": {
+          "Tile(tiao,1)": {
+            "discard_shanten": 2,
+            "ukeire": 29,
+            "deal_in_risk": 0.23,
+            "fan_potential": 0.0,
+            "fan_potential_name": "未听牌"
+          }
+        },
+        "fan_potential": 0.0,
+        "fan_potential_name": "未听牌",
+        "manual_risk": {
+          "changed": true,
+          "basis": "公开线索的相对损失压力，非点炮概率或净收益",
+          "forced_lack": false,
+          "threat": 0.6094999999999999,
+          "chosen_pressure": 1.8104150000000006,
+          "candidates": {
+            "Tile(tong,5)": 1.9530924000000003,
+            "Tile(tong,8)": 1.8104150000000006,
+            "Tile(tiao,1)": 0.46962000000000004,
+            "Tile(tiao,2)": 0.549554,
+            "Tile(tiao,3)": 0.8231120000000001,
+            "Tile(tiao,4)": 1.086314,
+            "Tile(tiao,5)": 1.24868,
+            "Tile(tiao,6)": 0.874814,
+            "Tile(tiao,8)": 0.496402,
+            "Tile(tiao,9)": 0.682928
+          },
+          "original_tile": "Tile(tong,8)",
+          "selected_tile": "Tile(tiao,1)",
+          "selected_pressure": 0.46962000000000004,
+          "note": "对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听"
+        },
+        "route": "FLUSH",
+        "route_cn": "清一色·条",
+        "note": "人工指定清一色·条，优先清杂色并保留目标门结构；对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听",
+        "manual_plan": {
+          "mode": "flush",
+          "suit": 2,
+          "generation": 21,
+          "scope_id": "174f0c2c5c8e488db650bd5da382d861",
+          "status": "active",
+          "reason": "人工指定清一色·条，优先清杂色并保留目标门结构；对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听",
+          "side_tiles": 2,
+          "target_structure_shanten": 2,
+          "target_improving_copies": 13
+        },
+        "big_hand_policy": {
+          "settings": {
+            "level": 1,
+            "step_penalty": 0.6,
+            "min_draws": 6
+          },
+          "scope": "one_shanten_public_first_draw",
+          "basis": "公开未见牌含对手暗手，不等于牌墙；按均匀未见库存、一摸转活听后固定听口比较3/4摸。省略未改善分支；扣相对损失压力与退向听罚分，模型分数不是实战收益或胜率。",
+          "reason_code": "manual_plan_priority",
+          "reason": "人工指定路线优先，搏大牌档位暂不接管",
+          "complete": false,
+          "changed": false
+        },
+        "rl": {
+          "requested": false,
+          "used": false,
+          "state": "manual_plan",
+          "message": "人工路线优先，本次不由训练模型改选。"
+        },
+        "wait_inventory": {
+          "status": "not_ready",
+          "reference": "after_suggested_discard",
+          "waits": [],
+          "total_unseen": 0,
+          "current_win": null,
+          "display_text": "当前未成合法听牌，暂没有可胡张清单。",
+          "basis": "可见库存精确计数；对手留用仅公开信息提示，非暗手透视、实际牌墙或校准概率"
+        },
+        "chance_analysis": {
+          "selected": {
+            "label": "Tile(tiao,1)",
+            "shanten": 2,
+            "unseen_pool": 57,
+            "live_outs": 29,
+            "draw_horizon": 4,
+            "outs_kind": "结构改善进张未见张",
+            "self_draw_chance": null,
+            "improvement_chance": 0.5087719298245614,
+            "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。一向听仅计能进入合法活听的进张；更远只算结构改善，未清定缺不代表可胡。"
+          },
+          "alternative": null,
+          "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+        },
+        "explanation": "胡／过收益模型待适配，房规差异为by2FenQiHu、byBiHuAtFourCard、byCaGua。\n\n打法：清一色·条；出1条后2向听。\n机会：未听牌；按未见牌均匀估计，下一摸改善牌形约50.9%，不是胡牌率。\n理由：人工指定清一色·条，优先清杂色并保留目标门结构；对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听\n风险约束：8筒压力1.810→1条压力0.470；数值是相对评分，不是点炮概率。\n搏大牌：人工指定路线优先，搏大牌档位暂不接管。",
+        "win_cash_status": {
+          "enabled": false,
+          "reason_code": "rule_mismatch",
+          "message": "胡／过收益模型待适配，房规差异为by2FenQiHu、byBiHuAtFourCard、byCaGua。",
+          "observed_room": "091557",
+          "reference_profile": "friend-178644-native-20261116-clear16-v1",
+          "differences": {
+            "rules": {
+              "by2FenQiHu": {
+                "expected": 0,
+                "actual": null
+              },
+              "byBiHuAtFourCard": {
+                "expected": 0,
+                "actual": null
+              },
+              "byCaGua": {
+                "expected": 1,
+                "actual": null
+              },
+              "byChaHuaZhu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byChaHuaZhuXianZhi": {
+                "expected": 0,
+                "actual": null
+              },
+              "byDianGangHua": {
+                "expected": 1,
+                "actual": null
+              },
+              "byDianPaoKePingHu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byDingQue": {
+                "expected": 1,
+                "actual": null
+              },
+              "byDuiDuiHu2Fan": {
+                "expected": 1,
+                "actual": null
+              },
+              "byFengDing": {
+                "expected": 5,
+                "actual": null
+              },
+              "byGamePlayerCount": {
+                "expected": 4,
+                "actual": null
+              },
+              "byGuoPengGuoQuan": {
+                "expected": 1,
+                "actual": null
+              },
+              "byGuoShouJFKHu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byGuoZhuangGuoHu": {
+                "expected": 0,
+                "actual": null
+              },
+              "byHaiDiLao": {
+                "expected": 1,
+                "actual": null
+              },
+              "byHuJiaoZhuanYi": {
+                "expected": 1,
+                "actual": null
+              },
+              "byHuJueZhangJiaFan": {
+                "expected": 1,
+                "actual": null
+              },
+              "byHuanSanZhang": {
+                "expected": 1,
+                "actual": null
+              },
+              "byIsDaiKai": {
+                "expected": 0,
+                "actual": null
+              },
+              "byIsGps": {
+                "expected": 1,
+                "actual": null
+              },
+              "byIsYuYin": {
+                "expected": 0,
+                "actual": null
+              },
+              "byJiShiYu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byJinGouDiao": {
+                "expected": 1,
+                "actual": null
+              },
+              "byKaErTiao": {
+                "expected": 0,
+                "actual": null
+              },
+              "byKaXinWu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byLaiZiWanFa": {
+                "expected": 0,
+                "actual": null
+              },
+              "byLunZhuang": {
+                "expected": 0,
+                "actual": null
+              },
+              "byMenQingZhongZhang": {
+                "expected": 1,
+                "actual": null
+              },
+              "byPaiShu": {
+                "expected": 13,
+                "actual": null
+              },
+              "byPiaoFen": {
+                "expected": 255,
+                "actual": null
+              },
+              "byPlayerCount": {
+                "expected": 4,
+                "actual": null
+              },
+              "byShowLiuShui": {
+                "expected": 1,
+                "actual": null
+              },
+              "bySiDui": {
+                "expected": 1,
+                "actual": null
+              },
+              "bySiJiaoBSJiao": {
+                "expected": 0,
+                "actual": null
+              },
+              "byTianDiHu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byVersion": {
+                "expected": 23,
+                "actual": null
+              },
+              "byWuLaiZiJiaFan": {
+                "expected": 0,
+                "actual": null
+              },
+              "byYaoJiuJiangDui": {
+                "expected": 1,
+                "actual": null
+              },
+              "byYiTiaoLong": {
+                "expected": 1,
+                "actual": null
+              },
+              "byZiMoJiaBei": {
+                "expected": 2,
+                "actual": null
+              },
+              "cbOfflineTime": {
+                "expected": 0,
+                "actual": null
+              },
+              "cbOptVoice": {
+                "expected": 0,
+                "actual": null
+              }
+            },
+            "controls": {
+              "manual_hu": {
+                "expected": true,
+                "actual": false
+              }
+            }
+          },
+          "human_confirmation_required": true
+        },
+        "own_turn_cash_status": {
+          "status": "configuration_mismatch",
+          "message": "当前设置或房规与收益模型不同。"
+        }
+      },
+      "reason": "人工指定清一色·条，优先清杂色并保留目标门结构；对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听",
+      "decision_id": "37f7758ab8674791834c7b96e1e7ce9b"
+    },
+    "revision": "e81dd878b541d475+own-fcac7ce0bdbae416",
+    "duration_ms": 218.426,
+    "kind": "game"
+  },
+  {
+    "ts": "2026-11-18 20:20:37",
+    "body": {
+      "state": {
+        "hand": [
+          {
+            "suit": 2,
+            "rank": 2
+          },
+          {
+            "suit": 2,
+            "rank": 3
+          },
+          {
+            "suit": 2,
+            "rank": 4
+          },
+          {
+            "suit": 2,
+            "rank": 5
+          },
+          {
+            "suit": 2,
+            "rank": 6
+          },
+          {
+            "suit": 2,
+            "rank": 8
+          },
+          {
+            "suit": 2,
+            "rank": 8
+          },
+          {
+            "suit": 2,
+            "rank": 9
+          },
+          {
+            "suit": 1,
+            "rank": 5
+          },
+          {
+            "suit": 1,
+            "rank": 7
+          },
+          {
+            "suit": 1,
+            "rank": 8
+          }
+        ],
+        "melds": [
+          {
+            "type": "peng",
+            "tiles": [
+              {
+                "suit": 2,
+                "rank": 1
+              },
+              {
+                "suit": 2,
+                "rank": 1
+              },
+              {
+                "suit": 2,
+                "rank": 1
+              }
+            ],
+            "from_who": 0
+          }
+        ],
+        "discards": {
+          "1": [
+            {
+              "suit": 0,
+              "rank": 2
+            },
+            {
+              "suit": 1,
+              "rank": 9
+            },
+            {
+              "suit": 1,
+              "rank": 3
+            },
+            {
+              "suit": 1,
+              "rank": 1
+            },
+            {
+              "suit": 1,
+              "rank": 7
+            },
+            {
+              "suit": 1,
+              "rank": 1
+            },
+            {
+              "suit": 1,
+              "rank": 8
+            }
+          ],
+          "2": [
+            {
+              "suit": 0,
+              "rank": 8
+            },
+            {
+              "suit": 2,
+              "rank": 2
+            },
+            {
+              "suit": 0,
+              "rank": 4
+            },
+            {
+              "suit": 0,
+              "rank": 3
+            },
+            {
+              "suit": 2,
+              "rank": 1
+            },
+            {
+              "suit": 0,
+              "rank": 6
+            }
+          ],
+          "3": [
+            {
+              "suit": 1,
+              "rank": 2
+            },
+            {
+              "suit": 1,
+              "rank": 1
+            },
+            {
+              "suit": 2,
+              "rank": 3
+            },
+            {
+              "suit": 2,
+              "rank": 3
+            },
+            {
+              "suit": 1,
+              "rank": 1
+            },
+            {
+              "suit": 0,
+              "rank": 2
+            },
+            {
+              "suit": 0,
+              "rank": 8
+            },
+            {
+              "suit": 1,
+              "rank": 4
+            }
+          ],
+          "0": [
+            {
+              "suit": 0,
+              "rank": 7
+            },
+            {
+              "suit": 0,
+              "rank": 6
+            },
+            {
+              "suit": 0,
+              "rank": 9
+            },
+            {
+              "suit": 2,
+              "rank": 1
+            },
+            {
+              "suit": 0,
+              "rank": 6
+            },
+            {
+              "suit": 1,
+              "rank": 5
+            },
+            {
+              "suit": 0,
+              "rank": 4
+            },
+            {
+              "suit": 0,
+              "rank": 4
+            },
+            {
+              "suit": 1,
+              "rank": 2
+            }
+          ]
+        },
+        "river": [
+          {
+            "suit": 0,
+            "rank": 2
+          },
+          {
+            "suit": 0,
+            "rank": 8
+          },
+          {
+            "suit": 1,
+            "rank": 2
+          },
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 0,
+            "rank": 6
+          },
+          {
+            "suit": 2,
+            "rank": 3
+          },
+          {
+            "suit": 2,
+            "rank": 2
+          },
+          {
+            "suit": 2,
+            "rank": 3
+          },
+          {
+            "suit": 0,
+            "rank": 6
+          },
+          {
+            "suit": 1,
+            "rank": 3
+          },
+          {
+            "suit": 0,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 1,
+            "rank": 5
+          },
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 0,
+            "rank": 2
+          },
+          {
+            "suit": 0,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 7
+          },
+          {
+            "suit": 2,
+            "rank": 1
+          },
+          {
+            "suit": 0,
+            "rank": 8
+          },
+          {
+            "suit": 0,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 0,
+            "rank": 6
+          },
+          {
+            "suit": 1,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 2
+          },
+          {
+            "suit": 1,
+            "rank": 8
+          }
+        ],
+        "my_index": 2,
+        "is_my_turn": true,
+        "round_number": 2,
+        "room_number": "",
+        "turn_counts": {
+          "1": 7,
+          "2": 6,
+          "3": 8,
+          "0": 9
+        },
+        "remaining_tiles": 34,
+        "allies": [],
+        "allies_hands": {},
+        "swap_out_cards": [
+          {
+            "suit": 1,
+            "rank": 3
+          },
+          {
+            "suit": 1,
+            "rank": 7
+          },
+          {
+            "suit": 1,
+            "rank": 9
+          }
+        ],
+        "change_type": 0,
+        "game_over": false,
+        "dingque_suit": 0,
+        "dingque_suits": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1
+        },
+        "present_seats": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "won_players": [],
+        "zimo_tiles": {},
+        "opponent_melds": {
+          "1": [
+            {
+              "type": "gang",
+              "tiles": [
+                {
+                  "suit": 2,
+                  "rank": 7
+                },
+                {
+                  "suit": 2,
+                  "rank": 7
+                },
+                {
+                  "suit": 2,
+                  "rank": 7
+                },
+                {
+                  "suit": 2,
+                  "rank": 7
+                }
+              ],
+              "from_who": 1
+            }
+          ],
+          "3": [
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 0,
+                  "rank": 7
+                },
+                {
+                  "suit": 0,
+                  "rank": 7
+                },
+                {
+                  "suit": 0,
+                  "rank": 7
+                }
+              ],
+              "from_who": 0
+            },
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 0,
+                  "rank": 9
+                },
+                {
+                  "suit": 0,
+                  "rank": 9
+                },
+                {
+                  "suit": 0,
+                  "rank": 9
+                }
+              ],
+              "from_who": 0
+            },
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 0,
+                  "rank": 3
+                },
+                {
+                  "suit": 0,
+                  "rank": 3
+                },
+                {
+                  "suit": 0,
+                  "rank": 3
+                }
+              ],
+              "from_who": 2
+            }
+          ],
+          "0": [
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 1,
+                  "rank": 9
+                },
+                {
+                  "suit": 1,
+                  "rank": 9
+                },
+                {
+                  "suit": 1,
+                  "rank": 9
+                }
+              ],
+              "from_who": 1
+            },
+            {
+              "type": "gang",
+              "tiles": [
+                {
+                  "suit": 1,
+                  "rank": 6
+                },
+                {
+                  "suit": 1,
+                  "rank": 6
+                },
+                {
+                  "suit": 1,
+                  "rank": 6
+                },
+                {
+                  "suit": 1,
+                  "rank": 6
+                }
+              ],
+              "from_who": 0
+            }
+          ]
+        },
+        "pending_actions": [],
+        "pending_tile": null,
+        "rule_context": {
+          "opened": true,
+          "has_dou": false
+        },
+        "room_options": {},
+        "drawn_tile": {
+          "suit": 1,
+          "rank": 7
+        },
+        "seat_array": [
+          402669568,
+          10505,
+          44569,
+          929576442
+        ],
+        "seat_array_uid": 929576442
+      },
+      "available": [
+        "discard"
+      ],
+      "device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521",
+      "room": "091557",
+      "use_rl": false,
+      "use_mabao": false,
+      "disable_risk_penalty": true,
+      "ruleset": "sichuan",
+      "overrides": {},
+      "cooperative": false,
+      "coop_huanpai": false,
+      "manual_plan": {
+        "mode": "flush",
+        "suit": 2,
+        "generation": 21,
+        "scope_id": "174f0c2c5c8e488db650bd5da382d861"
+      },
+      "manual_hu": false,
+      "big_hand": {
+        "level": 1,
+        "step_penalty": 0.6,
+        "min_draws": 6
+      }
+    },
+    "response": {
+      "action_type": "discard",
+      "tile_label": "Tile(tiao,8)",
+      "decider": "local",
+      "analysis": {
+        "shanten": 2,
+        "an_gang_candidates": [],
+        "waits": {},
+        "tile_analysis": {
+          "Tile(tiao,8)": {
+            "discard_shanten": 2,
+            "ukeire": 24,
+            "deal_in_risk": 0.29,
+            "fan_potential": 0.0,
+            "fan_potential_name": "未听牌"
+          }
+        },
+        "fan_potential": 0.0,
+        "fan_potential_name": "未听牌",
+        "manual_risk": {
+          "changed": true,
+          "basis": "公开线索的相对损失压力，非点炮概率或净收益",
+          "forced_lack": false,
+          "threat": 0.6094999999999999,
+          "chosen_pressure": 1.8401742000000003,
+          "candidates": {
+            "Tile(tong,5)": 2.0128964000000007,
+            "Tile(tong,7)": 1.7949280000000007,
+            "Tile(tong,8)": 1.8401742000000003,
+            "Tile(tiao,2)": 1.0349338000000001,
+            "Tile(tiao,3)": 1.469378,
+            "Tile(tiao,4)": 1.880313,
+            "Tile(tiao,5)": 2.1173360000000003,
+            "Tile(tiao,6)": 1.547313,
+            "Tile(tiao,8)": 0.944593,
+            "Tile(tiao,9)": 1.2345816
+          },
+          "original_tile": "Tile(tong,8)",
+          "selected_tile": "Tile(tiao,8)",
+          "selected_pressure": 0.944593,
+          "note": "对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听"
+        },
+        "route": "FLUSH",
+        "route_cn": "清一色·条",
+        "note": "人工指定清一色·条，优先清杂色并保留目标门结构；对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听",
+        "manual_plan": {
+          "mode": "flush",
+          "suit": 2,
+          "generation": 21,
+          "scope_id": "174f0c2c5c8e488db650bd5da382d861",
+          "status": "active",
+          "reason": "人工指定清一色·条，优先清杂色并保留目标门结构；对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听",
+          "side_tiles": 3,
+          "target_structure_shanten": 2,
+          "target_improving_copies": 3
+        },
+        "big_hand_policy": {
+          "settings": {
+            "level": 1,
+            "step_penalty": 0.6,
+            "min_draws": 6
+          },
+          "scope": "one_shanten_public_first_draw",
+          "basis": "公开未见牌含对手暗手，不等于牌墙；按均匀未见库存、一摸转活听后固定听口比较3/4摸。省略未改善分支；扣相对损失压力与退向听罚分，模型分数不是实战收益或胜率。",
+          "reason_code": "manual_plan_priority",
+          "reason": "人工指定路线优先，搏大牌档位暂不接管",
+          "complete": false,
+          "changed": false
+        },
+        "rl": {
+          "requested": false,
+          "used": false,
+          "state": "manual_plan",
+          "message": "人工路线优先，本次不由训练模型改选。"
+        },
+        "wait_inventory": {
+          "status": "not_ready",
+          "reference": "after_suggested_discard",
+          "waits": [],
+          "total_unseen": 0,
+          "current_win": null,
+          "display_text": "当前未成合法听牌，暂没有可胡张清单。",
+          "basis": "可见库存精确计数；对手留用仅公开信息提示，非暗手透视、实际牌墙或校准概率"
+        },
+        "chance_analysis": {
+          "selected": {
+            "label": "Tile(tiao,8)",
+            "shanten": 2,
+            "unseen_pool": 49,
+            "live_outs": 24,
+            "draw_horizon": 4,
+            "outs_kind": "结构改善进张未见张",
+            "self_draw_chance": null,
+            "improvement_chance": 0.4897959183673469,
+            "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。一向听仅计能进入合法活听的进张；更远只算结构改善，未清定缺不代表可胡。"
+          },
+          "alternative": null,
+          "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+        },
+        "explanation": "胡／过收益模型待适配，房规差异为by2FenQiHu、byBiHuAtFourCard、byCaGua。\n\n打法：清一色·条；出8条后2向听。\n机会：未听牌；按未见牌均匀估计，下一摸改善牌形约49.0%，不是胡牌率。\n理由：人工指定清一色·条，优先清杂色并保留目标门结构；对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听\n风险约束：8筒压力1.840→8条压力0.945；数值是相对评分，不是点炮概率。\n搏大牌：人工指定路线优先，搏大牌档位暂不接管。",
+        "win_cash_status": {
+          "enabled": false,
+          "reason_code": "rule_mismatch",
+          "message": "胡／过收益模型待适配，房规差异为by2FenQiHu、byBiHuAtFourCard、byCaGua。",
+          "observed_room": "091557",
+          "reference_profile": "friend-178644-native-20261116-clear16-v1",
+          "differences": {
+            "rules": {
+              "by2FenQiHu": {
+                "expected": 0,
+                "actual": null
+              },
+              "byBiHuAtFourCard": {
+                "expected": 0,
+                "actual": null
+              },
+              "byCaGua": {
+                "expected": 1,
+                "actual": null
+              },
+              "byChaHuaZhu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byChaHuaZhuXianZhi": {
+                "expected": 0,
+                "actual": null
+              },
+              "byDianGangHua": {
+                "expected": 1,
+                "actual": null
+              },
+              "byDianPaoKePingHu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byDingQue": {
+                "expected": 1,
+                "actual": null
+              },
+              "byDuiDuiHu2Fan": {
+                "expected": 1,
+                "actual": null
+              },
+              "byFengDing": {
+                "expected": 5,
+                "actual": null
+              },
+              "byGamePlayerCount": {
+                "expected": 4,
+                "actual": null
+              },
+              "byGuoPengGuoQuan": {
+                "expected": 1,
+                "actual": null
+              },
+              "byGuoShouJFKHu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byGuoZhuangGuoHu": {
+                "expected": 0,
+                "actual": null
+              },
+              "byHaiDiLao": {
+                "expected": 1,
+                "actual": null
+              },
+              "byHuJiaoZhuanYi": {
+                "expected": 1,
+                "actual": null
+              },
+              "byHuJueZhangJiaFan": {
+                "expected": 1,
+                "actual": null
+              },
+              "byHuanSanZhang": {
+                "expected": 1,
+                "actual": null
+              },
+              "byIsDaiKai": {
+                "expected": 0,
+                "actual": null
+              },
+              "byIsGps": {
+                "expected": 1,
+                "actual": null
+              },
+              "byIsYuYin": {
+                "expected": 0,
+                "actual": null
+              },
+              "byJiShiYu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byJinGouDiao": {
+                "expected": 1,
+                "actual": null
+              },
+              "byKaErTiao": {
+                "expected": 0,
+                "actual": null
+              },
+              "byKaXinWu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byLaiZiWanFa": {
+                "expected": 0,
+                "actual": null
+              },
+              "byLunZhuang": {
+                "expected": 0,
+                "actual": null
+              },
+              "byMenQingZhongZhang": {
+                "expected": 1,
+                "actual": null
+              },
+              "byPaiShu": {
+                "expected": 13,
+                "actual": null
+              },
+              "byPiaoFen": {
+                "expected": 255,
+                "actual": null
+              },
+              "byPlayerCount": {
+                "expected": 4,
+                "actual": null
+              },
+              "byShowLiuShui": {
+                "expected": 1,
+                "actual": null
+              },
+              "bySiDui": {
+                "expected": 1,
+                "actual": null
+              },
+              "bySiJiaoBSJiao": {
+                "expected": 0,
+                "actual": null
+              },
+              "byTianDiHu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byVersion": {
+                "expected": 23,
+                "actual": null
+              },
+              "byWuLaiZiJiaFan": {
+                "expected": 0,
+                "actual": null
+              },
+              "byYaoJiuJiangDui": {
+                "expected": 1,
+                "actual": null
+              },
+              "byYiTiaoLong": {
+                "expected": 1,
+                "actual": null
+              },
+              "byZiMoJiaBei": {
+                "expected": 2,
+                "actual": null
+              },
+              "cbOfflineTime": {
+                "expected": 0,
+                "actual": null
+              },
+              "cbOptVoice": {
+                "expected": 0,
+                "actual": null
+              }
+            },
+            "controls": {
+              "manual_hu": {
+                "expected": true,
+                "actual": false
+              }
+            }
+          },
+          "human_confirmation_required": true
+        },
+        "own_turn_cash_status": {
+          "status": "configuration_mismatch",
+          "message": "当前设置或房规与收益模型不同。"
+        }
+      },
+      "reason": "人工指定清一色·条，优先清杂色并保留目标门结构；对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听",
+      "decision_id": "b0e18537138446109e4aa558b5953871"
+    },
+    "revision": "e81dd878b541d475+own-fcac7ce0bdbae416",
+    "duration_ms": 214.152,
+    "kind": "game"
+  },
+  {
+    "ts": "2026-11-18 20:20:44",
+    "body": {
+      "state": {
+        "hand": [
+          {
+            "suit": 2,
+            "rank": 2
+          },
+          {
+            "suit": 2,
+            "rank": 3
+          },
+          {
+            "suit": 2,
+            "rank": 4
+          },
+          {
+            "suit": 2,
+            "rank": 5
+          },
+          {
+            "suit": 2,
+            "rank": 6
+          },
+          {
+            "suit": 2,
+            "rank": 8
+          },
+          {
+            "suit": 2,
+            "rank": 9
+          },
+          {
+            "suit": 1,
+            "rank": 5
+          },
+          {
+            "suit": 1,
+            "rank": 7
+          },
+          {
+            "suit": 1,
+            "rank": 7
+          },
+          {
+            "suit": 1,
+            "rank": 8
+          }
+        ],
+        "melds": [
+          {
+            "type": "peng",
+            "tiles": [
+              {
+                "suit": 2,
+                "rank": 1
+              },
+              {
+                "suit": 2,
+                "rank": 1
+              },
+              {
+                "suit": 2,
+                "rank": 1
+              }
+            ],
+            "from_who": 0
+          }
+        ],
+        "discards": {
+          "1": [
+            {
+              "suit": 0,
+              "rank": 2
+            },
+            {
+              "suit": 1,
+              "rank": 9
+            },
+            {
+              "suit": 1,
+              "rank": 3
+            },
+            {
+              "suit": 1,
+              "rank": 1
+            },
+            {
+              "suit": 1,
+              "rank": 7
+            },
+            {
+              "suit": 1,
+              "rank": 1
+            },
+            {
+              "suit": 1,
+              "rank": 8
+            },
+            {
+              "suit": 1,
+              "rank": 7
+            }
+          ],
+          "2": [
+            {
+              "suit": 0,
+              "rank": 8
+            },
+            {
+              "suit": 2,
+              "rank": 2
+            },
+            {
+              "suit": 0,
+              "rank": 4
+            },
+            {
+              "suit": 0,
+              "rank": 3
+            },
+            {
+              "suit": 2,
+              "rank": 1
+            },
+            {
+              "suit": 0,
+              "rank": 6
+            },
+            {
+              "suit": 2,
+              "rank": 8
+            }
+          ],
+          "3": [
+            {
+              "suit": 1,
+              "rank": 2
+            },
+            {
+              "suit": 1,
+              "rank": 1
+            },
+            {
+              "suit": 2,
+              "rank": 3
+            },
+            {
+              "suit": 2,
+              "rank": 3
+            },
+            {
+              "suit": 1,
+              "rank": 1
+            },
+            {
+              "suit": 0,
+              "rank": 2
+            },
+            {
+              "suit": 0,
+              "rank": 8
+            },
+            {
+              "suit": 1,
+              "rank": 4
+            }
+          ],
+          "0": [
+            {
+              "suit": 0,
+              "rank": 7
+            },
+            {
+              "suit": 0,
+              "rank": 6
+            },
+            {
+              "suit": 0,
+              "rank": 9
+            },
+            {
+              "suit": 2,
+              "rank": 1
+            },
+            {
+              "suit": 0,
+              "rank": 6
+            },
+            {
+              "suit": 1,
+              "rank": 5
+            },
+            {
+              "suit": 0,
+              "rank": 4
+            },
+            {
+              "suit": 0,
+              "rank": 4
+            },
+            {
+              "suit": 1,
+              "rank": 2
+            },
+            {
+              "suit": 1,
+              "rank": 2
+            }
+          ]
+        },
+        "river": [
+          {
+            "suit": 0,
+            "rank": 2
+          },
+          {
+            "suit": 0,
+            "rank": 8
+          },
+          {
+            "suit": 1,
+            "rank": 2
+          },
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 0,
+            "rank": 6
+          },
+          {
+            "suit": 2,
+            "rank": 3
+          },
+          {
+            "suit": 2,
+            "rank": 2
+          },
+          {
+            "suit": 2,
+            "rank": 3
+          },
+          {
+            "suit": 0,
+            "rank": 6
+          },
+          {
+            "suit": 1,
+            "rank": 3
+          },
+          {
+            "suit": 0,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 1,
+            "rank": 5
+          },
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 0,
+            "rank": 2
+          },
+          {
+            "suit": 0,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 7
+          },
+          {
+            "suit": 2,
+            "rank": 1
+          },
+          {
+            "suit": 0,
+            "rank": 8
+          },
+          {
+            "suit": 0,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 0,
+            "rank": 6
+          },
+          {
+            "suit": 1,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 2
+          },
+          {
+            "suit": 1,
+            "rank": 8
+          },
+          {
+            "suit": 1,
+            "rank": 2
+          },
+          {
+            "suit": 1,
+            "rank": 7
+          }
+        ],
+        "my_index": 2,
+        "is_my_turn": true,
+        "round_number": 2,
+        "room_number": "",
+        "turn_counts": {
+          "1": 8,
+          "2": 7,
+          "3": 8,
+          "0": 10
+        },
+        "remaining_tiles": 32,
+        "allies": [],
+        "allies_hands": {},
+        "swap_out_cards": [
+          {
+            "suit": 1,
+            "rank": 3
+          },
+          {
+            "suit": 1,
+            "rank": 7
+          },
+          {
+            "suit": 1,
+            "rank": 9
+          }
+        ],
+        "change_type": 0,
+        "game_over": false,
+        "dingque_suit": 0,
+        "dingque_suits": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1
+        },
+        "present_seats": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "won_players": [],
+        "zimo_tiles": {},
+        "opponent_melds": {
+          "1": [
+            {
+              "type": "gang",
+              "tiles": [
+                {
+                  "suit": 2,
+                  "rank": 7
+                },
+                {
+                  "suit": 2,
+                  "rank": 7
+                },
+                {
+                  "suit": 2,
+                  "rank": 7
+                },
+                {
+                  "suit": 2,
+                  "rank": 7
+                }
+              ],
+              "from_who": 1
+            }
+          ],
+          "3": [
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 0,
+                  "rank": 7
+                },
+                {
+                  "suit": 0,
+                  "rank": 7
+                },
+                {
+                  "suit": 0,
+                  "rank": 7
+                }
+              ],
+              "from_who": 0
+            },
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 0,
+                  "rank": 9
+                },
+                {
+                  "suit": 0,
+                  "rank": 9
+                },
+                {
+                  "suit": 0,
+                  "rank": 9
+                }
+              ],
+              "from_who": 0
+            },
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 0,
+                  "rank": 3
+                },
+                {
+                  "suit": 0,
+                  "rank": 3
+                },
+                {
+                  "suit": 0,
+                  "rank": 3
+                }
+              ],
+              "from_who": 2
+            }
+          ],
+          "0": [
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 1,
+                  "rank": 9
+                },
+                {
+                  "suit": 1,
+                  "rank": 9
+                },
+                {
+                  "suit": 1,
+                  "rank": 9
+                }
+              ],
+              "from_who": 1
+            },
+            {
+              "type": "gang",
+              "tiles": [
+                {
+                  "suit": 1,
+                  "rank": 6
+                },
+                {
+                  "suit": 1,
+                  "rank": 6
+                },
+                {
+                  "suit": 1,
+                  "rank": 6
+                },
+                {
+                  "suit": 1,
+                  "rank": 6
+                }
+              ],
+              "from_who": 0
+            },
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 2,
+                  "rank": 8
+                },
+                {
+                  "suit": 2,
+                  "rank": 8
+                },
+                {
+                  "suit": 2,
+                  "rank": 8
+                }
+              ],
+              "from_who": 2
+            }
+          ]
+        },
+        "pending_actions": [],
+        "pending_tile": null,
+        "rule_context": {
+          "opened": true,
+          "has_dou": false
+        },
+        "room_options": {},
+        "drawn_tile": {
+          "suit": 1,
+          "rank": 7
+        },
+        "seat_array": [
+          402669568,
+          10505,
+          44569,
+          929576442
+        ],
+        "seat_array_uid": 929576442
+      },
+      "available": [
+        "discard"
+      ],
+      "device_id": "8652146ce1ab503ffc2ceb7306b74e7e6dfa71458f39a4bdbd51b9327db76521",
+      "room": "091557",
+      "use_rl": false,
+      "use_mabao": false,
+      "disable_risk_penalty": true,
+      "ruleset": "sichuan",
+      "overrides": {},
+      "cooperative": false,
+      "coop_huanpai": false,
+      "manual_plan": {
+        "mode": "flush",
+        "suit": 2,
+        "generation": 21,
+        "scope_id": "174f0c2c5c8e488db650bd5da382d861"
+      },
+      "manual_hu": false,
+      "big_hand": {
+        "level": 1,
+        "step_penalty": 0.6,
+        "min_draws": 6
+      }
+    },
+    "response": {
+      "action_type": "discard",
+      "tile_label": "Tile(tiao,8)",
+      "decider": "local",
+      "analysis": {
+        "shanten": 2,
+        "an_gang_candidates": [],
+        "waits": {},
+        "tile_analysis": {
+          "Tile(tiao,8)": {
+            "discard_shanten": 2,
+            "ukeire": 26,
+            "deal_in_risk": 0.0,
+            "fan_potential": 0.0,
+            "fan_potential_name": "未听牌"
+          }
+        },
+        "fan_potential": 0.0,
+        "fan_potential_name": "未听牌",
+        "manual_risk": {
+          "changed": true,
+          "basis": "公开线索的相对损失压力，非点炮概率或净收益",
+          "forced_lack": false,
+          "threat": 0.7014999999999999,
+          "chosen_pressure": 0.6795360000000001,
+          "candidates": {
+            "Tile(tong,5)": 1.0639360000000002,
+            "Tile(tong,7)": 0.8013760000000002,
+            "Tile(tong,8)": 0.6795360000000001,
+            "Tile(tiao,2)": 1.3316378,
+            "Tile(tiao,3)": 1.7797924,
+            "Tile(tiao,4)": 2.2076762,
+            "Tile(tiao,5)": 2.4614720000000005,
+            "Tile(tiao,6)": 1.8746762000000001,
+            "Tile(tiao,8)": 0.0,
+            "Tile(tiao,9)": 1.1359984
+          },
+          "original_tile": "Tile(tong,8)",
+          "selected_tile": "Tile(tiao,8)",
+          "selected_pressure": 0.0,
+          "note": "对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听"
+        },
+        "route": "FLUSH",
+        "route_cn": "清一色·条",
+        "note": "人工指定清一色·条，优先清杂色并保留目标门结构；对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听",
+        "manual_plan": {
+          "mode": "flush",
+          "suit": 2,
+          "generation": 21,
+          "scope_id": "174f0c2c5c8e488db650bd5da382d861",
+          "status": "active",
+          "reason": "人工指定清一色·条，优先清杂色并保留目标门结构；对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听",
+          "side_tiles": 4,
+          "target_structure_shanten": 3,
+          "target_improving_copies": 6
+        },
+        "big_hand_policy": {
+          "settings": {
+            "level": 1,
+            "step_penalty": 0.6,
+            "min_draws": 6
+          },
+          "scope": "one_shanten_public_first_draw",
+          "basis": "公开未见牌含对手暗手，不等于牌墙；按均匀未见库存、一摸转活听后固定听口比较3/4摸。省略未改善分支；扣相对损失压力与退向听罚分，模型分数不是实战收益或胜率。",
+          "reason_code": "manual_plan_priority",
+          "reason": "人工指定路线优先，搏大牌档位暂不接管",
+          "complete": false,
+          "changed": false
+        },
+        "rl": {
+          "requested": false,
+          "used": false,
+          "state": "manual_plan",
+          "message": "人工路线优先，本次不由训练模型改选。"
+        },
+        "wait_inventory": {
+          "status": "not_ready",
+          "reference": "after_suggested_discard",
+          "waits": [],
+          "total_unseen": 0,
+          "current_win": null,
+          "display_text": "当前未成合法听牌，暂没有可胡张清单。",
+          "basis": "可见库存精确计数；对手留用仅公开信息提示，非暗手透视、实际牌墙或校准概率"
+        },
+        "chance_analysis": {
+          "selected": {
+            "label": "Tile(tiao,8)",
+            "shanten": 2,
+            "unseen_pool": 44,
+            "live_outs": 26,
+            "draw_horizon": 4,
+            "outs_kind": "结构改善进张未见张",
+            "self_draw_chance": null,
+            "improvement_chance": 0.5909090909090909,
+            "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。一向听仅计能进入合法活听的进张；更远只算结构改善，未清定缺不代表可胡。"
+          },
+          "alternative": null,
+          "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+        },
+        "explanation": "胡／过收益模型待适配，房规差异为by2FenQiHu、byBiHuAtFourCard、byCaGua。\n\n打法：清一色·条；出8条后2向听。\n机会：未听牌；按未见牌均匀估计，下一摸改善牌形约59.1%，不是胡牌率。\n理由：人工指定清一色·条，优先清杂色并保留目标门结构；对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听\n风险约束：8筒压力0.680→8条压力0.000；数值是相对评分，不是点炮概率。\n搏大牌：人工指定路线优先，搏大牌档位暂不接管。",
+        "win_cash_status": {
+          "enabled": false,
+          "reason_code": "rule_mismatch",
+          "message": "胡／过收益模型待适配，房规差异为by2FenQiHu、byBiHuAtFourCard、byCaGua。",
+          "observed_room": "091557",
+          "reference_profile": "friend-178644-native-20261116-clear16-v1",
+          "differences": {
+            "rules": {
+              "by2FenQiHu": {
+                "expected": 0,
+                "actual": null
+              },
+              "byBiHuAtFourCard": {
+                "expected": 0,
+                "actual": null
+              },
+              "byCaGua": {
+                "expected": 1,
+                "actual": null
+              },
+              "byChaHuaZhu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byChaHuaZhuXianZhi": {
+                "expected": 0,
+                "actual": null
+              },
+              "byDianGangHua": {
+                "expected": 1,
+                "actual": null
+              },
+              "byDianPaoKePingHu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byDingQue": {
+                "expected": 1,
+                "actual": null
+              },
+              "byDuiDuiHu2Fan": {
+                "expected": 1,
+                "actual": null
+              },
+              "byFengDing": {
+                "expected": 5,
+                "actual": null
+              },
+              "byGamePlayerCount": {
+                "expected": 4,
+                "actual": null
+              },
+              "byGuoPengGuoQuan": {
+                "expected": 1,
+                "actual": null
+              },
+              "byGuoShouJFKHu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byGuoZhuangGuoHu": {
+                "expected": 0,
+                "actual": null
+              },
+              "byHaiDiLao": {
+                "expected": 1,
+                "actual": null
+              },
+              "byHuJiaoZhuanYi": {
+                "expected": 1,
+                "actual": null
+              },
+              "byHuJueZhangJiaFan": {
+                "expected": 1,
+                "actual": null
+              },
+              "byHuanSanZhang": {
+                "expected": 1,
+                "actual": null
+              },
+              "byIsDaiKai": {
+                "expected": 0,
+                "actual": null
+              },
+              "byIsGps": {
+                "expected": 1,
+                "actual": null
+              },
+              "byIsYuYin": {
+                "expected": 0,
+                "actual": null
+              },
+              "byJiShiYu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byJinGouDiao": {
+                "expected": 1,
+                "actual": null
+              },
+              "byKaErTiao": {
+                "expected": 0,
+                "actual": null
+              },
+              "byKaXinWu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byLaiZiWanFa": {
+                "expected": 0,
+                "actual": null
+              },
+              "byLunZhuang": {
+                "expected": 0,
+                "actual": null
+              },
+              "byMenQingZhongZhang": {
+                "expected": 1,
+                "actual": null
+              },
+              "byPaiShu": {
+                "expected": 13,
+                "actual": null
+              },
+              "byPiaoFen": {
+                "expected": 255,
+                "actual": null
+              },
+              "byPlayerCount": {
+                "expected": 4,
+                "actual": null
+              },
+              "byShowLiuShui": {
+                "expected": 1,
+                "actual": null
+              },
+              "bySiDui": {
+                "expected": 1,
+                "actual": null
+              },
+              "bySiJiaoBSJiao": {
+                "expected": 0,
+                "actual": null
+              },
+              "byTianDiHu": {
+                "expected": 1,
+                "actual": null
+              },
+              "byVersion": {
+                "expected": 23,
+                "actual": null
+              },
+              "byWuLaiZiJiaFan": {
+                "expected": 0,
+                "actual": null
+              },
+              "byYaoJiuJiangDui": {
+                "expected": 1,
+                "actual": null
+              },
+              "byYiTiaoLong": {
+                "expected": 1,
+                "actual": null
+              },
+              "byZiMoJiaBei": {
+                "expected": 2,
+                "actual": null
+              },
+              "cbOfflineTime": {
+                "expected": 0,
+                "actual": null
+              },
+              "cbOptVoice": {
+                "expected": 0,
+                "actual": null
+              }
+            },
+            "controls": {
+              "manual_hu": {
+                "expected": true,
+                "actual": false
+              }
+            }
+          },
+          "human_confirmation_required": true
+        },
+        "own_turn_cash_status": {
+          "status": "configuration_mismatch",
+          "message": "当前设置或房规与收益模型不同。"
+        }
+      },
+      "reason": "人工指定清一色·条，优先清杂色并保留目标门结构；对手威胁较高，暂缓追大，优先降低相对损失压力并保留可用活听",
+      "decision_id": "c589636e81974014aacfa659624619eb"
+    },
+    "revision": "e81dd878b541d475+own-fcac7ce0bdbae416",
+    "duration_ms": 456.287,
+    "kind": "game"
+  }
+]

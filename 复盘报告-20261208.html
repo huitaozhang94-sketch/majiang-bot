@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>出牌复盘 · 2026-12-08 · 智遇</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --ink:#1a1d24; --sub:#5b6472; --line:#e5e9ef;
+    --red:#d92d20; --redbg:#fef3f2; --green:#0f9d58; --greenbg:#eaf7f0;
+    --amber:#b54708; --amberbg:#fffaeb; --blue:#1570ef; --bluebg:#eff6ff;
+    --purple:#6941c6; --purplebg:#f4f3ff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.65;padding:28px 20px 60px}
+  .wrap{max-width:1080px;margin:0 auto}
+  .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
+  .brand{font-size:13px;color:var(--sub);letter-spacing:.5px}
+  .brand b{color:var(--purple)}
+  h1{font-size:30px;font-weight:800;margin:6px 0 4px;letter-spacing:-.5px}
+  .meta{font-size:13px;color:var(--sub)}
+  button.copy{background:var(--ink);color:#fff;border:0;border-radius:8px;padding:10px 16px;font-size:13px;cursor:pointer;white-space:nowrap}
+  button.copy:hover{background:#333}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:18px;box-shadow:0 1px 3px rgba(16,24,40,.04)}
+  .verdict{background:linear-gradient(135deg,#1a1d24,#2d3340);color:#fff;border:0}
+  .verdict h2{font-size:14px;color:#b8c0cc;font-weight:600;letter-spacing:1px;margin-bottom:10px}
+  .verdict .big{font-size:40px;font-weight:800;color:#ff6b5e;line-height:1.2}
+  .verdict .sub{font-size:15px;color:#d7dce3;margin-top:8px}
+  .verdict .tags{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+  .verdict .tag{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:5px 12px;border-radius:20px;font-size:12px}
+  h2.sec{font-size:19px;font-weight:800;margin-bottom:4px;display:flex;align-items:center;gap:9px}
+  h2.sec .n{display:inline-flex;width:26px;height:26px;border-radius:7px;background:var(--ink);color:#fff;align-items:center;justify-content:center;font-size:13px}
+  .lead{font-size:13px;color:var(--sub);margin:6px 0 18px}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th{background:#f8fafc;text-align:left;padding:10px 10px;font-weight:700;color:var(--sub);border-bottom:2px solid var(--line);white-space:nowrap}
+  td{padding:10px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+  tr:last-child td{border-bottom:0}
+  .neg{color:var(--red);font-weight:700}
+  .pos{color:var(--green);font-weight:700}
+  .warn{color:var(--amber);font-weight:700}
+  .pill{display:inline-block;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:700}
+  .pill.r{background:var(--redbg);color:var(--red)}
+  .pill.g{background:var(--greenbg);color:var(--green)}
+  .pill.a{background:var(--amberbg);color:var(--amber)}
+  .pill.b{background:var(--bluebg);color:var(--blue)}
+  .bar-wrap{display:flex;align-items:center;gap:8px;min-width:150px}
+  .bar-l{width:52px;text-align:right;font-variant-numeric:tabular-nums;font-size:12px}
+  .bar{height:14px;border-radius:3px;display:inline-block}
+  .bar.pos{background:var(--green)}
+  .bar.neg{background:var(--red)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}
+  .kpi .k{background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:14px}
+  .kpi .k .v{font-size:24px;font-weight:800}
+  .kpi .k .l{font-size:12px;color:var(--sub);margin-top:2px}
+  .why{border-left:3px solid var(--purple);padding-left:18px;margin:10px 0}
+  .why .q{font-weight:800;font-size:14px;margin-bottom:3px}
+  .why .a{font-size:13px;color:var(--sub)}
+  .tree{font-family:"Consolas","Microsoft YaHei",monospace;font-size:12px;line-height:1.9;background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:18px;overflow-x:auto;white-space:pre}
+  .tree .hot{color:var(--red);font-weight:700}
+  .tree .cool{color:var(--green)}
+  .plan th{background:#f8fafc}
+  .plan .step{font-weight:800;color:var(--purple)}
+  .note{font-size:12px;color:var(--sub);background:#f8fafc;border-radius:8px;padding:12px 14px;margin-top:14px}
+  .footer{text-align:center;font-size:12px;color:var(--sub);margin-top:30px;line-height:2}
+  @media(max-width:760px){.grid2,.kpi{grid-template-columns:1fr}table{font-size:11px}th,td{padding:7px 5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <div>
+      <div class="brand">复盘分析助手 · <b>智遇</b> · 出牌记录深度复盘</div>
+      <h1>2026-12-08 出牌复盘</h1>
+      <div class="meta">数据源：10 局对局日志 + 746 条决策记录 ｜ 房间 150585 ｜ 19:26–19:39</div>
+    </div>
+    <button class="copy" onclick="copyPath()">转发报告</button>
+  </div>
+
+  <div class="card verdict">
+    <h2>复盘结论</h2>
+    <div class="big">净亏 3,810 万金币</div>
+    <div class="sub">10 局里 5 局净赚、5 局净亏：净赚的合计 +6,890 万，净亏的合计 −1.07 亿——<b>输幅是赢幅的 1.55 倍</b>。</div>
+    <div class="tags">
+      <span class="tag">主因①：听牌后胡不出（R2/R7/R8 三局合计 −7,500 万）</span>
+      <span class="tag">主因②：收益模型整场离线（746/746 决策）</span>
+      <span class="tag">主因③：风险惩罚 100% 禁用</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 class="sec"><span class="n">1</span>事实与差距</h2>
+    <div class="lead">先看清楚输在哪里：不是局数输得多，是单局失血太重。R7 一局 −4,800 万，占全部亏损的 44.9%。</div>
+    <div class="kpi">
+      <div class="k"><div class="v neg">−3,810万</div><div class="l">全场净收益</div></div>
+      <div class="k"><div class="v">10</div><div class="l">完成局数</div></div>
+      <div class="k"><div class="v neg">−4,800万</div><div class="l">最大单局亏损（R7）</div></div>
+      <div class="k"><div class="v warn">48 轮</div><div class="l">R2 听牌未胡轮数</div></div>
+    </div>
+
+    <table>
+      <thead><tr>
+        <th>局</th><th>座位</th><th>净收益</th><th>可视化</th><th>首听墙剩</th><th>听牌轮数</th><th>胡/点炮</th><th>碰 / 杠</th><th>备注</th>
+      </tr></thead>
+      <tbody>
+        <tr><td>R1</td><td>P1</td><td class="pos">+600万</td><td><div class="bar-wrap"><span class="bar-l">+600</span><span class="bar pos" style="width:25px"></span></div></td><td>46</td><td>2</td><td><span class="pill g">胡1</span></td><td>2/4 · 0/0</td><td>7万点炮胡，2倍</td></tr>
+        <tr><td>R2</td><td>P3</td><td class="neg">−1,200万</td><td><div class="bar-wrap"><span class="bar-l">−1200</span><span class="bar neg" style="width:50px"></span></div></td><td class="warn">25</td><td class="warn">48</td><td><span class="pill r">点炮1</span></td><td>0/0 · 0/0</td><td>听 48 轮没胡，点炮给 P0</td></tr>
+        <tr><td>R3</td><td>P3</td><td class="pos">+300万</td><td><div class="bar-wrap"><span class="bar-l">+300</span><span class="bar pos" style="width:12px"></span></div></td><td>50</td><td>4</td><td>跟胡</td><td>2/2 · 0/0</td><td>P2 胡 8万，跟胡 1 倍</td></tr>
+        <tr><td>R4</td><td>P0</td><td class="pos">+3,600万</td><td><div class="bar-wrap"><span class="bar-l">+3600</span><span class="bar pos" style="width:150px"></span></div></td><td>46</td><td>4</td><td><span class="pill g">自摸1</span></td><td>0/0 · 0/0</td><td>5筒门清自摸 12 倍，全场最佳</td></tr>
+        <tr><td>R5</td><td>P0</td><td class="neg">−1,400万</td><td><div class="bar-wrap"><span class="bar-l">−1400</span><span class="bar neg" style="width:58px"></span></div></td><td>37</td><td>2</td><td><span class="pill g">胡1</span></td><td>2/2 · 0/0</td><td>标记 win 但净负：先被 P1 自摸 24 倍打穿</td></tr>
+        <tr><td>R6</td><td>P3</td><td class="neg">−1,800万</td><td><div class="bar-wrap"><span class="bar-l">−1800</span><span class="bar neg" style="width:75px"></span></div></td><td class="warn">33</td><td>4</td><td><span class="pill g">胡1</span></td><td>0/2 · 2/2</td><td>三家自摸混战，被 P2 自摸 24 倍</td></tr>
+        <tr style="background:var(--redbg)"><td><b>R7</b></td><td>P2</td><td class="neg">−4,800万</td><td><div class="bar-wrap"><span class="bar-l">−4800</span><span class="bar neg" style="width:200px"></span></div></td><td>37</td><td class="warn">12</td><td><span class="pill r">拒碰4</span></td><td>0/4 · 0/0</td><td><b>最大失血</b>：4 次拒碰后 P1 自摸 3万 16 倍</td></tr>
+        <tr><td>R8</td><td>P1</td><td class="neg">−1,500万</td><td><div class="bar-wrap"><span class="bar-l">−1500</span><span class="bar neg" style="width:62px"></span></div></td><td class="warn">32</td><td class="warn">26</td><td><span class="pill r">点炮1</span></td><td>2/2 · 2/4</td><td>听 26 轮没胡，点炮给 P2（1筒 4倍）</td></tr>
+        <tr><td>R9</td><td>P3</td><td class="pos">+590万</td><td><div class="bar-wrap"><span class="bar-l">+590</span><span class="bar pos" style="width:24px"></span></div></td><td>47</td><td>2</td><td><span class="pill g">胡1</span></td><td>2/2 · 0/0</td><td>4筒中张 2 倍</td></tr>
+        <tr><td>R10</td><td>P2</td><td class="pos">+1,800万</td><td><div class="bar-wrap"><span class="bar-l">+1800</span><span class="bar pos" style="width:75px"></span></div></td><td>43</td><td>4</td><td><span class="pill g">自摸1</span></td><td>2/2 · 0/0</td><td>8条自摸 6 倍</td></tr>
+      </tbody>
+    </table>
+    <div class="note">口径说明：净收益取 GameStats「各家得分」按本局座位取值；R11 未结束不计入。R5 结算标记 win 但净收益为负，因为前置被自摸的失血大于后续胡牌收入。</div>
+  </div>
+
+  <div class="card">
+    <h2 class="sec"><span class="n">2</span>牌效层：没有乱打，但听得早、胡不出</h2>
+    <div class="lead">220 次出牌里 204 次走 FAST（92.7%），15 次走 FLUSH，退向听 0 次——牌效这一层没问题。问题在听牌质量。</div>
+    <div class="grid2">
+      <div>
+        <table>
+          <thead><tr><th>指标</th><th>数值</th><th>判定</th></tr></thead>
+          <tbody>
+            <tr><td>出牌决策</td><td>220 次</td><td>—</td></tr>
+            <tr><td>FAST 快速听牌路线</td><td>204 次（92.7%）</td><td><span class="pill g">合理</span></td></tr>
+            <tr><td>FLUSH 清一色路线</td><td>15 次（6.8%）</td><td>克制</td></tr>
+            <tr><td>出牌时向听退步</td><td>0 次</td><td><span class="pill g">零失误</span></td></tr>
+            <tr><td>选风险最高张</td><td>0 次</td><td><span class="pill a">见下方说明</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <table>
+          <thead><tr><th>听牌质量</th><th>局</th><th>证据</th></tr></thead>
+          <tbody>
+            <tr><td>首听偏晚</td><td>R2 / R6 / R8</td><td>墙剩 25 / 33 / 32</td></tr>
+            <tr><td>听牌长期不胡</td><td>R2 / R8 / R7</td><td>48 / 26 / 12 轮</td></tr>
+            <tr><td>听口窄</td><td>R1 / R4 / R7</td><td>未见的胡张仅 4 / 3 / 4 张</td></tr>
+            <tr><td>单张听（1 张）</td><td>R11</td><td>未见胡张 1 张</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="note"><b>关于「选风险最高张 = 0 次」：</b>这不是打得安全，而是 <code>disable_risk_penalty=true</code> 在 746/746 条决策里全程开启——风险压根没进决策函数。事实是 R2、R8 各点炮 1 次，都发生在听牌久攻不下之后。风险排序字段有值，但没有被用来做取舍。</div>
+  </div>
+
+  <div class="card">
+    <h2 class="sec"><span class="n">3</span>根因链：5Why 挖到系统层</h2>
+    <div class="lead">表层是「被自摸、点炮」，往下挖三层，根子在房规解析和收益模型。</div>
+    <div class="why"><div class="q">Why 1：为什么这 5 局净亏 1.07 亿？</div><div class="a">R7 被 P1 自摸 16 倍（−4,800万）、R6 被 P2 自摸 24 倍、R5 被 P1 自摸 24 倍；R2、R8 各点炮一次。</div></div>
+    <div class="why"><div class="q">Why 2：为什么对手能自摸大牌、我们能点炮？</div><div class="a">R7 在墙剩 30、28 张时 4 次拒碰，错过碰牌打断对手的机会；R2/R8 听牌 48/26 轮没胡，长期停留在听牌状态却没有换宽听口或转防守。</div></div>
+    <div class="why"><div class="q">Why 3：为什么听口窄还不换、碰牌还拒？</div><div class="a">决策层全程 <b>不知道胡一张牌值多少钱</b>：746/746 条决策 <code>win_cash_status.enabled=false</code>（room_rules_missing），<code>own_turn_cash_status=configuration_mismatch</code>。没有金币收益作标尺，只能按牌面番数做取舍。</div></div>
+    <div class="why"><div class="q">Why 4：为什么收益模型进不来？</div><div class="a">房间类型解析在 10 局里有 6 局返回「未知」，结算字段为 None；只有 R2/R6/R7/R8 识别出「公共场」。房规没加载进决策请求，收益模型无法启用。</div></div>
+    <div class="why"><div class="q">Why 5：为什么风险惩罚也没开？</div><div class="a"><code>disable_risk_penalty=true</code> 是全局配置，746/746 生效。收益模型和风险惩罚<b>同时离线</b>，机器在用纯牌面逻辑打一局真金币的牌。</div></div>
+    <div class="note"><b>根因判定：</b>不是出牌手法问题，是<b>决策系统的收益-风险双通道整场掉线</b>。表层失血（自摸/点炮）只是这个系统缺陷的结果。</div>
+  </div>
+
+  <div class="card">
+    <h2 class="sec"><span class="n">4</span>主因排序（帕累托）</h2>
+    <div class="lead">按失血金额排序，锁定前两个可行动主因。</div>
+    <table>
+      <thead><tr><th>排序</th><th>主因</th><th>涉及局</th><th>失血估算</th><th>占比</th><th>可控性</th></tr></thead>
+      <tbody>
+        <tr><td>①</td><td><b>听牌后胡不出 + 拒碰错过打断</b></td><td>R7 / R2 / R8 / R6</td><td class="neg">−8,700万</td><td>81%</td><td><span class="pill g">高</span></td></tr>
+        <tr><td>②</td><td>收益模型与风险惩罚离线</td><td>全部 10 局</td><td class="warn">放大以上所有失血</td><td>—</td><td><span class="pill g">高（配置层）</span></td></tr>
+        <tr><td>③</td><td>清一色等大牌路线切换</td><td>R6（10 次 4 番）</td><td class="warn">−1,800万</td><td>17%</td><td><span class="pill a">中</span></td></tr>
+        <tr><td>④</td><td>房型解析失败导致结算缺失</td><td>6/10 局</td><td>不可量化</td><td>—</td><td><span class="pill g">高（代码层）</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2 class="sec"><span class="n">5</span>改进计划（PDCA）</h2>
+    <div class="lead">按优先级排，每条都给动作、责任模块、时间和检查点。</div>
+    <table class="plan">
+      <thead><tr><th>#</th><th>动作（动词开头）</th><th>责任模块</th><th>时间</th><th>检查点</th></tr></thead>
+      <tbody>
+        <tr><td class="step">P1</td><td><b>修复房规加载</b>：GameEnd(wmsg=35) 房型推断加兜底，room_rules_missing 时按默认房规填充；确保 win_cash_status.enabled=true</td><td>decoder / 决策服务</td><td>下一场前</td><td>下一场 10 局中 cash_enabled ≥ 10/10；房间类型「未知」= 0 局</td></tr>
+        <tr><td class="step">P2</td><td><b>恢复风险惩罚</b>：disable_risk_penalty 改为按房规配置；点炮前强制风险校验，风险排序必须参与出牌取舍</td><td>决策服务配置</td><td>下一场前</td><td>下一场点炮 ≤ 1 次/10 局；risky 决策有实际参与记录</td></tr>
+        <tr><td class="step">P3</td><td><b>听口窄时主动换听</b>：连续 6 轮听牌未胡且未见胡张 ≤ 4 时，切换听口或转防守；单张听（1 张）立即换</td><td>出牌策略</td><td>下一场后迭代</td><td>听牌轮数 &gt; 12 的局从 3/10 降到 ≤ 1/10</td></tr>
+        <tr><td class="step">P4</td><td><b>改拒碰策略</b>：已听牌 + 碰后能换宽听口或直接胡 → 必须碰；仅「保七对」和「碰后必退向听」两种理由可拒</td><td>碰牌决策</td><td>下一场后迭代</td><td>拒碰率从 R7 的 4/4 降到 ≤ 25%；拒碰后对手 3 轮内自摸 = 0 次</td></tr>
+        <tr><td class="step">P5</td><td><b>加尾盘防守</b>：墙剩 ≤ 20 且未听牌时，风险排序优先于进张；已听牌且对手明显做大时优先打安全张</td><td>出牌策略</td><td>两周内</td><td>尾盘点炮 0 次；被自摸 16 倍以上 ≤ 1 次/10 局</td></tr>
+      </tbody>
+    </table>
+    <div class="note"><b>检查节奏：</b>下一场打完先跑本报告同款脚本（<code>破解/tests/review_20261208_deep.py</code> 改日期即可），对照 cash_enabled、拒碰率、听牌轮数三个硬指标。C 阶段看数据，A 阶段按结果调阈值。</div>
+  </div>
+
+  <div class="footer">
+    数据来源：对局日志 10 局 + 决策日志 746 条（2026-12-08 19:26–19:39）<br>
+    本地版报告：二维码需云端链接才能扫码，分享时直接发本 HTML 文件即可
+  </div>
+
+</div>
+<script>
+function copyPath(){
+  const p = 'D:\\MAJIANG\\复盘报告-20261208.html';
+  if(navigator.clipboard){navigator.clipboard.writeText(p).then(()=>alert('报告路径已复制：'+p));}
+  else{const t=document.createElement('textarea');t.value=p;document.body.appendChild(t);t.select();document.execCommand('copy');document.body.removeChild(t);alert('报告路径已复制：'+p);}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1083 @@
+{
+  "sha": "2b44d9fee01e60ee004674e91f8213c005124b72",
+  "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/2b44d9fee01e60ee004674e91f8213c005124b72",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a81c8ee121952cf06bfaf9ff9988edd8cded763c",
+      "size": 2035,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/a81c8ee121952cf06bfaf9ff9988edd8cded763c"
+    },
+    {
+      "path": ".idea",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2a2f7e6dcb7e81a82f8a5df2a0778cadbc776b7c",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/2a2f7e6dcb7e81a82f8a5df2a0778cadbc776b7c"
+    },
+    {
+      "path": ".idea/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73f69e0958611ac6e00bde95641f6699030ad235",
+      "size": 176,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/73f69e0958611ac6e00bde95641f6699030ad235"
+    },
+    {
+      "path": ".idea/deployment.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9509845278879dd6f77ea40d7fe40d62b392a879",
+      "size": 1368,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/9509845278879dd6f77ea40d7fe40d62b392a879"
+    },
+    {
+      "path": ".idea/encodings.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97626ba45445dc9f3afa66e6a149914dc39e3df6",
+      "size": 159,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/97626ba45445dc9f3afa66e6a149914dc39e3df6"
+    },
+    {
+      "path": ".idea/inspectionProfiles",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a4f405c6759117f544501f130475d1c699b85844",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/a4f405c6759117f544501f130475d1c699b85844"
+    },
+    {
+      "path": ".idea/inspectionProfiles/Project_Default.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbdc86f166e6e3ad9adbc0e7060c2bad9360250a",
+      "size": 4208,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/dbdc86f166e6e3ad9adbc0e7060c2bad9360250a"
+    },
+    {
+      "path": ".idea/inspectionProfiles/profiles_settings.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "105ce2da2d6447d11dfe32bfb846c3d5b199fc99",
+      "size": 174,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/105ce2da2d6447d11dfe32bfb846c3d5b199fc99"
+    },
+    {
+      "path": ".idea/misc.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8eaf422e39e93912179311e50d05ad11737cb193",
+      "size": 372,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/8eaf422e39e93912179311e50d05ad11737cb193"
+    },
+    {
+      "path": ".idea/modules.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f10e1ad3b2f3a7af220fe8546e7f08c0f97641d",
+      "size": 312,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/7f10e1ad3b2f3a7af220fe8546e7f08c0f97641d"
+    },
+    {
+      "path": ".idea/sichuang_mj_rl_v3_suphx-master.iml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f2301c7e40fdc51320aaed7e70234e7cebac50b",
+      "size": 562,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/3f2301c7e40fdc51320aaed7e70234e7cebac50b"
+    },
+    {
+      "path": ".idea/vcs.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94a25f7f4cb416c083d265558da75d457237d671",
+      "size": 180,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/94a25f7f4cb416c083d265558da75d457237d671"
+    },
+    {
+      "path": ".idea/webServers.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1045d6fbdd042758c802f008ac3e1b7bd51d4f73",
+      "size": 739,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/1045d6fbdd042758c802f008ac3e1b7bd51d4f73"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fceb74d46c15e9ef5c78dd6875cf6a7cf2d582fe",
+      "size": 11752,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/fceb74d46c15e9ef5c78dd6875cf6a7cf2d582fe"
+    },
+    {
+      "path": "__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "auc_record.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2889b778771a84bf0a58fa25cf5955dad3bed41",
+      "size": 1938,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/d2889b778771a84bf0a58fa25cf5955dad3bed41"
+    },
+    {
+      "path": "experience_replay",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8c81b89df2519ddc90b939e90d7c256411090460",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/8c81b89df2519ddc90b939e90d7c256411090460"
+    },
+    {
+      "path": "experience_replay/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "experience_replay/exp_feature_extract.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a6b77e58152c1a83fe47175e0807c61ef3d2f90",
+      "size": 3685,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/4a6b77e58152c1a83fe47175e0807c61ef3d2f90"
+    },
+    {
+      "path": "interface",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c9d06a80901bf07cd3173b387b07c9876c0d90d1",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/c9d06a80901bf07cd3173b387b07c9876c0d90d1"
+    },
+    {
+      "path": "interface/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "interface/sichuanMJ",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "08ddd08a994587ee849cae00e69b648af098f8a6",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/08ddd08a994587ee849cae00e69b648af098f8a6"
+    },
+    {
+      "path": "interface/sichuanMJ/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d20914011f04d07879ceb0f9f61ac88943ded1d9",
+      "size": 171,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/d20914011f04d07879ceb0f9f61ac88943ded1d9"
+    },
+    {
+      "path": "interface/sichuanMJ/bak",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "464b3f67875760fc841b313a525958f473a854d5",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/464b3f67875760fc841b313a525958f473a854d5"
+    },
+    {
+      "path": "interface/sichuanMJ/bak/SCMJ.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2be59d27ea5f21d3ae15966182092092a47754cc",
+      "size": 128807,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/2be59d27ea5f21d3ae15966182092092a47754cc"
+    },
+    {
+      "path": "interface/sichuanMJ/bak/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "interface/sichuanMJ/bak/recommond.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d48f445e896e48af2ad0b941a642357df358d03",
+      "size": 23979,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/6d48f445e896e48af2ad0b941a642357df358d03"
+    },
+    {
+      "path": "interface/sichuanMJ/bak/recommond1.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "314e02dee4692535b568cf57544d1ea78cff0f57",
+      "size": 20393,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/314e02dee4692535b568cf57544d1ea78cff0f57"
+    },
+    {
+      "path": "interface/sichuanMJ/bak/sichuanMJ.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cdae2296488c604b457c8d96a0d1898047aeee36",
+      "size": 135927,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/cdae2296488c604b457c8d96a0d1898047aeee36"
+    },
+    {
+      "path": "interface/sichuanMJ/bak/sichuanMJ_v1.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8d2adb9edda65289979e8e28481a639e0b87b8d",
+      "size": 126526,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/b8d2adb9edda65289979e8e28481a639e0b87b8d"
+    },
+    {
+      "path": "interface/sichuanMJ/lib_MJ.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6848dacf352d5195a5bd1584a623eb95e2125c7",
+      "size": 33852,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/f6848dacf352d5195a5bd1584a623eb95e2125c7"
+    },
+    {
+      "path": "interface/sichuanMJ/lib_MJ_v1.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3833d8c5c2aca89a6595972ac89220485a84089",
+      "size": 35528,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/f3833d8c5c2aca89a6595972ac89220485a84089"
+    },
+    {
+      "path": "interface/sichuanMJ/lib_MJ_zlcV2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7956a7a74d9708bda7ac39009e2a554cba854483",
+      "size": 39621,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/7956a7a74d9708bda7ac39009e2a554cba854483"
+    },
+    {
+      "path": "interface/sichuanMJ/sichuanMJ_v1.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ba4fee2e07fb29783109d237613059a5325304b",
+      "size": 115450,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/6ba4fee2e07fb29783109d237613059a5325304b"
+    },
+    {
+      "path": "interface/sichuanMJ/sichuanMJ_v2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f3bf4dfd84f3e52235de81910f2258f8e0068aa",
+      "size": 185973,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/5f3bf4dfd84f3e52235de81910f2258f8e0068aa"
+    },
+    {
+      "path": "interface/sichuanMJ/sichuanMJ_v3.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2030f738f3b7bb61f67b19a75dc815e23b9459ee",
+      "size": 69514,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/2030f738f3b7bb61f67b19a75dc815e23b9459ee"
+    },
+    {
+      "path": "interface/sichuanMJ/sichuanMJ_zlc_v2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd7c0882496a93369f5b6bac4edd198cf9edf57f",
+      "size": 142852,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/dd7c0882496a93369f5b6bac4edd198cf9edf57f"
+    },
+    {
+      "path": "interface/sichuanMJ/test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bd8ae9c0b9607d814d35ec13cbe5bde2a343a82",
+      "size": 1485,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/3bd8ae9c0b9607d814d35ec13cbe5bde2a343a82"
+    },
+    {
+      "path": "mahEnv.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be49d3bce16b1d9fbf7703848d4735e97c8fdf7d",
+      "size": 5489,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/be49d3bce16b1d9fbf7703848d4735e97c8fdf7d"
+    },
+    {
+      "path": "mah_player.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "accd5a389d4a2c07db1f043b06202889b8f9d480",
+      "size": 28937,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/accd5a389d4a2c07db1f043b06202889b8f9d480"
+    },
+    {
+      "path": "mah_state.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1cf8ec8d5f7d511eaba776802eca4f64a55d2819",
+      "size": 4138,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/1cf8ec8d5f7d511eaba776802eca4f64a55d2819"
+    },
+    {
+      "path": "mah_tool",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1e4656ce11d51ec8286835271d2b66fb38d3d92b",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/1e4656ce11d51ec8286835271d2b66fb38d3d92b"
+    },
+    {
+      "path": "mah_tool/NpEncoder.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92344c0b255a9aa6b9ca804755fa8336d20982db",
+      "size": 375,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/92344c0b255a9aa6b9ca804755fa8336d20982db"
+    },
+    {
+      "path": "mah_tool/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "380474e035b5dc5ff9007e09287af401cac9e90b",
+      "size": 23,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/380474e035b5dc5ff9007e09287af401cac9e90b"
+    },
+    {
+      "path": "mah_tool/feature_extract_v10.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ec162c1178ed61d56700a162b546158f3114968",
+      "size": 95039,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/7ec162c1178ed61d56700a162b546158f3114968"
+    },
+    {
+      "path": "mah_tool/not_ready.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b09f70e1ec50af1fe2f15b31c8cb87f6cd04ce66",
+      "size": 42589,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/b09f70e1ec50af1fe2f15b31c8cb87f6cd04ce66"
+    },
+    {
+      "path": "mah_tool/sc_hu.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef11af236031f411d4005682471e8b84b367a735",
+      "size": 13394,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/ef11af236031f411d4005682471e8b84b367a735"
+    },
+    {
+      "path": "mah_tool/shangrao_hu.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "763cc7812d0a489126910bf3d309fcf550d01d3a",
+      "size": 4869,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/763cc7812d0a489126910bf3d309fcf550d01d3a"
+    },
+    {
+      "path": "mah_tool/so_lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9ecf44501bc3362c12ee51f6f318245fc5ef2e2d",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/9ecf44501bc3362c12ee51f6f318245fc5ef2e2d"
+    },
+    {
+      "path": "mah_tool/so_lib/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "203e9bf6c46ee38c959a4183ff60f45dc64cba6c",
+      "size": 149,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/203e9bf6c46ee38c959a4183ff60f45dc64cba6c"
+    },
+    {
+      "path": "mah_tool/so_lib/effec_C.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8e33cfb1bd0702fb3960bceb1b279abad4d03c9",
+      "size": 4830,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/f8e33cfb1bd0702fb3960bceb1b279abad4d03c9"
+    },
+    {
+      "path": "mah_tool/so_lib/fan_cal.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05e66087bdc73a8105d8177a8fbc08c940027d5c",
+      "size": 6686,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/05e66087bdc73a8105d8177a8fbc08c940027d5c"
+    },
+    {
+      "path": "mah_tool/so_lib/lib_MJ.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21cd39bd7db34ba81a20e51cd0d29da4c8d3d3b1",
+      "size": 46970,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/21cd39bd7db34ba81a20e51cd0d29da4c8d3d3b1"
+    },
+    {
+      "path": "mah_tool/so_lib/shangraoMJ_v5.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d925fb54f710269a88a9a0d986d64a793eaa642",
+      "size": 83577,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/4d925fb54f710269a88a9a0d986d64a793eaa642"
+    },
+    {
+      "path": "mah_tool/so_lib/sr_xt_ph.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5c2462edbb0f0aa6216317cb413a6f74010782a",
+      "size": 12633,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/e5c2462edbb0f0aa6216317cb413a6f74010782a"
+    },
+    {
+      "path": "mah_tool/suphx_extract_features",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a3664823b459f3875d14673552728ac002a997ff",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/a3664823b459f3875d14673552728ac002a997ff"
+    },
+    {
+      "path": "mah_tool/suphx_extract_features/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7663081f91f648d6e175e42fb29d05cd5947b317",
+      "size": 266,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/7663081f91f648d6e175e42fb29d05cd5947b317"
+    },
+    {
+      "path": "mah_tool/suphx_extract_features/feature_extract.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b7f598fa64ff8ee85bc5db1a79e5e5b6e9a6a66",
+      "size": 18316,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/8b7f598fa64ff8ee85bc5db1a79e5e5b6e9a6a66"
+    },
+    {
+      "path": "mah_tool/suphx_extract_features/search_tree_ren.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dac8c191800b60d5779429b9d779d259489eead",
+      "size": 3582,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/4dac8c191800b60d5779429b9d779d259489eead"
+    },
+    {
+      "path": "mah_tool/suphx_extract_features/tool.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a1eb6c2e4b6baf7c474cc7a668d1d5ccc795151",
+      "size": 10825,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/5a1eb6c2e4b6baf7c474cc7a668d1d5ccc795151"
+    },
+    {
+      "path": "mah_tool/tool.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5470af9cb16563c3bbff62e9aba3c50bead41a1d",
+      "size": 12052,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/5470af9cb16563c3bbff62e9aba3c50bead41a1d"
+    },
+    {
+      "path": "mah_tool/tool2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b04daa6151021ff16ebe91f594311566807e6b6",
+      "size": 13292,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/6b04daa6151021ff16ebe91f594311566807e6b6"
+    },
+    {
+      "path": "mah_tool/training_recommend",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5951646e352c6b156abe6ca1d1738101716e889e",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/5951646e352c6b156abe6ca1d1738101716e889e"
+    },
+    {
+      "path": "mah_tool/training_recommend/lib_MJ.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9501421f0a81a9e7f4690c45fa46946ba275710f",
+      "size": 35941,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/9501421f0a81a9e7f4690c45fa46946ba275710f"
+    },
+    {
+      "path": "mah_tool/training_recommend/recommond.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d06e0cb8bf3657394c2c267458f3ff44ece080d0",
+      "size": 23946,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/d06e0cb8bf3657394c2c267458f3ff44ece080d0"
+    },
+    {
+      "path": "mah_tool/training_recommend/sichuanMJ_v2_3_4.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "797679e46c7cb3db31848270e5d1b1f861c37050",
+      "size": 83774,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/797679e46c7cb3db31848270e5d1b1f861c37050"
+    },
+    {
+      "path": "mah_tool/url_recommend.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "403f8ca708cbc81b0074bda73084dff8781d87db",
+      "size": 25986,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/403f8ca708cbc81b0074bda73084dff8781d87db"
+    },
+    {
+      "path": "mah_tool/\u63a5\u53e3\u8bf4\u660e.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ed5dd5252b8044bfce62a2502e4ffeb04fea17a",
+      "size": 1255,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/1ed5dd5252b8044bfce62a2502e4ffeb04fea17a"
+    },
+    {
+      "path": "mahjong.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd32826de16f56973ec5da5ed2c90914c133c4b7",
+      "size": 83424,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/dd32826de16f56973ec5da5ed2c90914c133c4b7"
+    },
+    {
+      "path": "sbln_learning",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e86056f7f33fb464c77624d9c24accacb9ebc6b8",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/e86056f7f33fb464c77624d9c24accacb9ebc6b8"
+    },
+    {
+      "path": "sbln_learning/PPO2OnServer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12e544803be27d78ddcdc058bd92ddb2e2242d65",
+      "size": 40973,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/12e544803be27d78ddcdc058bd92ddb2e2242d65"
+    },
+    {
+      "path": "sbln_learning/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60da0c91468f7f5aa784be6da79435ec3a151c4a",
+      "size": 47,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/60da0c91468f7f5aa784be6da79435ec3a151c4a"
+    },
+    {
+      "path": "sbln_learning/custom_policy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "00b8302f14befb23ac871eda53d3d47973317d1b",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/00b8302f14befb23ac871eda53d3d47973317d1b"
+    },
+    {
+      "path": "sbln_learning/custom_policy/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4af408768025e874251c896be85ca1d7e4cfdf57",
+      "size": 29,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/4af408768025e874251c896be85ca1d7e4cfdf57"
+    },
+    {
+      "path": "sbln_learning/custom_policy/keras",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4710e9d8b0a64cb1b74f4b4e46b4a7149b473ccd",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/4710e9d8b0a64cb1b74f4b4e46b4a7149b473ccd"
+    },
+    {
+      "path": "sbln_learning/custom_policy/keras/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "878982e51a2db2beff9d6383ad57231bb455d9db",
+      "size": 28,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/878982e51a2db2beff9d6383ad57231bb455d9db"
+    },
+    {
+      "path": "sbln_learning/custom_policy/keras/resnet50_policy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f92922140b1f18b27526656010d5c117fc65b7e3",
+      "size": 12107,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/f92922140b1f18b27526656010d5c117fc65b7e3"
+    },
+    {
+      "path": "sbln_learning/custom_policy/keras/resnet50_policy_new.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5498bb29de7cf8273f944bc2547cc4b95014686",
+      "size": 7975,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/a5498bb29de7cf8273f944bc2547cc4b95014686"
+    },
+    {
+      "path": "sbln_learning/custom_policy/keras/self_policy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96c68a8e11293aedf6212d6ef1c24b8fc9836171",
+      "size": 12838,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/96c68a8e11293aedf6212d6ef1c24b8fc9836171"
+    },
+    {
+      "path": "sbln_learning/custom_policy/tf",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "460862b6c0c43e783f7fca9da5dfe4bca1ba8b8b",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/460862b6c0c43e783f7fca9da5dfe4bca1ba8b8b"
+    },
+    {
+      "path": "sbln_learning/custom_policy/tf/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba1daf2fe13f73a3b60c54ff8f9e58bcf0be8626",
+      "size": 36,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/ba1daf2fe13f73a3b60c54ff8f9e58bcf0be8626"
+    },
+    {
+      "path": "sbln_learning/custom_policy/tf/resnet101_policy_tf.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fd7a2d2a69995330e937b28321903766857cdad",
+      "size": 10986,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/7fd7a2d2a69995330e937b28321903766857cdad"
+    },
+    {
+      "path": "sbln_learning/custom_policy/tf/resnet18_policy_tf.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2d2cad9e98b2684d2e3bb192594e4d85c918faa",
+      "size": 7789,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/a2d2cad9e98b2684d2e3bb192594e4d85c918faa"
+    },
+    {
+      "path": "sbln_learning/custom_policy/tf/resnet34_policy_tf.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cac438a76a82e13c6a201252645798fa27113bb",
+      "size": 7915,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/4cac438a76a82e13c6a201252645798fa27113bb"
+    },
+    {
+      "path": "sbln_learning/custom_policy/tf/resnet50_policy_tf.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09bfe590c541a61d5075efc6cfae66073f6ce3e6",
+      "size": 7755,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/09bfe590c541a61d5075efc6cfae66073f6ce3e6"
+    },
+    {
+      "path": "sbln_learning/custom_policy/tf/resnet50_policy_tf_bk.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "410a032e026601850ad14fd5b0a39a7d4496a8c1",
+      "size": 6399,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/410a032e026601850ad14fd5b0a39a7d4496a8c1"
+    },
+    {
+      "path": "sbln_learning/training_files",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "94257de81d9d4309d25a725a7905fd7ac4d61768",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/94257de81d9d4309d25a725a7905fd7ac4d61768"
+    },
+    {
+      "path": "sbln_learning/training_files/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bbe76369ea0e4330523a3d9613102802c195f1f",
+      "size": 168,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/6bbe76369ea0e4330523a3d9613102802c195f1f"
+    },
+    {
+      "path": "sbln_learning/training_files/imitation_learning_ppo.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0867ddfd161f7a899e537a08d0d4a35525faa215",
+      "size": 1059,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/0867ddfd161f7a899e537a08d0d4a35525faa215"
+    },
+    {
+      "path": "sbln_learning/training_files/plotjson.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41eb0a5c2ab36141b8fcf12730a30c08cb9c6b0a",
+      "size": 9803,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/41eb0a5c2ab36141b8fcf12730a30c08cb9c6b0a"
+    },
+    {
+      "path": "sbln_learning/training_files/ppo2_our_entCoef0.005_Analysis_of_each_index_start0_end2000_sqrtR_1_our.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ab7b2006b0e3021027b95acee7bcc8abdeac006",
+      "size": 1029253,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/9ab7b2006b0e3021027b95acee7bcc8abdeac006"
+    },
+    {
+      "path": "sbln_learning/training_files/pretrain",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "631d005f0e71ea3b1e2de3c62239c2ecdfb1a544",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/631d005f0e71ea3b1e2de3c62239c2ecdfb1a544"
+    },
+    {
+      "path": "sbln_learning/training_files/pretrain/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "sbln_learning/training_files/pretrain/pretrain_model_with_experts.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "778072cb9be32416e93242ffbbd243c5a908ccd6",
+      "size": 1298,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/778072cb9be32416e93242ffbbd243c5a908ccd6"
+    },
+    {
+      "path": "sbln_learning/training_files/pretrain/pretrain_model_with_experts_ppo2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00fd618e952fdcbf61786d884752c822732f009d",
+      "size": 2299,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/00fd618e952fdcbf61786d884752c822732f009d"
+    },
+    {
+      "path": "sbln_learning/training_files/pretrain/pretrain_model_with_experts_ppo2_res18tf.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73bdf072533ce75a0589f4c3277a00bad8551284",
+      "size": 2552,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/73bdf072533ce75a0589f4c3277a00bad8551284"
+    },
+    {
+      "path": "sbln_learning/training_files/pretrain/pretrain_model_with_experts_ppo2_res18tf_adjust_superParams.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ccb9aff7c87b8438e213178ae5a2b80b1c0b0748",
+      "size": 3286,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/ccb9aff7c87b8438e213178ae5a2b80b1c0b0748"
+    },
+    {
+      "path": "sbln_learning/training_files/pretrain/pretrain_model_with_experts_ppo2_res34tf.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bccb85d7bd93e1e63de9ac5fabb0c0d8123c8d0",
+      "size": 1961,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/8bccb85d7bd93e1e63de9ac5fabb0c0d8123c8d0"
+    },
+    {
+      "path": "sbln_learning/training_files/progress.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2667bc090cb18b77ab37ff87b7ed487286b9f354",
+      "size": 2646850,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/2667bc090cb18b77ab37ff87b7ed487286b9f354"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "206eaf0e9f8731f06f682bd83e8cdb403435f595",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/206eaf0e9f8731f06f682bd83e8cdb403435f595"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/adjust_approxkl",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "42bc70637d4ded61a6e687a8650f4258c5fc7d08",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/42bc70637d4ded61a6e687a8650f4258c5fc7d08"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/adjust_approxkl/train_ppo2_with_resnet101.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6780cdd87b7b8c99708e2d184b0324c1abe3eb76",
+      "size": 5399,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/6780cdd87b7b8c99708e2d184b0324c1abe3eb76"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/adjust_approxkl/train_ppo2_with_resnet101_nd.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e319a6b004297872102d6999d9d1809f6af849e0",
+      "size": 5385,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/e319a6b004297872102d6999d9d1809f6af849e0"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/adjust_ent",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4a97811ccf1cf755190f18a026eeea07c87c396e",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/4a97811ccf1cf755190f18a026eeea07c87c396e"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/adjust_ent/train_ppo2_with_resnet101.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "011a534afe13fdf596b74275d40fce0b1062bb1e",
+      "size": 10397,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/011a534afe13fdf596b74275d40fce0b1062bb1e"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/adjust_ent/train_ppo2_with_resnet101_nd.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0c532f2a1eecc4b60d59fec5d3d8d6dd4652a7b",
+      "size": 6009,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/b0c532f2a1eecc4b60d59fec5d3d8d6dd4652a7b"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/adjust_ent_and_approxkl",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "374aafe21cea81343b7c221bdb22a8ccfbde8562",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/374aafe21cea81343b7c221bdb22a8ccfbde8562"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/adjust_ent_and_approxkl/train_ppo2_with_resnet101.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ceea9906a1c70fc71b7b07a07c18a6494f9afa53",
+      "size": 6016,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/ceea9906a1c70fc71b7b07a07c18a6494f9afa53"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/only_data_nd",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "12f05f2369155d4360cd83a84b495f8fab578c98",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/12f05f2369155d4360cd83a84b495f8fab578c98"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/only_data_nd/train_ppo2_with_resnet101_nd.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2e75fc2fd10729604af27cdf72bb8fe8a87032c",
+      "size": 5374,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/a2e75fc2fd10729604af27cdf72bb8fe8a87032c"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_log",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "649e65bcbb08348a11f28129ff476001f2684e2b",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/649e65bcbb08348a11f28129ff476001f2684e2b"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_log/SAVETIME-2022-06-16-11-32",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ccdcbd7dafb3a762102316294c072597baad297e",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/ccdcbd7dafb3a762102316294c072597baad297e"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_log/SAVETIME-2022-06-16-11-32/log.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60c4dc8e26b3d4ba24164bf306898a687f90f7cd",
+      "size": 13075105,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/60c4dc8e26b3d4ba24164bf306898a687f90f7cd"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_log/SAVETIME-2022-06-16-11-32/progress.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb6bafc102a65829401f5bd322004d819993df6e",
+      "size": 9632768,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/bb6bafc102a65829401f5bd322004d819993df6e"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_log/SAVETIME-2022-06-16-11-53",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bcbeb423c633715bf858a0c0a426b9bbb673a90f",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/bcbeb423c633715bf858a0c0a426b9bbb673a90f"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_log/SAVETIME-2022-06-16-11-53/log.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7767a34faed56ef7eb53dd6bfeb082859c4b0081",
+      "size": 11825742,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/7767a34faed56ef7eb53dd6bfeb082859c4b0081"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_log/SAVETIME-2022-06-16-11-53/progress.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c35761f217374c59f81112f4e11239696859517f",
+      "size": 8719046,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/c35761f217374c59f81112f4e11239696859517f"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_log/SAVETIME-2022-07-13-14-44",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3a2e4ce7a30269425e9f5f63681dc99edfe23b9b",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/3a2e4ce7a30269425e9f5f63681dc99edfe23b9b"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_log/SAVETIME-2022-07-13-14-44/log.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "905893c48cae2f1b4a3ec7420cfccf5210845c49",
+      "size": 3463187,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/905893c48cae2f1b4a3ec7420cfccf5210845c49"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_log/SAVETIME-2022-07-13-14-44/progress.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4915c871f43139f5220ac3c19c6758a9cf91273a",
+      "size": 2539633,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/4915c871f43139f5220ac3c19c6758a9cf91273a"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_log/SAVETIME-2022-07-13-16-29",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bb5c7b47cd4c9d34979e0a34841b9052708440bb",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/bb5c7b47cd4c9d34979e0a34841b9052708440bb"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_log/SAVETIME-2022-07-13-16-29/log.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb2012abd5062103c14d4588c6a4a918295b444a",
+      "size": 3497377,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/bb2012abd5062103c14d4588c6a4a918295b444a"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_log/SAVETIME-2022-07-13-16-29/progress.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39828b88e5aa70eb2375f92053476a8b1731764b",
+      "size": 2570701,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/39828b88e5aa70eb2375f92053476a8b1731764b"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_ppo2_with_resnet101.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14d2249c12e88233e658126804315aafcddd5b43",
+      "size": 11175,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/14d2249c12e88233e658126804315aafcddd5b43"
+    },
+    {
+      "path": "sbln_learning/training_files/train_from_saveModel/train_ppo2_with_resnet101_nd.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "459d34004a253792c118b2a1e6fcea44cb9ae56e",
+      "size": 5375,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/459d34004a253792c118b2a1e6fcea44cb9ae56e"
+    },
+    {
+      "path": "sbln_learning/training_files/train_with_raw",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bd9f88fe069a251a886d787b9333eae9e73cbd16",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/bd9f88fe069a251a886d787b9333eae9e73cbd16"
+    },
+    {
+      "path": "sbln_learning/training_files/train_with_raw/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "704db5dbb08481a513086037a1ea459542cc0bf0",
+      "size": 84,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/704db5dbb08481a513086037a1ea459542cc0bf0"
+    },
+    {
+      "path": "sbln_learning/training_files/train_with_raw/train_ppo1_with_resnet50.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2556c171c685a5ab0f43ec18e510fe0a3ef3c8c5",
+      "size": 708,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/2556c171c685a5ab0f43ec18e510fe0a3ef3c8c5"
+    },
+    {
+      "path": "sbln_learning/training_files/train_with_raw/train_ppo2_with_resnet101.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d63996d41d3c79a26294359699b2f0e21487b7eb",
+      "size": 5210,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/d63996d41d3c79a26294359699b2f0e21487b7eb"
+    },
+    {
+      "path": "sbln_learning/training_files/train_with_raw/train_ppo2_with_resnet18.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1218caaf4c3b3200fc26bcb20954c125db1005c",
+      "size": 4220,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/c1218caaf4c3b3200fc26bcb20954c125db1005c"
+    },
+    {
+      "path": "sbln_learning/training_files/train_with_raw/train_ppo2_with_resnet34.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa96726b04e8f5d1c3b9b53f41b89c9d51006770",
+      "size": 4206,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/fa96726b04e8f5d1c3b9b53f41b89c9d51006770"
+    },
+    {
+      "path": "sbln_learning/training_files/train_with_raw/train_ppo2_with_resnet50.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8b47b27cf665e9ab56e2ec233e01a7c5fff0b75",
+      "size": 4243,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/b8b47b27cf665e9ab56e2ec233e01a7c5fff0b75"
+    },
+    {
+      "path": "test_",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9307016fd57f5c0577294da4cfd412ff57b8b1a0",
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/trees/9307016fd57f5c0577294da4cfd412ff57b8b1a0"
+    },
+    {
+      "path": "test_/model_winRate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67acbcf842e80ce09bb77f59a8b91686f0cbc375",
+      "size": 2756,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/67acbcf842e80ce09bb77f59a8b91686f0cbc375"
+    },
+    {
+      "path": "test_/read_npy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ff76e6452157344bd91703fd71171e2696c607a",
+      "size": 3328,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/9ff76e6452157344bd91703fd71171e2696c607a"
+    },
+    {
+      "path": "test_/test_env.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f236f3c44a3b41bd9784493fe23734f5960f9a4b",
+      "size": 1960,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/f236f3c44a3b41bd9784493fe23734f5960f9a4b"
+    },
+    {
+      "path": "test_/whiteBox.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b27f262f3abcd2bb6301ac905e5d66a5059fed00",
+      "size": 6873,
+      "url": "https://api.github.com/repos/daydream-wjh/sichuan-mahjong-rl/git/blobs/b27f262f3abcd2bb6301ac905e5d66a5059fed00"
+    }
+  ],
+  "truncated": false
+}

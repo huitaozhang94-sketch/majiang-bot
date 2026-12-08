@@ -1,0 +1,1798 @@
+{
+  "summary": [
+    {
+      "round": 1,
+      "seat": 1,
+      "my_indices": [
+        [
+          "1",
+          35
+        ]
+      ],
+      "ting_detail": [
+        {
+          "remain": 46,
+          "tile": "Tile(tiao,9)",
+          "status": "ready",
+          "unseen": 4,
+          "display": "听口共4张公开未见。\n6万未见2张，模型估计墙内1.0张\n7万未见2张，模型估计墙内1.0张",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,9)",
+              "shanten": 0,
+              "unseen_pool": 76,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.19812155342076032,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": {
+              "label": "Tile(tiao,8)",
+              "shanten": 1,
+              "unseen_pool": 76,
+              "live_outs": 14,
+              "draw_horizon": 4,
+              "outs_kind": "进入合法活听的进张未见张",
+              "self_draw_chance": null,
+              "improvement_chance": 0.18421052631578946,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。一向听仅计能进入合法活听的进张；更远只算结构改善，未清定缺不代表可胡。"
+            },
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 46,
+          "tile": "Tile(tiao,9)",
+          "status": "ready",
+          "unseen": 4,
+          "display": "听口共4张公开未见。\n6万未见2张，模型估计墙内1.0张\n7万未见2张，模型估计墙内1.0张",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,9)",
+              "shanten": 0,
+              "unseen_pool": 76,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.19812155342076032,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": {
+              "label": "Tile(tiao,8)",
+              "shanten": 1,
+              "unseen_pool": 76,
+              "live_outs": 14,
+              "draw_horizon": 4,
+              "outs_kind": "进入合法活听的进张未见张",
+              "self_draw_chance": null,
+              "improvement_chance": 0.18421052631578946,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。一向听仅计能进入合法活听的进张；更远只算结构改善，未清定缺不代表可胡。"
+            },
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        }
+      ],
+      "result": "win",
+      "net": 6000000,
+      "scores": [
+        0,
+        6000000,
+        0,
+        -6000000
+      ],
+      "room": "未知",
+      "events": [
+        {
+          "kind": "点炮",
+          "winner": "P1",
+          "tile": "7万",
+          "loser": "P3"
+        }
+      ],
+      "my_hu": [
+        {
+          "kind": "点炮",
+          "winner": "P1",
+          "tile": "7万",
+          "loser": "P3"
+        }
+      ],
+      "my_dianpao": [],
+      "decisions": 35,
+      "discards": 10,
+      "peng": "2/4",
+      "gang": "0/0",
+      "guo": 0,
+      "hu": "2/2",
+      "first_ting_remain": 46,
+      "ting_decisions": 2,
+      "routes": {
+        "FAST": 10
+      },
+      "target_fans": {
+        "1": 10
+      },
+      "risk_cases": 10,
+      "risky": [],
+      "risky_n": 0,
+      "cash_enabled": 0,
+      "cash_disabled": 35,
+      "cash_reason": [
+        [
+          "room_rules_missing",
+          35
+        ]
+      ],
+      "own_cash": [
+        [
+          "configuration_mismatch",
+          35
+        ]
+      ],
+      "disable_risk_penalty": [
+        [
+          "True",
+          35
+        ]
+      ]
+    },
+    {
+      "round": 2,
+      "seat": 3,
+      "my_indices": [
+        [
+          "3",
+          223
+        ],
+        [
+          "-1",
+          3
+        ]
+      ],
+      "ting_detail": [
+        {
+          "remain": 25,
+          "tile": "Tile(tong,5)",
+          "status": "ready",
+          "unseen": 7,
+          "display": "听口共7张公开未见。\n4万未见4张，模型估计墙内1.6张\n7万未见3张，模型估计墙内1.4张",
+          "chance": {
+            "selected": {
+              "label": "Tile(tong,5)",
+              "shanten": 0,
+              "unseen_pool": 58,
+              "live_outs": 7,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.41098828576142565,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": {
+              "label": "Tile(wan,8)",
+              "shanten": 1,
+              "unseen_pool": 58,
+              "live_outs": 18,
+              "draw_horizon": 4,
+              "outs_kind": "进入合法活听的进张未见张",
+              "self_draw_chance": null,
+              "improvement_chance": 0.3103448275862069,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。一向听仅计能进入合法活听的进张；更远只算结构改善，未清定缺不代表可胡。"
+            },
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 25,
+          "tile": "Tile(tong,5)",
+          "status": "ready",
+          "unseen": 7,
+          "display": "听口共7张公开未见。\n4万未见4张，模型估计墙内1.6张\n7万未见3张，模型估计墙内1.4张",
+          "chance": {
+            "selected": {
+              "label": "Tile(tong,5)",
+              "shanten": 0,
+              "unseen_pool": 58,
+              "live_outs": 7,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.41098828576142565,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": {
+              "label": "Tile(wan,8)",
+              "shanten": 1,
+              "unseen_pool": 58,
+              "live_outs": 18,
+              "draw_horizon": 4,
+              "outs_kind": "进入合法活听的进张未见张",
+              "self_draw_chance": null,
+              "improvement_chance": 0.3103448275862069,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。一向听仅计能进入合法活听的进张；更远只算结构改善，未清定缺不代表可胡。"
+            },
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 21,
+          "tile": "Tile(tiao,8)",
+          "status": "ready",
+          "unseen": 7,
+          "display": "听口共7张公开未见。\n4万未见4张，后期牌河仍未露面，可能留在暗手，模型估计墙内1.4张\n7万未见3张，后期牌河仍未露面，可能留在暗手，模型估计墙内1.2张",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,8)",
+              "shanten": 0,
+              "unseen_pool": 54,
+              "live_outs": 7,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.4360017833935702,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        }
+      ],
+      "result": "lose",
+      "net": -12000000,
+      "scores": [
+        12000000,
+        9000000,
+        -9000000,
+        -12000000
+      ],
+      "room": "公共场",
+      "events": [
+        {
+          "kind": "点炮",
+          "winner": "P0",
+          "tile": "6万",
+          "loser": "P3"
+        },
+        {
+          "kind": "点炮",
+          "winner": "P2",
+          "tile": "3万",
+          "loser": "P1"
+        }
+      ],
+      "my_hu": [],
+      "my_dianpao": [
+        {
+          "kind": "点炮",
+          "winner": "P0",
+          "tile": "6万",
+          "loser": "P3"
+        }
+      ],
+      "decisions": 226,
+      "discards": 62,
+      "peng": "0/0",
+      "gang": "0/0",
+      "guo": 0,
+      "hu": "0/0",
+      "first_ting_remain": 25,
+      "ting_decisions": 48,
+      "routes": {
+        "FAST": 62
+      },
+      "target_fans": {
+        "1": 62
+      },
+      "risk_cases": 62,
+      "risky": [],
+      "risky_n": 0,
+      "cash_enabled": 0,
+      "cash_disabled": 226,
+      "cash_reason": [
+        [
+          "room_rules_missing",
+          226
+        ]
+      ],
+      "own_cash": [
+        [
+          "configuration_mismatch",
+          226
+        ]
+      ],
+      "disable_risk_penalty": [
+        [
+          "True",
+          226
+        ]
+      ]
+    },
+    {
+      "round": 3,
+      "seat": 3,
+      "my_indices": [
+        [
+          "3",
+          40
+        ],
+        [
+          "-1",
+          2
+        ]
+      ],
+      "ting_detail": [
+        {
+          "remain": 50,
+          "tile": "Tile(wan,1)",
+          "status": "ready",
+          "unseen": 4,
+          "display": "听口共4张公开未见。\n8万未见4张，模型估计墙内2.2张",
+          "chance": {
+            "selected": {
+              "label": "Tile(wan,1)",
+              "shanten": 0,
+              "unseen_pool": 68,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.21980881278510767,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": {
+              "label": "Tile(tong,8)",
+              "shanten": 1,
+              "unseen_pool": 68,
+              "live_outs": 9,
+              "draw_horizon": 4,
+              "outs_kind": "进入合法活听的进张未见张",
+              "self_draw_chance": null,
+              "improvement_chance": 0.1323529411764706,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。一向听仅计能进入合法活听的进张；更远只算结构改善，未清定缺不代表可胡。"
+            },
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 50,
+          "tile": "Tile(wan,1)",
+          "status": "ready",
+          "unseen": 4,
+          "display": "听口共4张公开未见。\n8万未见4张，模型估计墙内2.2张",
+          "chance": {
+            "selected": {
+              "label": "Tile(wan,1)",
+              "shanten": 0,
+              "unseen_pool": 68,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.21980881278510767,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": {
+              "label": "Tile(tong,8)",
+              "shanten": 1,
+              "unseen_pool": 68,
+              "live_outs": 9,
+              "draw_horizon": 4,
+              "outs_kind": "进入合法活听的进张未见张",
+              "self_draw_chance": null,
+              "improvement_chance": 0.1323529411764706,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。一向听仅计能进入合法活听的进张；更远只算结构改善，未清定缺不代表可胡。"
+            },
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 46,
+          "tile": "Tile(tiao,2)",
+          "status": "ready",
+          "unseen": 4,
+          "display": "听口共4张公开未见。\n8万未见4张，模型估计墙内2.1张",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,2)",
+              "shanten": 0,
+              "unseen_pool": 64,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.23252530784921066,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        }
+      ],
+      "result": "win",
+      "net": 3000000,
+      "scores": [
+        -27000000,
+        0,
+        24000000,
+        3000000
+      ],
+      "room": "未知",
+      "events": [
+        {
+          "kind": "点炮",
+          "winner": "P2",
+          "tile": "8万",
+          "loser": "P0"
+        }
+      ],
+      "my_hu": [],
+      "my_dianpao": [],
+      "decisions": 42,
+      "discards": 8,
+      "peng": "2/2",
+      "gang": "0/0",
+      "guo": 0,
+      "hu": "2/2",
+      "first_ting_remain": 50,
+      "ting_decisions": 4,
+      "routes": {
+        "FAST": 8
+      },
+      "target_fans": {
+        "1": 8
+      },
+      "risk_cases": 8,
+      "risky": [],
+      "risky_n": 0,
+      "cash_enabled": 0,
+      "cash_disabled": 42,
+      "cash_reason": [
+        [
+          "room_rules_missing",
+          42
+        ]
+      ],
+      "own_cash": [
+        [
+          "configuration_mismatch",
+          42
+        ]
+      ],
+      "disable_risk_penalty": [
+        [
+          "True",
+          42
+        ]
+      ]
+    },
+    {
+      "round": 4,
+      "seat": 0,
+      "my_indices": [
+        [
+          "0",
+          39
+        ],
+        [
+          "-1",
+          3
+        ]
+      ],
+      "ting_detail": [
+        {
+          "remain": 46,
+          "tile": "Tile(tiao,7)",
+          "status": "ready",
+          "unseen": 3,
+          "display": "听口共3张公开未见。\n6筒未见2张，模型估计墙内1.3张\n4条未见1张，暗区凑不齐345条，模型估计墙内0.6张",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,7)",
+              "shanten": 0,
+              "unseen_pool": 76,
+              "live_outs": 3,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.15163584637268857,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": {
+              "label": "Tile(tong,2)",
+              "shanten": 1,
+              "unseen_pool": 76,
+              "live_outs": 7,
+              "draw_horizon": 4,
+              "outs_kind": "进入合法活听的进张未见张",
+              "self_draw_chance": null,
+              "improvement_chance": 0.09210526315789473,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。一向听仅计能进入合法活听的进张；更远只算结构改善，未清定缺不代表可胡。"
+            },
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 46,
+          "tile": "Tile(tiao,7)",
+          "status": "ready",
+          "unseen": 3,
+          "display": "听口共3张公开未见。\n6筒未见2张，模型估计墙内1.3张\n4条未见1张，暗区凑不齐345条，模型估计墙内0.6张",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,7)",
+              "shanten": 0,
+              "unseen_pool": 76,
+              "live_outs": 3,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.15163584637268857,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": {
+              "label": "Tile(tong,2)",
+              "shanten": 1,
+              "unseen_pool": 76,
+              "live_outs": 7,
+              "draw_horizon": 4,
+              "outs_kind": "进入合法活听的进张未见张",
+              "self_draw_chance": null,
+              "improvement_chance": 0.09210526315789473,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。一向听仅计能进入合法活听的进张；更远只算结构改善，未清定缺不代表可胡。"
+            },
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 44,
+          "tile": "Tile(tong,6)",
+          "status": "ready",
+          "unseen": 6,
+          "display": "听口共6张公开未见。\n5筒未见2张，模型估计墙内1.3张\n8筒未见4张，模型估计墙内2.7张",
+          "chance": {
+            "selected": {
+              "label": "Tile(tong,6)",
+              "shanten": 0,
+              "unseen_pool": 71,
+              "live_outs": 6,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.30319512985843466,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": {
+              "label": "Tile(tong,7)",
+              "shanten": 0,
+              "unseen_pool": 71,
+              "live_outs": 3,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.1618406088706149,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        }
+      ],
+      "result": "win",
+      "net": 36000000,
+      "scores": [
+        36000000,
+        -12000000,
+        -12000000,
+        -12000000
+      ],
+      "room": "未知",
+      "events": [
+        {
+          "kind": "自摸",
+          "winner": "P0",
+          "tile": "5筒",
+          "loser": null
+        }
+      ],
+      "my_hu": [
+        {
+          "kind": "自摸",
+          "winner": "P0",
+          "tile": "5筒",
+          "loser": null
+        }
+      ],
+      "my_dianpao": [],
+      "decisions": 42,
+      "discards": 8,
+      "peng": "0/0",
+      "gang": "0/0",
+      "guo": 0,
+      "hu": "2/2",
+      "first_ting_remain": 46,
+      "ting_decisions": 4,
+      "routes": {
+        "FAST": 8
+      },
+      "target_fans": {
+        "1": 8
+      },
+      "risk_cases": 8,
+      "risky": [],
+      "risky_n": 0,
+      "cash_enabled": 0,
+      "cash_disabled": 42,
+      "cash_reason": [
+        [
+          "room_rules_missing",
+          42
+        ]
+      ],
+      "own_cash": [
+        [
+          "configuration_mismatch",
+          42
+        ]
+      ],
+      "disable_risk_penalty": [
+        [
+          "True",
+          42
+        ]
+      ]
+    },
+    {
+      "round": 5,
+      "seat": 0,
+      "my_indices": [
+        [
+          "0",
+          55
+        ]
+      ],
+      "ting_detail": [
+        {
+          "remain": 37,
+          "tile": "Tile(tiao,5)",
+          "status": "ready",
+          "unseen": 4,
+          "display": "听口共4张公开未见。\n7筒未见2张\n9筒未见2张\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,5)",
+              "shanten": 0,
+              "unseen_pool": 59,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.2506360875889314,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 37,
+          "tile": "Tile(tiao,5)",
+          "status": "ready",
+          "unseen": 4,
+          "display": "听口共4张公开未见。\n7筒未见2张\n9筒未见2张\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,5)",
+              "shanten": 0,
+              "unseen_pool": 59,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.2506360875889314,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        }
+      ],
+      "result": "win",
+      "net": -14000000,
+      "scores": [
+        -14000000,
+        72000000,
+        -30000000,
+        -28000000
+      ],
+      "room": "未知",
+      "events": [
+        {
+          "kind": "自摸",
+          "winner": "P1",
+          "tile": "3筒",
+          "loser": null
+        },
+        {
+          "kind": "自摸",
+          "winner": "P0",
+          "tile": "9筒",
+          "loser": null
+        }
+      ],
+      "my_hu": [
+        {
+          "kind": "自摸",
+          "winner": "P0",
+          "tile": "9筒",
+          "loser": null
+        }
+      ],
+      "my_dianpao": [],
+      "decisions": 55,
+      "discards": 16,
+      "peng": "2/2",
+      "gang": "0/0",
+      "guo": 0,
+      "hu": "2/2",
+      "first_ting_remain": 37,
+      "ting_decisions": 2,
+      "routes": {
+        "FAST": 16
+      },
+      "target_fans": {
+        "1": 16
+      },
+      "risk_cases": 16,
+      "risky": [],
+      "risky_n": 0,
+      "cash_enabled": 0,
+      "cash_disabled": 55,
+      "cash_reason": [
+        [
+          "room_rules_missing",
+          55
+        ]
+      ],
+      "own_cash": [
+        [
+          "configuration_mismatch",
+          55
+        ]
+      ],
+      "disable_risk_penalty": [
+        [
+          "True",
+          55
+        ]
+      ]
+    },
+    {
+      "round": 6,
+      "seat": 3,
+      "my_indices": [
+        [
+          "3",
+          63
+        ],
+        [
+          "-1",
+          3
+        ]
+      ],
+      "ting_detail": [
+        {
+          "remain": 33,
+          "tile": "Tile(tiao,2)",
+          "status": "ready",
+          "unseen": 3,
+          "display": "听口共3张公开未见。\n4筒未见3张\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,2)",
+              "shanten": 0,
+              "unseen_pool": 70,
+              "live_outs": 3,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.16404822798684682,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 33,
+          "tile": "Tile(tiao,2)",
+          "status": "ready",
+          "unseen": 3,
+          "display": "听口共3张公开未见。\n4筒未见3张\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,2)",
+              "shanten": 0,
+              "unseen_pool": 70,
+              "live_outs": 3,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.16404822798684682,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 30,
+          "tile": "Tile(tiao,1)",
+          "status": "ready",
+          "unseen": 3,
+          "display": "听口共3张公开未见。\n4筒未见3张\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,1)",
+              "shanten": 0,
+              "unseen_pool": 68,
+              "live_outs": 3,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.1686487349349508,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        }
+      ],
+      "result": "lose",
+      "net": -18000000,
+      "scores": [
+        6000000,
+        -60000000,
+        72000000,
+        -18000000
+      ],
+      "room": "公共场",
+      "events": [
+        {
+          "kind": "自摸",
+          "winner": "P2",
+          "tile": "3条",
+          "loser": null
+        },
+        {
+          "kind": "自摸",
+          "winner": "P0",
+          "tile": "2万",
+          "loser": null
+        },
+        {
+          "kind": "自摸",
+          "winner": "P3",
+          "tile": "4筒",
+          "loser": null
+        }
+      ],
+      "my_hu": [
+        {
+          "kind": "自摸",
+          "winner": "P3",
+          "tile": "4筒",
+          "loser": null
+        }
+      ],
+      "my_dianpao": [],
+      "decisions": 66,
+      "discards": 16,
+      "peng": "0/2",
+      "gang": "2/2",
+      "guo": 0,
+      "hu": "2/0",
+      "first_ting_remain": 33,
+      "ting_decisions": 4,
+      "routes": {
+        "FAST": 6,
+        "FLUSH": 10
+      },
+      "target_fans": {
+        "1": 6,
+        "4": 10
+      },
+      "risk_cases": 16,
+      "risky": [],
+      "risky_n": 0,
+      "cash_enabled": 0,
+      "cash_disabled": 66,
+      "cash_reason": [
+        [
+          "room_rules_missing",
+          66
+        ]
+      ],
+      "own_cash": [
+        [
+          "configuration_mismatch",
+          66
+        ]
+      ],
+      "disable_risk_penalty": [
+        [
+          "True",
+          66
+        ]
+      ]
+    },
+    {
+      "round": 7,
+      "seat": 2,
+      "my_indices": [
+        [
+          "2",
+          52
+        ]
+      ],
+      "ting_detail": [
+        {
+          "remain": 37,
+          "tile": "Tile(tiao,3)",
+          "status": "ready",
+          "unseen": 4,
+          "display": "听口共4张公开未见。\n5筒未见4张\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,3)",
+              "shanten": 0,
+              "unseen_pool": 76,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.19812155342076032,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 37,
+          "tile": "Tile(tiao,3)",
+          "status": "ready",
+          "unseen": 4,
+          "display": "听口共4张公开未见。\n5筒未见4张\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,3)",
+              "shanten": 0,
+              "unseen_pool": 76,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.19812155342076032,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 35,
+          "tile": "Tile(tong,4)",
+          "status": "ready",
+          "unseen": 6,
+          "display": "听口共6张公开未见。\n5筒未见4张\n8筒未见2张\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(tong,4)",
+              "shanten": 0,
+              "unseen_pool": 74,
+              "live_outs": 6,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.2922244065404397,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": {
+              "label": "Tile(tong,7)",
+              "shanten": 0,
+              "unseen_pool": 74,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.20313377239867703,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        }
+      ],
+      "result": "lose",
+      "net": -48000000,
+      "scores": [
+        0,
+        42000000,
+        -48000000,
+        6000000
+      ],
+      "room": "公共场",
+      "events": [
+        {
+          "kind": "点炮",
+          "winner": "P3",
+          "tile": "1条",
+          "loser": "P0"
+        },
+        {
+          "kind": "点炮",
+          "winner": "P0",
+          "tile": "7条",
+          "loser": "P1"
+        },
+        {
+          "kind": "自摸",
+          "winner": "P1",
+          "tile": "3万",
+          "loser": null
+        }
+      ],
+      "my_hu": [],
+      "my_dianpao": [],
+      "decisions": 52,
+      "discards": 24,
+      "peng": "0/4",
+      "gang": "0/0",
+      "guo": 4,
+      "hu": "0/0",
+      "first_ting_remain": 37,
+      "ting_decisions": 12,
+      "routes": {
+        "FAST": 24
+      },
+      "target_fans": {
+        "1": 24
+      },
+      "risk_cases": 24,
+      "risky": [],
+      "risky_n": 0,
+      "cash_enabled": 0,
+      "cash_disabled": 52,
+      "cash_reason": [
+        [
+          "room_rules_missing",
+          52
+        ]
+      ],
+      "own_cash": [
+        [
+          "configuration_mismatch",
+          52
+        ]
+      ],
+      "disable_risk_penalty": [
+        [
+          "True",
+          52
+        ]
+      ]
+    },
+    {
+      "round": 8,
+      "seat": 1,
+      "my_indices": [
+        [
+          "1",
+          77
+        ],
+        [
+          "-1",
+          2
+        ]
+      ],
+      "ting_detail": [
+        {
+          "remain": 32,
+          "tile": "Tile(wan,1)",
+          "status": "ready",
+          "unseen": 5,
+          "display": "听口共5张公开未见。\n2筒未见2张\n5筒未见3张\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(wan,1)",
+              "shanten": 0,
+              "unseen_pool": 68,
+              "live_outs": 5,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.26857076198603846,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 32,
+          "tile": "Tile(wan,1)",
+          "status": "ready",
+          "unseen": 5,
+          "display": "听口共5张公开未见。\n2筒未见2张\n5筒未见3张\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(wan,1)",
+              "shanten": 0,
+              "unseen_pool": 68,
+              "live_outs": 5,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.26857076198603846,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 32,
+          "tile": "Tile(wan,1)",
+          "status": "ready",
+          "unseen": 5,
+          "display": "听口共5张公开未见。\n2筒未见2张\n5筒未见3张\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(wan,1)",
+              "shanten": 0,
+              "unseen_pool": 68,
+              "live_outs": 5,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.26857076198603846,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        }
+      ],
+      "result": "lose",
+      "net": -15000000,
+      "scores": [
+        39000000,
+        -15000000,
+        -9000000,
+        -15000000
+      ],
+      "room": "公共场",
+      "events": [
+        {
+          "kind": "自摸",
+          "winner": "P0",
+          "tile": "3条",
+          "loser": null
+        },
+        {
+          "kind": "点炮",
+          "winner": "P3",
+          "tile": "2万",
+          "loser": "P2"
+        },
+        {
+          "kind": "点炮",
+          "winner": "P2",
+          "tile": "1筒",
+          "loser": "P1"
+        }
+      ],
+      "my_hu": [],
+      "my_dianpao": [
+        {
+          "kind": "点炮",
+          "winner": "P2",
+          "tile": "1筒",
+          "loser": "P1"
+        }
+      ],
+      "decisions": 79,
+      "discards": 40,
+      "peng": "2/2",
+      "gang": "2/4",
+      "guo": 0,
+      "hu": "0/0",
+      "first_ting_remain": 32,
+      "ting_decisions": 26,
+      "routes": {
+        "FAST": 40
+      },
+      "target_fans": {
+        "1": 40
+      },
+      "risk_cases": 40,
+      "risky": [],
+      "risky_n": 0,
+      "cash_enabled": 0,
+      "cash_disabled": 79,
+      "cash_reason": [
+        [
+          "room_rules_missing",
+          79
+        ]
+      ],
+      "own_cash": [
+        [
+          "configuration_mismatch",
+          79
+        ]
+      ],
+      "disable_risk_penalty": [
+        [
+          "True",
+          79
+        ]
+      ]
+    },
+    {
+      "round": 9,
+      "seat": 3,
+      "my_indices": [
+        [
+          "3",
+          40
+        ],
+        [
+          "-1",
+          2
+        ]
+      ],
+      "ting_detail": [
+        {
+          "remain": 47,
+          "tile": "Tile(tong,8)",
+          "status": "ready",
+          "unseen": 4,
+          "display": "听口共4张公开未见。\n4筒未见4张\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(tong,8)",
+              "shanten": 0,
+              "unseen_pool": 74,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.20313377239867703,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 47,
+          "tile": "Tile(tong,8)",
+          "status": "ready",
+          "unseen": 4,
+          "display": "听口共4张公开未见。\n4筒未见4张\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(tong,8)",
+              "shanten": 0,
+              "unseen_pool": 74,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.20313377239867703,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        }
+      ],
+      "result": "win",
+      "net": 5900000,
+      "scores": [
+        -12000000,
+        12000000,
+        -5900000,
+        5900000
+      ],
+      "room": "未知",
+      "events": [
+        {
+          "kind": "点炮",
+          "winner": "P1",
+          "tile": "7条",
+          "loser": "P0"
+        },
+        {
+          "kind": "点炮",
+          "winner": "P3",
+          "tile": "4筒",
+          "loser": "P2"
+        }
+      ],
+      "my_hu": [
+        {
+          "kind": "点炮",
+          "winner": "P3",
+          "tile": "4筒",
+          "loser": "P2"
+        }
+      ],
+      "my_dianpao": [],
+      "decisions": 42,
+      "discards": 8,
+      "peng": "2/2",
+      "gang": "0/0",
+      "guo": 0,
+      "hu": "2/2",
+      "first_ting_remain": 47,
+      "ting_decisions": 2,
+      "routes": {
+        "FLUSH": 5,
+        "null": 1,
+        "FAST": 2
+      },
+      "target_fans": {
+        "4": 5,
+        "null": 1,
+        "1": 2
+      },
+      "risk_cases": 8,
+      "risky": [],
+      "risky_n": 0,
+      "cash_enabled": 0,
+      "cash_disabled": 42,
+      "cash_reason": [
+        [
+          "room_rules_missing",
+          42
+        ]
+      ],
+      "own_cash": [
+        [
+          "configuration_mismatch",
+          42
+        ]
+      ],
+      "disable_risk_penalty": [
+        [
+          "True",
+          42
+        ]
+      ]
+    },
+    {
+      "round": 10,
+      "seat": 2,
+      "my_indices": [
+        [
+          "2",
+          33
+        ],
+        [
+          "-1",
+          3
+        ]
+      ],
+      "ting_detail": [
+        {
+          "remain": 43,
+          "tile": "Tile(wan,6)",
+          "status": "ready",
+          "unseen": 4,
+          "display": "听口共4张公开未见。\n8条未见4张，模型估计墙内2.7张",
+          "chance": {
+            "selected": {
+              "label": "Tile(wan,6)",
+              "shanten": 0,
+              "unseen_pool": 82,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.18446193955610446,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 43,
+          "tile": "Tile(wan,6)",
+          "status": "ready",
+          "unseen": 4,
+          "display": "听口共4张公开未见。\n8条未见4张，模型估计墙内2.7张",
+          "chance": {
+            "selected": {
+              "label": "Tile(wan,6)",
+              "shanten": 0,
+              "unseen_pool": 82,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.18446193955610446,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 39,
+          "tile": "Tile(tong,4)",
+          "status": "ready",
+          "unseen": 4,
+          "display": "听口共4张公开未见。\n8条未见4张，模型估计墙内2.5张",
+          "chance": {
+            "selected": {
+              "label": "Tile(tong,4)",
+              "shanten": 0,
+              "unseen_pool": 78,
+              "live_outs": 4,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.19334980808665025,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": null,
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        }
+      ],
+      "result": "win",
+      "net": 18000000,
+      "scores": [
+        -6000000,
+        -6000000,
+        18000000,
+        -6000000
+      ],
+      "room": "未知",
+      "events": [
+        {
+          "kind": "自摸",
+          "winner": "P2",
+          "tile": "8条",
+          "loser": null
+        }
+      ],
+      "my_hu": [
+        {
+          "kind": "自摸",
+          "winner": "P2",
+          "tile": "8条",
+          "loser": null
+        }
+      ],
+      "my_dianpao": [],
+      "decisions": 36,
+      "discards": 10,
+      "peng": "2/2",
+      "gang": "0/0",
+      "guo": 0,
+      "hu": "4/2",
+      "first_ting_remain": 43,
+      "ting_decisions": 4,
+      "routes": {
+        "FAST": 10
+      },
+      "target_fans": {
+        "1": 10
+      },
+      "risk_cases": 10,
+      "risky": [],
+      "risky_n": 0,
+      "cash_enabled": 0,
+      "cash_disabled": 36,
+      "cash_reason": [
+        [
+          "room_rules_missing",
+          36
+        ]
+      ],
+      "own_cash": [
+        [
+          "configuration_mismatch",
+          36
+        ]
+      ],
+      "disable_risk_penalty": [
+        [
+          "True",
+          36
+        ]
+      ]
+    },
+    {
+      "round": 11,
+      "seat": null,
+      "my_indices": [
+        [
+          "0",
+          68
+        ],
+        [
+          "-1",
+          3
+        ]
+      ],
+      "ting_detail": [
+        {
+          "remain": 40,
+          "tile": "Tile(tiao,1)",
+          "status": "ready",
+          "unseen": 1,
+          "display": "听口共1张公开未见。\n7万未见1张，暗区678万最多1组，对手仍可能留68万搭子\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,1)",
+              "shanten": 0,
+              "unseen_pool": 64,
+              "live_outs": 1,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.0625,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": {
+              "label": "Tile(wan,9)",
+              "shanten": 1,
+              "unseen_pool": 64,
+              "live_outs": 14,
+              "draw_horizon": 4,
+              "outs_kind": "进入合法活听的进张未见张",
+              "self_draw_chance": null,
+              "improvement_chance": 0.21875,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。一向听仅计能进入合法活听的进张；更远只算结构改善，未清定缺不代表可胡。"
+            },
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 40,
+          "tile": "Tile(tiao,1)",
+          "status": "ready",
+          "unseen": 1,
+          "display": "听口共1张公开未见。\n7万未见1张，暗区678万最多1组，对手仍可能留68万搭子\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,1)",
+              "shanten": 0,
+              "unseen_pool": 64,
+              "live_outs": 1,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.0625,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": {
+              "label": "Tile(wan,9)",
+              "shanten": 1,
+              "unseen_pool": 64,
+              "live_outs": 14,
+              "draw_horizon": 4,
+              "outs_kind": "进入合法活听的进张未见张",
+              "self_draw_chance": null,
+              "improvement_chance": 0.21875,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。一向听仅计能进入合法活听的进张；更远只算结构改善，未清定缺不代表可胡。"
+            },
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        },
+        {
+          "remain": 40,
+          "tile": "Tile(tiao,1)",
+          "status": "ready",
+          "unseen": 1,
+          "display": "听口共1张公开未见。\n7万未见1张，暗区678万最多1组，对手仍可能留68万搭子\n已胡玩家的暗牌也会占张，墙内余量未知。",
+          "chance": {
+            "selected": {
+              "label": "Tile(tiao,1)",
+              "shanten": 0,
+              "unseen_pool": 64,
+              "live_outs": 1,
+              "draw_horizon": 4,
+              "outs_kind": "合法胡牌未见张",
+              "self_draw_chance": 0.0625,
+              "improvement_chance": null,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。听口保持不变。"
+            },
+            "alternative": {
+              "label": "Tile(wan,9)",
+              "shanten": 1,
+              "unseen_pool": 64,
+              "live_outs": 14,
+              "draw_horizon": 4,
+              "outs_kind": "进入合法活听的进张未见张",
+              "self_draw_chance": null,
+              "improvement_chance": 0.21875,
+              "assumption": "公开未见牌含对手暗手，不等于牌墙；假设均匀无放回抽样。本家摸牌窗口最多4次，按当前活跃人数轮转，不预测碰杠或胡牌改变轮转；不含他人放炮，不是实际胜率。一向听仅计能进入合法活听的进张；更远只算结构改善，未清定缺不代表可胡。"
+            },
+            "basis": "公开未见牌条件模型；不含对手放炮；不是实际胜率"
+          }
+        }
+      ],
+      "result": null,
+      "net": null,
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "room": null,
+      "events": [
+        {
+          "kind": "点炮",
+          "winner": "P3",
+          "tile": "1万",
+          "loser": "P1"
+        }
+      ],
+      "my_hu": [],
+      "my_dianpao": [],
+      "decisions": 71,
+      "discards": 18,
+      "peng": "2/2",
+      "gang": "0/0",
+      "guo": 0,
+      "hu": "0/0",
+      "first_ting_remain": 40,
+      "ting_decisions": 8,
+      "routes": {
+        "FAST": 18
+      },
+      "target_fans": {
+        "1": 18
+      },
+      "risk_cases": 18,
+      "risky": [],
+      "risky_n": 0,
+      "cash_enabled": 0,
+      "cash_disabled": 71,
+      "cash_reason": [
+        [
+          "room_rules_missing",
+          71
+        ]
+      ],
+      "own_cash": [
+        [
+          "configuration_mismatch",
+          71
+        ]
+      ],
+      "disable_risk_penalty": [
+        [
+          "True",
+          71
+        ]
+      ]
+    }
+  ],
+  "global": {
+    "total_decisions": 746,
+    "actions": [
+      [
+        "wait",
+        436
+      ],
+      [
+        "discard",
+        220
+      ],
+      [
+        "huanpai",
+        30
+      ],
+      [
+        "peng",
+        14
+      ],
+      [
+        "hu",
+        12
+      ],
+      [
+        "dingquewan",
+        10
+      ],
+      [
+        "dingquetong",
+        6
+      ],
+      [
+        "dingquetiao",
+        6
+      ],
+      [
+        "gang",
+        4
+      ],
+      [
+        "zimo",
+        4
+      ],
+      [
+        "guo",
+        4
+      ]
+    ],
+    "routes": [
+      [
+        "FAST",
+        204
+      ],
+      [
+        "FLUSH",
+        15
+      ],
+      [
+        null,
+        1
+      ]
+    ],
+    "target_fans": [
+      [
+        "1",
+        204
+      ],
+      [
+        "4",
+        15
+      ],
+      [
+        "None",
+        1
+      ]
+    ],
+    "cash_enabled": 0,
+    "cash_disabled": 746,
+    "cash_reasons": [
+      [
+        "room_rules_missing",
+        746
+      ]
+    ],
+    "own_cash": [
+      [
+        "configuration_mismatch",
+        746
+      ]
+    ],
+    "risk_penalty_disabled": 746,
+    "net_sum": -38100000,
+    "win_rounds": 5,
+    "lose_rounds": 5
+  },
+  "decision_counts": {
+    "1": 35,
+    "2": 226,
+    "3": 42,
+    "4": 42,
+    "5": 55,
+    "6": 66,
+    "7": 52,
+    "8": 79,
+    "9": 42,
+    "10": 36,
+    "11": 71
+  }
+}

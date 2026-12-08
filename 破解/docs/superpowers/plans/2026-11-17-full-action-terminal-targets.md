@@ -1,0 +1,13 @@
+# Complete terminal targets for unfinished large-hand and meld decisions
+
+The active goal and live policy are unchanged. v1/v2/v3 failed their overall root-calibration gates. Repeatedly fitting ready-only inputs cannot establish the unready large-hand/fast-win or immediate peng/gang/guo decisions requested by the user.
+
+Add a separate, disabled-by-default target collector. Keep all prior source manifests, models, frozen teacher and unused final validation deals intact. Register96 train and32 calibration factual games776000–776127. A bounded first16-game pilot is only a data-integrity check, not policy validation; do not tune a policy on the pilot's outcomes and call later same-cohort data independent.
+
+The initial pilot was stopped after review found actor=ordinal modulo4 confounded with the seed modulo4 dealer. Its two completed games and source are retained with a rejection marker. Use the newfull-action-targets-v2 collector with predetermined actor=(seed modulo4 + floor(ordinal/4) modulo4) modulo4. This covers all16(dealer, relative-role) combinations in the first16 games and32 of each relative role over128. Record dealer and relative role; regression-test the assignment before collecting. Training seeds can be reused under this outcome-independent correction; they are not independent policy evaluation data.
+
+For that predetermined actor, sample its first eligible clean discard pool containing at least one unready continuation, first own-turn kong pool and first meld-response pool. Each pool contains ALL legal actions, including pass/peng when gang is legal and ALL legal follow-up discard alternatives on own turns. Never decline an offered selfdraw as a side effect of this collector. Do not silently substitute baseline top choices for legal alternatives or use future outcomes to pick roots.
+
+Force one action, then continue ALL actors with the same full frozen native policy to terminal. A peng branch naturally includes a subsequent legal discard; a kong branch includes the replacement, cash payments, future wins/refunds/taxes. Verify physical tile and ledger conservation and match the baseline-action branch's full action suffix and terminal score to the factual game. Any mismatch invalidates the cohort; do not skip bad seeds.
+
+Use complete incremental future cash, Hu and deal-in labels already defined byterminal_targets. Retain public observations, legal candidates, baseline action and frozen source hashes. These are training labels, not live EV estimates or proof of improved29-game results. This unit adds missing action coverage; policy features, fitting, fresh paired policy evaluation and real-room evidence remain necessary before updating the robot.

@@ -1,0 +1,55 @@
+# === 大体积运行/实验数据（不进版本库）===
+/自动麻将-V3.zip
+/解包/
+/破解/runtime/
+/破解/diagnostics/
+/破解/backups/
+/破解/artifacts/
+/破解/flue_scan/
+/破解/native_ui/
+/破解/py312/
+/破解/dist/
+/破解/.tools/
+/破解/logs/
+/破解/frames/
+/破解/data/unknown_samples/
+
+# === 二进制与运行时产物 ===
+*.pyc
+*.pyd
+*.dll
+*.exe
+*.so
+__pycache__/
+
+# === 日志与决策转储 ===
+*.log
+*.log.*
+*.jsonl
+
+# === 大体积数据/转储 ===
+/破解/srv/pool_all.json
+/破解/srv/pool_1121_1122.json
+/破解/srv_out.txt
+/破解/uiprobe/desk_now.bmp
+*.bmp
+
+# === 模型 / 证书 / 媒体 ===
+*.enc
+*.enc.ver
+*.onnx
+*.onnx.data
+*.bin
+*.pkl
+*.pt
+*.npy
+*.npz
+*.png
+*.jpg
+*.jpeg
+*.pem
+*.ico
+
+# === 编辑器 / 系统 ===
+.DS_Store
+Thumbs.db

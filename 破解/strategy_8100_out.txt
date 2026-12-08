@@ -1,0 +1,370 @@
+Strategy service listening on 127.0.0.1:8100
+127.0.0.1 - - [19/Nov/2026 19:48:51] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:48:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:48:54] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:48:54] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:48:54] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:48:55] "POST /decide_state HTTP/1.1" 200 -
+  >> discard Tile(tong,2)
+127.0.0.1 - - [19/Nov/2026 19:48:56] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:48:57] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(tong,2)
+127.0.0.1 - - [19/Nov/2026 19:48:57] "POST /decide_state HTTP/1.1" 200 -
+  >> discard Tile(tong,2)
+127.0.0.1 - - [19/Nov/2026 19:48:58] "POST /decide_state HTTP/1.1" 200 -
+  >> discard Tile(tong,2)
+127.0.0.1 - - [19/Nov/2026 19:48:58] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:48:59] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:00] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:49:00] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:00] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:00] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:01] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:01] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:01] "POST /decide_state HTTP/1.1" 200 -
+  >> discard Tile(tong,2)
+127.0.0.1 - - [19/Nov/2026 19:49:02] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:49:03] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:04] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:04] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:05] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:06] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:49:06] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:06] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:07] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:07] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:07] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:08] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:08] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:09] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:49:09] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:09] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:09] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:10] "POST /decide_state HTTP/1.1" 200 -
+  >> discard Tile(wan,9)
+127.0.0.1 - - [19/Nov/2026 19:49:11] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:49:12] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(wan,9)
+127.0.0.1 - - [19/Nov/2026 19:49:12] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:13] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:13] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:14] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:14] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:14] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:15] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:49:15] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:15] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:16] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:16] "POST /decide_state HTTP/1.1" 200 -
+  >> discard Tile(wan,3)
+127.0.0.1 - - [19/Nov/2026 19:49:17] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:49:18] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:19] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:49:19] "POST /decide_state HTTP/1.1" 200 -
+  >> hu Tile(tong,6)
+127.0.0.1 - - [19/Nov/2026 19:49:20] "POST /decide_state HTTP/1.1" 200 -
+  >> hu Tile(tong,6)
+127.0.0.1 - - [19/Nov/2026 19:49:21] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:49:21] "POST /heartbeat HTTP/1.1" 404 -
+  >> hu Tile(tong,6)
+127.0.0.1 - - [19/Nov/2026 19:49:21] "POST /decide_state HTTP/1.1" 200 -
+  >> hu Tile(tong,6)
+127.0.0.1 - - [19/Nov/2026 19:49:22] "POST /decide_state HTTP/1.1" 200 -
+  >> hu Tile(tong,6)
+127.0.0.1 - - [19/Nov/2026 19:49:22] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:49:24] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:49:27] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:49:30] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:49:33] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:49:36] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:49:39] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:49:42] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:49:45] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:49:48] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:49:51] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:49:54] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:49:57] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:50:00] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:50:02] "POST /upload-sample HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:50:02] "POST /upload-sample HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:50:03] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:50:06] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:50:10] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:50:13] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(wan,1)
+127.0.0.1 - - [19/Nov/2026 19:50:14] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:50:16] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:17] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:50:19] "POST /heartbeat HTTP/1.1" 404 -
+  >> dingquetiao 
+127.0.0.1 - - [19/Nov/2026 19:50:20] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:50:22] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(tong,2)
+127.0.0.1 - - [19/Nov/2026 19:50:24] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:50:25] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:26] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:50:28] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:28] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:30] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:50:31] "POST /heartbeat HTTP/1.1" 404 -
+  >> peng Tile(wan,9)
+127.0.0.1 - - [19/Nov/2026 19:50:31] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:50:34] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(tong,1)
+127.0.0.1 - - [19/Nov/2026 19:50:34] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:50:37] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:38] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:50:40] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:50:43] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(wan,8)
+127.0.0.1 - - [19/Nov/2026 19:50:44] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:50:46] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:47] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:48] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:50:49] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:50] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:51] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:51] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:50:52] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:52] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:52] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:53] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:54] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:54] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:50:55] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(tiao,3)
+127.0.0.1 - - [19/Nov/2026 19:50:55] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:56] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:50:57] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:50:58] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(wan,1)
+127.0.0.1 - - [19/Nov/2026 19:50:58] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:01] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:02] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:04] "POST /heartbeat HTTP/1.1" 404 -
+  >> gang Tile(wan,9)
+127.0.0.1 - - [19/Nov/2026 19:51:04] "POST /decide_state HTTP/1.1" 200 -
+  >> gang Tile(wan,9)
+127.0.0.1 - - [19/Nov/2026 19:51:05] "POST /decide_state HTTP/1.1" 200 -
+  >> gang Tile(wan,9)
+127.0.0.1 - - [19/Nov/2026 19:51:07] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:07] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:08] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:10] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:10] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:12] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:13] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:13] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:14] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:14] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:15] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:16] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:16] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:16] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:17] "POST /decide_state HTTP/1.1" 200 -
+  >> peng Tile(wan,4)
+127.0.0.1 - - [19/Nov/2026 19:51:17] "POST /decide_state HTTP/1.1" 200 -
+  >> peng Tile(wan,4)
+127.0.0.1 - - [19/Nov/2026 19:51:18] "POST /decide_state HTTP/1.1" 200 -
+  >> peng Tile(wan,4)
+127.0.0.1 - - [19/Nov/2026 19:51:18] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:19] "POST /heartbeat HTTP/1.1" 404 -
+  >> peng Tile(wan,4)
+127.0.0.1 - - [19/Nov/2026 19:51:19] "POST /decide_state HTTP/1.1" 200 -
+  >> peng Tile(wan,4)
+127.0.0.1 - - [19/Nov/2026 19:51:20] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:20] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:22] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:22] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:23] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:23] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:24] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:25] "POST /heartbeat HTTP/1.1" 404 -
+  >> gang Tile(wan,9)
+127.0.0.1 - - [19/Nov/2026 19:51:26] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:27] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:28] "POST /heartbeat HTTP/1.1" 404 -
+  >> guo 
+127.0.0.1 - - [19/Nov/2026 19:51:30] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:31] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:31] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:32] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:32] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:33] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:33] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:34] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:36] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:37] "POST /heartbeat HTTP/1.1" 404 -
+  >> gang Tile(wan,9)
+127.0.0.1 - - [19/Nov/2026 19:51:38] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:40] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(tiao,1)
+127.0.0.1 - - [19/Nov/2026 19:51:41] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:43] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(wan,8)
+127.0.0.1 - - [19/Nov/2026 19:51:45] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:46] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:47] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:48] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:49] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(wan,6)
+127.0.0.1 - - [19/Nov/2026 19:51:50] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:52] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:52] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:53] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:55] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:55] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:55] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:51:56] "POST /decide_state HTTP/1.1" 200 -
+  >> discard Tile(wan,8)
+127.0.0.1 - - [19/Nov/2026 19:51:58] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:51:58] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(wan,8)
+127.0.0.1 - - [19/Nov/2026 19:51:59] "POST /decide_state HTTP/1.1" 200 -
+  >> discard Tile(wan,8)
+127.0.0.1 - - [19/Nov/2026 19:52:01] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:52:01] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:02] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:02] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:52:04] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(wan,3)
+127.0.0.1 - - [19/Nov/2026 19:52:05] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:06] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:06] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:52:07] "POST /heartbeat HTTP/1.1" 404 -
+  >> hu 
+127.0.0.1 - - [19/Nov/2026 19:52:07] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:52:10] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:52:13] "POST /upload-sample HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:52:13] "POST /upload-sample HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:52:13] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:52:16] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:52:19] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:52:22] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:52:25] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:52:29] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:52:32] "POST /heartbeat HTTP/1.1" 404 -
+127.0.0.1 - - [19/Nov/2026 19:52:35] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:38] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:52:38] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:40] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:52:41] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:41] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:43] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:44] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:52:44] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:45] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:47] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:52:47] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(tiao,5)
+127.0.0.1 - - [19/Nov/2026 19:52:48] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:49] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:50] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:52:50] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:50] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:51] "POST /decide_state HTTP/1.1" 200 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:52] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:52:53] "POST /heartbeat HTTP/1.1" 404 -
+  >> discard Tile(tong,1)
+127.0.0.1 - - [19/Nov/2026 19:52:54] "POST /decide_state HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 19:52:56] "POST /heartbeat HTTP/1.1" 404 -
+  >> wait 
+127.0.0.1 - - [19/Nov/2026 19:52:56] "POST /decide_state HTTP/1.1" 200 -

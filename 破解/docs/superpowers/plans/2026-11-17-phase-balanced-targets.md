@@ -1,0 +1,11 @@
+# Cover late decisions without inventing new independent games
+
+Train-only public coverage explains a concrete scope gap: among188 sampled training roots, discard_ev has77 early/14 middle/0 late, meld_response64/8/2, own_kong8/12/3. Buckets are publicly defined by remaining wall:early>=36,middle18–35,late0–17. This does not prove the gap causes losses, but the current first-kind sample cannot validate late unready decisions.
+
+Replay the SAME128 factual games with the same balanced assigned actors and full frozen native policy;96 train/32 calibration identities stay unchanged. Require the whole factual action hash and all final scores to match the existing audited game before producing any expanded targets. New pre-outcome sampling key is(kind,phase_bucket), not kind alone. Sample the first eligible root per key. No new hidden-world/independent-game claim.
+
+Reuse existing labels for identical previously audited roots only after public observation, action pool/baseline, private simulation root digest and baseline suffix all match. New roots force each complete legal action then run the same full native policy to terminal. Physical inventory, historical kong liability and incremental cash identities remain mandatory; baseline suffix and terminal score must match the factual game. Report reused branches and newly simulated branches separately; never count reused labels as fresh simulations.
+
+Bind old data to its existingaudit-128 SHA and each previously audited raw-game SHA before reuse. Newcollector/source/phase helper are independently versioned; preserve the old models and rejection results. Start16-game pilot, validate its added phase coverage and provenance, then expand. Any source/trajectory mismatch invalidates the cohort; do not drop seeds or restart with favorable samples.
+
+The nonlinear model remains rejected at training CV(79.5293 vszero79.4135); its calibration success path was unused and is not certified in the old source. A separate guarded v2 entry and audited_cohort helper now verify raw calibration files against the PREVIOUS audit and bind its hash; preflight128 files passes without refitting. Use that guard in subsequent learning. All new phase labels remain training/calibration data; untouched complete-policy development/final and actual-room evidence remain required.

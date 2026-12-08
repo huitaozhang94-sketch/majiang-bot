@@ -1,0 +1,42 @@
+{
+  "_readme": [
+    "远程 hook 偏移表（顶替 https://mj.3xyou.club/hook-offsets）",
+    "键 = RadiumWMPF 版本号，值 = 『0x偏移』字符串 或 {offset, abi, hdr_check} 对象",
+    "abi 可选: framev1 (默认) / classic / RAW",
+    "hdr_check 可选: sess0 (默认) / byte7",
+    "新增微信版本时，在这里加一行，重启本地服务即可，不用改代码"
+  ],
+  "20005": "0x3a8c500",
+  "20079": "0x3a95a80",
+  "20089": "0x3a96060",
+  "25715": {
+    "offset": "0x5766ae0",
+    "abi": "framev1",
+    "hdr_check": "sess0"
+  },
+  "26073": {
+    "offset": "0x58338B0",
+    "abi": "framev1",
+    "hdr_check": "sess0"
+  },
+  "26502": {
+    "offset": "0x5ca28e0",
+    "abi": "framev1",
+    "hdr_check": "sess0"
+  },
+  "26503": {
+    "offset": "0x5d58d50",
+    "abi": "framev1",
+    "hdr_check": "sess0"
+  },
+  "26134": {
+    "offset": "0x5d58d50",
+    "abi": "framev1",
+    "hdr_check": "sess0"
+  },
+  "17673": {
+    "offset": "0x58338B0",
+    "abi": "framev1",
+    "hdr_check": "sess0"
+  }
+}

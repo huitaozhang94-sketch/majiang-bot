@@ -1,0 +1,21 @@
+# Value learning for unready discards and immediate meld decisions
+
+The goal remains full-policy net above100 per equal29 games; existing Hu/deal-in and real-room criteria remain. Do not replace it with label counts or root MSE. Previous turn made concrete progress: v3 was evaluated/rejected, all-action data coverage added, actor/dealer confounding corrected and16-game/202-branch pilot audited. The128-game collector is live; poll its recorded handles instead of restarting on an observation timeout.
+
+## Fixed model inputs
+
+Use the new balanced full-action cohort96 train/32 calibration only after its complete source/ledger/trajectory audit. Do not alter the frozen original teacher or prior model source. Add new modules for this feature family and fitting.
+
+For every legal candidate, use action_successors public shape projections. Peng includes all required legal follow-up discards; gang is a13-equivalent pre-replacement shape, bu-gang is explicitly conditional on no rob-kong. No invented replacement tile or unconditional kong receipts. The real complete native-policy terminal label, including rob-kong and subsequent kong refunds, remains the target.
+
+Features: action and kong-kind flags; structural risk of discarding the proposed tile (including bu-gang exposure); required peng-followup discard risk range; min/mean/max of legal successor shape measures (shanten, live stock and wait values, closed/seven-pair/flush/middle/straight/triplet material and remaining lack); public conditional kong payment units; root active players, wall horizon, opponent public threat, cap/selfdraw/pass-rule evidence. Add fixed context×action/shape interactions because root centering removes common constants. Minima/maxima of different shape measures may come from different follow-up discards; they are only features, not a joint achievable optimum or calibrated chance. Uniform wait-hit/income calculations are explicitly finite-horizon features, not actual probabilities or net EV.
+
+## Fit and evidence boundaries
+
+The initial registeredvalue-model-v1 was rejected before fitting: its replacement draw window had not deducted the immediate replacement's wall consumption. Its protocol/source are retained. value-model-v2 usesmin(cap,1+floor((remaining-1)/(active+1))) for a pending replacement, rejects zero remaining wall, and carries an explicit feature-version identifier. A regression covers4 tiles/3 opponents (one own draw),5 tiles (two), and changed active counts. This correction did not read calibration outcomes or change any terminal labels.
+
+The v2 entry then completed train-only CV but failed calibration setup because a duplicate dictionary key overwrote the calibration seed list with prose. Its source, failure and observed CV scores are retained; no calibration features were read. v3 separatescalibration_policy fromcalibration, validates exact disjoint seed lists during registration, and exits with a checked source/data/cache rejection before touching calibration if training CV fails. The failed-CV and overwritten-seed regressions must both pass. The current full-action linear family already has CV evidence against it; correcting the entry is not a policy improvement claim.
+
+Start with root-centered regularized complete-return regression, equal hands/roots/actions; record zero-advantage comparator. Four shuffled whole-training-deal folds, pre-register L2[10,100,1000], choose minimum heldout centered MSE (tie stronger penalty). Then one root-calibration evaluation on32 separate deals. These are training-policy branch labels, not independent full-policy performance. All-zero-root games stay in cohort integrity/coverage counts but have no invented action labels.
+
+Freeze feature code, model, rule/consent scope and action-ranking behavior before exact zero-control and fresh complete-policy development/final testing. Prior771000 development/772000 final seeds remain unused and should not be inspected before eligibility. No actual native update until whole-policy incremental improvement passes and room rules/manual consent are certified; missing rule evidence must cause fallback. Extend models only with fresh versioned evidence, never silently overwrite rejected experiment artifacts.

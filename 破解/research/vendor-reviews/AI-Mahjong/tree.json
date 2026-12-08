@@ -1,0 +1,1362 @@
+{
+  "sha": "ffa86fb6257bfa0040a7771708f62849fb37ae01",
+  "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/ffa86fb6257bfa0040a7771708f62849fb37ae01",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87a87dd00d0b05e340d7bfe85cae1532115c6366",
+      "size": 59,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/87a87dd00d0b05e340d7bfe85cae1532115c6366"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "main",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "99efa15bd15329e316885a4c4b30c8b77a8ad80c",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/99efa15bd15329e316885a4c4b30c8b77a8ad80c"
+    },
+    {
+      "path": "main/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "main/match.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "080372c0db61df345135516eada470399a762994",
+      "size": 197,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/080372c0db61df345135516eada470399a762994"
+    },
+    {
+      "path": "setup.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "test",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9ac4d80884225a89e9df06a8c21364100de9d067",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/9ac4d80884225a89e9df06a8c21364100de9d067"
+    },
+    {
+      "path": "test/1.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c63ea5ccf707f7d431b067649825386099867e2a",
+      "size": 10143370,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/c63ea5ccf707f7d431b067649825386099867e2a"
+    },
+    {
+      "path": "test/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "test/mahjong_window.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30da078c1baa3bafb2d2c3f01398d97376a4f1b8",
+      "size": 1587065,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/30da078c1baa3bafb2d2c3f01398d97376a4f1b8"
+    },
+    {
+      "path": "test/tmp.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "test/yolo_demo_cpu.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca11533073263e0fec6d1ea45d68ef7e085d62b0",
+      "size": 1129,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/ca11533073263e0fec6d1ea45d68ef7e085d62b0"
+    },
+    {
+      "path": "test/yolo_demo_gpu.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2449e71913748f467e9804318a6feb7f17498960",
+      "size": 1059,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/2449e71913748f467e9804318a6feb7f17498960"
+    },
+    {
+      "path": "test/yolov5s.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "841108fcf4b58c494daa9d1d249cc1e48b021866",
+      "size": 14808437,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/841108fcf4b58c494daa9d1d249cc1e48b021866"
+    },
+    {
+      "path": "tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3fe8da589cfec97451eeff23f5bf8acbed16d6a2",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/3fe8da589cfec97451eeff23f5bf8acbed16d6a2"
+    },
+    {
+      "path": "tools/generate_dataset",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fd368d61fb4e7a262f51321f3a97c6789bd6a952",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/fd368d61fb4e7a262f51321f3a97c6789bd6a952"
+    },
+    {
+      "path": "tools/generate_dataset/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "tools/generate_dataset/generate_screenshot.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8537f827d60c7f56da637fedbeef4f516539f2c1",
+      "size": 2766,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/8537f827d60c7f56da637fedbeef4f516539f2c1"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "17dcd94c7ce02be261c1ea172809b6937265ce7d",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/17dcd94c7ce02be261c1ea172809b6937265ce7d"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_120944.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3db815f43be94511e176a7085598a57670ba66c",
+      "size": 1870153,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/e3db815f43be94511e176a7085598a57670ba66c"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_121005.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd757aeed2a882408e117176defef1f41fc943d9",
+      "size": 1823562,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/bd757aeed2a882408e117176defef1f41fc943d9"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_121026.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "142822d5693ba8f40b096ea75b7917093a6ca49f",
+      "size": 1822396,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/142822d5693ba8f40b096ea75b7917093a6ca49f"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_121046.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f114edbec6f9b119d02a4be3ff160f56e0649cf",
+      "size": 1837425,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/5f114edbec6f9b119d02a4be3ff160f56e0649cf"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_121107.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1b06467a598672547cd290cea2e6e82a58bc933",
+      "size": 1853237,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/c1b06467a598672547cd290cea2e6e82a58bc933"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_121128.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b785ee89dc133ff29c96f325548a18bb1188121",
+      "size": 1892020,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/2b785ee89dc133ff29c96f325548a18bb1188121"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_121148.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75e0e642e45d1a2adf82c5d1c75916fef4e493c7",
+      "size": 1897756,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/75e0e642e45d1a2adf82c5d1c75916fef4e493c7"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_121209.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31a2dd084633cccde42de429480e70a893ef88b6",
+      "size": 1919959,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/31a2dd084633cccde42de429480e70a893ef88b6"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_121229.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45d2a9011419a584fcdcab55ff6c99cf8a5e55c5",
+      "size": 1938646,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/45d2a9011419a584fcdcab55ff6c99cf8a5e55c5"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_122135.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d158745febce5542f8c122dc0875bb75c06ffa62",
+      "size": 1873242,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/d158745febce5542f8c122dc0875bb75c06ffa62"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_122155.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5eb30174f4937a48964b2e3c9fcef0e2734b0c3d",
+      "size": 1903373,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/5eb30174f4937a48964b2e3c9fcef0e2734b0c3d"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_122216.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56ffd732a3d5ca90971801cf85e0305f37ff4e5f",
+      "size": 1867274,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/56ffd732a3d5ca90971801cf85e0305f37ff4e5f"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_122237.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7cfcaa6f4bc7351001ab7adca8372420dd7a928",
+      "size": 1894409,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/c7cfcaa6f4bc7351001ab7adca8372420dd7a928"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_122257.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b0fa4a9c349370b4a75fe107be90da01890cddf",
+      "size": 1945531,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/0b0fa4a9c349370b4a75fe107be90da01890cddf"
+    },
+    {
+      "path": "tools/generate_dataset/raw_screenshot/screenshot_20241120_122318.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3242726297eb03fae3650460387c2c66862d03ae",
+      "size": 1942700,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/3242726297eb03fae3650460387c2c66862d03ae"
+    },
+    {
+      "path": "tools/labelImg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7769bb930c55fd0fa217bdcd621abc81a35d591d",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/7769bb930c55fd0fa217bdcd621abc81a35d591d"
+    },
+    {
+      "path": "tools/labelImg/.github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7ab0d817464e0a9283381c3277be2cb8b101cc0f",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/7ab0d817464e0a9283381c3277be2cb8b101cc0f"
+    },
+    {
+      "path": "tools/labelImg/.github/no-response.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "702091a1cc2b6db9a3d86c3296f9f8c6fac5a6c1",
+      "size": 453,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/702091a1cc2b6db9a3d86c3296f9f8c6fac5a6c1"
+    },
+    {
+      "path": "tools/labelImg/.github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0c3182b15b345adb1190e7307eb59f37ce35421d",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/0c3182b15b345adb1190e7307eb59f37ce35421d"
+    },
+    {
+      "path": "tools/labelImg/.github/workflows/package.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6391e651d8351e92178e5f2f4142d5b1ff59b967",
+      "size": 1985,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/6391e651d8351e92178e5f2f4142d5b1ff59b967"
+    },
+    {
+      "path": "tools/labelImg/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63754ecf14c6e4271cc2567b51fd59a4d010fa45",
+      "size": 405,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/63754ecf14c6e4271cc2567b51fd59a4d010fa45"
+    },
+    {
+      "path": "tools/labelImg/CONTRIBUTING.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e052471a574df446f22fd4d87a0ff487ad0f167",
+      "size": 83,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/4e052471a574df446f22fd4d87a0ff487ad0f167"
+    },
+    {
+      "path": "tools/labelImg/HISTORY.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4900d32ddd57387b4c8a595b272eaae9a732875",
+      "size": 1659,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/f4900d32ddd57387b4c8a595b272eaae9a732875"
+    },
+    {
+      "path": "tools/labelImg/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ffc8fe044edcfe511ed8fa824c5bbcb7d609df7",
+      "size": 1197,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/0ffc8fe044edcfe511ed8fa824c5bbcb7d609df7"
+    },
+    {
+      "path": "tools/labelImg/MANIFEST.in",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f47f84f651a23f97cbeacb4e69b36cf04be3c52f",
+      "size": 300,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/f47f84f651a23f97cbeacb4e69b36cf04be3c52f"
+    },
+    {
+      "path": "tools/labelImg/Makefile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d72a890cbfb297de5e5329261092b8af481751a",
+      "size": 520,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/7d72a890cbfb297de5e5329261092b8af481751a"
+    },
+    {
+      "path": "tools/labelImg/README.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef061f46f970b19c53c75d59989c497d04a69034",
+      "size": 11881,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/ef061f46f970b19c53c75d59989c497d04a69034"
+    },
+    {
+      "path": "tools/labelImg/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "tools/labelImg/build-tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2c09ef8c05f4dcbcb4f27e5beea4e0e731c6ee97",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/2c09ef8c05f4dcbcb4f27e5beea4e0e731c6ee97"
+    },
+    {
+      "path": "tools/labelImg/build-tools/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e05bf6bf57739a813c00bad0c045b224ff37705f",
+      "size": 108,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/e05bf6bf57739a813c00bad0c045b224ff37705f"
+    },
+    {
+      "path": "tools/labelImg/build-tools/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e4cc5dae4af9a75416cd3595de480f72a7bb305",
+      "size": 454,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/8e4cc5dae4af9a75416cd3595de480f72a7bb305"
+    },
+    {
+      "path": "tools/labelImg/build-tools/build-for-macos.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfe926b72a0df1f939301a18be641a2a5adcbad8",
+      "size": 724,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/dfe926b72a0df1f939301a18be641a2a5adcbad8"
+    },
+    {
+      "path": "tools/labelImg/build-tools/build-for-pypi.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5ad5c7c4b638e68114a477a6342a718ffb878a8",
+      "size": 680,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/d5ad5c7c4b638e68114a477a6342a718ffb878a8"
+    },
+    {
+      "path": "tools/labelImg/build-tools/build-ubuntu-binary.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbe530287bfe9afe730f00252e414e3728e0b746",
+      "size": 656,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/dbe530287bfe9afe730f00252e414e3728e0b746"
+    },
+    {
+      "path": "tools/labelImg/build-tools/build-windows-binary.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "566e88f9db0865da793486c78cc234b85b16c484",
+      "size": 882,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/566e88f9db0865da793486c78cc234b85b16c484"
+    },
+    {
+      "path": "tools/labelImg/build-tools/envsetup.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "242b0c569f5738caad415f34a7f16a620157f6ee",
+      "size": 1566,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/242b0c569f5738caad415f34a7f16a620157f6ee"
+    },
+    {
+      "path": "tools/labelImg/build-tools/run-in-container.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "980699d67753a291616c576d723dc4ff898a1e41",
+      "size": 383,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/980699d67753a291616c576d723dc4ff898a1e41"
+    },
+    {
+      "path": "tools/labelImg/data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c699412e4a02dd62ba84ffa143656d981bcacc4c",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/c699412e4a02dd62ba84ffa143656d981bcacc4c"
+    },
+    {
+      "path": "tools/labelImg/data/predefined_classes.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc2eef133fa4ccca7554264457fcc0c6459878b5",
+      "size": 145,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/bc2eef133fa4ccca7554264457fcc0c6459878b5"
+    },
+    {
+      "path": "tools/labelImg/demo",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "58e7a3fcf898f5311dc17f05e866ccb6460ba333",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/58e7a3fcf898f5311dc17f05e866ccb6460ba333"
+    },
+    {
+      "path": "tools/labelImg/demo/demo.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c339af420445ed508aa5bab8705d08cdff0bb9e1",
+      "size": 58243,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/c339af420445ed508aa5bab8705d08cdff0bb9e1"
+    },
+    {
+      "path": "tools/labelImg/demo/demo3.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d58a445cadf2a5ac630bb2531cdc3e5c42e8e7f",
+      "size": 91238,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/8d58a445cadf2a5ac630bb2531cdc3e5c42e8e7f"
+    },
+    {
+      "path": "tools/labelImg/demo/demo4.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc219984e82d4ac7ff0e86210c605f9058abc3ee",
+      "size": 2843527,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/dc219984e82d4ac7ff0e86210c605f9058abc3ee"
+    },
+    {
+      "path": "tools/labelImg/demo/demo5.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a857a0aca7a19822abc8adceb1fb75426362a12",
+      "size": 3240759,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/0a857a0aca7a19822abc8adceb1fb75426362a12"
+    },
+    {
+      "path": "tools/labelImg/issue_template.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5222ada07da9b0bc0eb0d614a3262968a35d6bbc",
+      "size": 145,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/5222ada07da9b0bc0eb0d614a3262968a35d6bbc"
+    },
+    {
+      "path": "tools/labelImg/labelImg.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efd8a29761caf68e80521d2d99d1f8fa0e372ac6",
+      "size": 71877,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/efd8a29761caf68e80521d2d99d1f8fa0e372ac6"
+    },
+    {
+      "path": "tools/labelImg/libs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f5189c0a54ba3c2e00c9ec850d81eeb585a0e3d6",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/f5189c0a54ba3c2e00c9ec850d81eeb585a0e3d6"
+    },
+    {
+      "path": "tools/labelImg/libs/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6aaa95d4f2122350568c05e09272a291c92cffdb",
+      "size": 76,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/6aaa95d4f2122350568c05e09272a291c92cffdb"
+    },
+    {
+      "path": "tools/labelImg/libs/canvas.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca7986ff35effdeeff2926a55d43b225f587782a",
+      "size": 28570,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/ca7986ff35effdeeff2926a55d43b225f587782a"
+    },
+    {
+      "path": "tools/labelImg/libs/colorDialog.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5cd28025c448c232deb7b3fc0108fb2dce4b0f8d",
+      "size": 1295,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/5cd28025c448c232deb7b3fc0108fb2dce4b0f8d"
+    },
+    {
+      "path": "tools/labelImg/libs/combobox.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8743b648e2dccdee6b61ab221a77e0b0cc9cd44b",
+      "size": 967,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/8743b648e2dccdee6b61ab221a77e0b0cc9cd44b"
+    },
+    {
+      "path": "tools/labelImg/libs/constants.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1efda037c4e7ad53009976186ee13fde00daf5d6",
+      "size": 668,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/1efda037c4e7ad53009976186ee13fde00daf5d6"
+    },
+    {
+      "path": "tools/labelImg/libs/create_ml_io.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3aca8d676b64b712ac25734d77b34b4fdb69ae1b",
+      "size": 3978,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/3aca8d676b64b712ac25734d77b34b4fdb69ae1b"
+    },
+    {
+      "path": "tools/labelImg/libs/default_label_combobox.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f86e62dcab4bc10493c7251047a653273b4070a5",
+      "size": 880,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/f86e62dcab4bc10493c7251047a653273b4070a5"
+    },
+    {
+      "path": "tools/labelImg/libs/hashableQListWidgetItem.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac7818a9acd3b43699ebeaaa3ae398741a11202d",
+      "size": 784,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/ac7818a9acd3b43699ebeaaa3ae398741a11202d"
+    },
+    {
+      "path": "tools/labelImg/libs/labelDialog.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb0d651c7b7f490f7d2ca3f215b50f3246da5f26",
+      "size": 3613,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/eb0d651c7b7f490f7d2ca3f215b50f3246da5f26"
+    },
+    {
+      "path": "tools/labelImg/libs/labelFile.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "185570bcb225516b39356b65b795eb20505338bb",
+      "size": 6267,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/185570bcb225516b39356b65b795eb20505338bb"
+    },
+    {
+      "path": "tools/labelImg/libs/lightWidget.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f177ed7d4b3d478d22bdd7bfdec9cf88334d2993",
+      "size": 964,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/f177ed7d4b3d478d22bdd7bfdec9cf88334d2993"
+    },
+    {
+      "path": "tools/labelImg/libs/pascal_voc_io.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8f7d690b1c1c49945a9c2395dd63fc01cff33a2",
+      "size": 6324,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/d8f7d690b1c1c49945a9c2395dd63fc01cff33a2"
+    },
+    {
+      "path": "tools/labelImg/libs/settings.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6e8b868b97ae53fabcf21f211ca6f8c6b025322",
+      "size": 1227,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/a6e8b868b97ae53fabcf21f211ca6f8c6b025322"
+    },
+    {
+      "path": "tools/labelImg/libs/shape.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65b5bac12c94849fac640a05882f88112137bf69",
+      "size": 6693,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/65b5bac12c94849fac640a05882f88112137bf69"
+    },
+    {
+      "path": "tools/labelImg/libs/stringBundle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8877d66d588997563501f142c8feb8f738d86d1",
+      "size": 2527,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/c8877d66d588997563501f142c8feb8f738d86d1"
+    },
+    {
+      "path": "tools/labelImg/libs/toolBar.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b11887efdf3582097ff22543b278ce76f07aea51",
+      "size": 1192,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/b11887efdf3582097ff22543b278ce76f07aea51"
+    },
+    {
+      "path": "tools/labelImg/libs/ustr.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfcaff5d767e6e03c1c74a602fdb4ab90e1af31d",
+      "size": 534,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/bfcaff5d767e6e03c1c74a602fdb4ab90e1af31d"
+    },
+    {
+      "path": "tools/labelImg/libs/utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d511c151b14293535a4c319b95005943036b51a5",
+      "size": 2897,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/d511c151b14293535a4c319b95005943036b51a5"
+    },
+    {
+      "path": "tools/labelImg/libs/yolo_io.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "192e2c785d5d9f1594d1e8f8196c78752ce9532e",
+      "size": 4877,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/192e2c785d5d9f1594d1e8f8196c78752ce9532e"
+    },
+    {
+      "path": "tools/labelImg/libs/zoomWidget.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d33de0d77f183e703c792a75fb1886d9fd3e098e",
+      "size": 780,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/d33de0d77f183e703c792a75fb1886d9fd3e098e"
+    },
+    {
+      "path": "tools/labelImg/readme",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "720e43b6fab3d0ae3177b0f28e213249f7f688c5",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/720e43b6fab3d0ae3177b0f28e213249f7f688c5"
+    },
+    {
+      "path": "tools/labelImg/readme/README.jp.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d92a16414c212393fe6b0abdc626fd8eec083c44",
+      "size": 7138,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/d92a16414c212393fe6b0abdc626fd8eec083c44"
+    },
+    {
+      "path": "tools/labelImg/readme/README.zh.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ea22e0e8db2a7463505126161a46b6994d6346b",
+      "size": 6021,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/4ea22e0e8db2a7463505126161a46b6994d6346b"
+    },
+    {
+      "path": "tools/labelImg/readme/images",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2f1e973f7a13a310605be334f9f93ddf6bb47075",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/2f1e973f7a13a310605be334f9f93ddf6bb47075"
+    },
+    {
+      "path": "tools/labelImg/readme/images/label-studio-1-6-player-screenshot.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d24a461b8999f8ba1ab9e5b2c035e4bd50f46ff",
+      "size": 4522859,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/0d24a461b8999f8ba1ab9e5b2c035e4bd50f46ff"
+    },
+    {
+      "path": "tools/labelImg/readme/images/labelimg.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15c631f0a1f38caaa49d70a7662fa645c3a1a0fd",
+      "size": 42040,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/15c631f0a1f38caaa49d70a7662fa645c3a1a0fd"
+    },
+    {
+      "path": "tools/labelImg/requirements",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ab36e2df51fa6059d757804041625c784ee1c8f7",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/ab36e2df51fa6059d757804041625c784ee1c8f7"
+    },
+    {
+      "path": "tools/labelImg/requirements/requirements-linux-python3.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d27cf7b823c98464697b2d71666528a6f6e4cc51",
+      "size": 26,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/d27cf7b823c98464697b2d71666528a6f6e4cc51"
+    },
+    {
+      "path": "tools/labelImg/resources.qrc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7479b9e300a63f5c3923c9eba19ffe3e4005816a",
+      "size": 2279,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/7479b9e300a63f5c3923c9eba19ffe3e4005816a"
+    },
+    {
+      "path": "tools/labelImg/resources",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8acffa3d0bc451b5976988d6316706706a1d1496",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/8acffa3d0bc451b5976988d6316706706a1d1496"
+    },
+    {
+      "path": "tools/labelImg/resources/icons",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "70e04b85ebf9f902f41c2e72a1ca6ab62d53143c",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/70e04b85ebf9f902f41c2e72a1ca6ab62d53143c"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/app.icns",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9409991b4c47986568db5fa594f4522a6130976c",
+      "size": 8,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/9409991b4c47986568db5fa594f4522a6130976c"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/app.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2dc33e30dce596607da2856cf53f5d37d200d73",
+      "size": 31379,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/f2dc33e30dce596607da2856cf53f5d37d200d73"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/app.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b691a2e9b24576bfb742c44939f79afcd67c4322",
+      "size": 1645,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/b691a2e9b24576bfb742c44939f79afcd67c4322"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/cancel.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fbfab89d036a18e8b38c2156ca2636baf78d16f",
+      "size": 2136,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/8fbfab89d036a18e8b38c2156ca2636baf78d16f"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/close.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa52a8d67a2567a142c89ed68843291ba43ff480",
+      "size": 3111,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/aa52a8d67a2567a142c89ed68843291ba43ff480"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/color.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a1e1ad03b799acb31b1ace1c68c48ca0635b2ef",
+      "size": 1461,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/1a1e1ad03b799acb31b1ace1c68c48ca0635b2ef"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/color_line.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ef10bfc47505002aa3d06f67a4b6a6c6434f72f",
+      "size": 2368,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/6ef10bfc47505002aa3d06f67a4b6a6c6434f72f"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/copy.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4c9bddc74e0e365fc448b8e61d760b1d179537f",
+      "size": 646,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/a4c9bddc74e0e365fc448b8e61d760b1d179537f"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/delete.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1a4074f08042ab12ef344a8d79adbd6c44fd2f8",
+      "size": 1486,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/a1a4074f08042ab12ef344a8d79adbd6c44fd2f8"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/done.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8a03f4f479f3496e72cab5a60c61c4bf1217582",
+      "size": 2198,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/d8a03f4f479f3496e72cab5a60c61c4bf1217582"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/done.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa8fd28843e6281cade711282d748a3cd4e61a6c",
+      "size": 22232,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/aa8fd28843e6281cade711282d748a3cd4e61a6c"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/edit.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36775390f1e8e89e7007e4978a003751acab855d",
+      "size": 1092,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/36775390f1e8e89e7007e4978a003751acab855d"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/expert1.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "281364540cb28396ff70aa411ef806842695d18e",
+      "size": 278,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/281364540cb28396ff70aa411ef806842695d18e"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/expert2.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c470b6a564bcfbe423e6ff0aa4a055485cf5d0c",
+      "size": 335,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/7c470b6a564bcfbe423e6ff0aa4a055485cf5d0c"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/eye.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4b65505acc1538d6a2fcc79604702f563fa16b8",
+      "size": 1264,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/c4b65505acc1538d6a2fcc79604702f563fa16b8"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/feBlend-icon.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c1aca8497817ec07f2ab55216df32cb74d138af",
+      "size": 8059,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/1c1aca8497817ec07f2ab55216df32cb74d138af"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/file.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ec0515a25dc982de92c4f84105c32c5b8e38d01",
+      "size": 765,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/1ec0515a25dc982de92c4f84105c32c5b8e38d01"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/fit-width.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a5490748b44ed1ab49cfc355bf853cd9837e492",
+      "size": 1365,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/0a5490748b44ed1ab49cfc355bf853cd9837e492"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/fit-window.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "585e970773e3fcd327874e6b1c95f194e25db04b",
+      "size": 1102,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/585e970773e3fcd327874e6b1c95f194e25db04b"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/fit.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e0e817be2ac2e29799aeb5f0752224c1996e73a",
+      "size": 2262,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/9e0e817be2ac2e29799aeb5f0752224c1996e73a"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/format_createml.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c08af9426e7888aa05f57c58c6f680442b80339b",
+      "size": 4156,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/c08af9426e7888aa05f57c58c6f680442b80339b"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/format_voc.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb15e43974b065d73b7776b8e11559b2a0baf995",
+      "size": 786,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/cb15e43974b065d73b7776b8e11559b2a0baf995"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/format_yolo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca9acc71c97f8cded4b8111b87f09b29e6276e3b",
+      "size": 675,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/ca9acc71c97f8cded4b8111b87f09b29e6276e3b"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/help.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93bf094a114d46d3f2c0236badc2914c04fd2e89",
+      "size": 1587,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/93bf094a114d46d3f2c0236badc2914c04fd2e89"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/labels.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c82ffb7b6fa64c44f97559c8ac954eae1e73da85",
+      "size": 2381,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/c82ffb7b6fa64c44f97559c8ac954eae1e73da85"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/labels.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "652cef3f4676512d174665884059e031e75d0fc6",
+      "size": 36694,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/652cef3f4676512d174665884059e031e75d0fc6"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/light_brighten.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f257e18476b3ec0b78e3f1d0c3642e9c80d72f8f",
+      "size": 4436,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/f257e18476b3ec0b78e3f1d0c3642e9c80d72f8f"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/light_darken.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fa5adb6ba0673de9796ed7831f5a1a0638a514b",
+      "size": 487,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/4fa5adb6ba0673de9796ed7831f5a1a0638a514b"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/light_darken.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1002ca85afceedb779613c9b0008b3c9ec1d09d2",
+      "size": 2066,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/1002ca85afceedb779613c9b0008b3c9ec1d09d2"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/light_lighten.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8679b42f5f42e4af181bccaad6f3f48ddbd1004",
+      "size": 477,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/c8679b42f5f42e4af181bccaad6f3f48ddbd1004"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/light_reset.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "225765d08435f3fc840ba6447bfb28453ea109fd",
+      "size": 587,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/225765d08435f3fc840ba6447bfb28453ea109fd"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/light_reset.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6aea0030d77fcf8d63d0766b907765ceaa18e019",
+      "size": 4222,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/6aea0030d77fcf8d63d0766b907765ceaa18e019"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/new.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd795cfffc5c1ce273b3afedb5ed01da3fc5668c",
+      "size": 977,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/dd795cfffc5c1ce273b3afedb5ed01da3fc5668c"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/next.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "163a343cb44010ea43ae8216396e8db82080ce04",
+      "size": 30288,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/163a343cb44010ea43ae8216396e8db82080ce04"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/objects.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "593bb6d8a63ad8dbde0ec664d3fbae9e2ceb18cb",
+      "size": 1103,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/593bb6d8a63ad8dbde0ec664d3fbae9e2ceb18cb"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/open.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45fa2883a71fcb891f1ef7c0c217d71eeae284bc",
+      "size": 2073,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/45fa2883a71fcb891f1ef7c0c217d71eeae284bc"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/open.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48e7a34376746d3a18326cdaf80889eea61a9e18",
+      "size": 18197,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/48e7a34376746d3a18326cdaf80889eea61a9e18"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/prev.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31b454519354679289cd809d42e052c024908e6c",
+      "size": 30665,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/31b454519354679289cd809d42e052c024908e6c"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/quit.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7445887949c3b817d3fd5a223747264e7a5d2ac9",
+      "size": 1915,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/7445887949c3b817d3fd5a223747264e7a5d2ac9"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/resetall.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acc12c332879ad5eeeb54c7b8a3d5df8244123ec",
+      "size": 3637,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/acc12c332879ad5eeeb54c7b8a3d5df8244123ec"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/save-as.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b5d900064c79dac15ee24d0a33b22f3245aa222",
+      "size": 2811,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/1b5d900064c79dac15ee24d0a33b22f3245aa222"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/save-as.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8441a1f5491f8f0fd0ca6f54bd31c04be65d514",
+      "size": 64005,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/c8441a1f5491f8f0fd0ca6f54bd31c04be65d514"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/save.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "daba865fafd22fa18e7c0488eb699b79d3554170",
+      "size": 1187,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/daba865fafd22fa18e7c0488eb699b79d3554170"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/save.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5533e489925c35102834a23074cad3c36ad1c8a5",
+      "size": 30613,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/5533e489925c35102834a23074cad3c36ad1c8a5"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/undo-cross.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d57dcbd0f63427cd0de28a6108660e366b984e5",
+      "size": 2004,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/7d57dcbd0f63427cd0de28a6108660e366b984e5"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/undo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2ac62bc03f106a5c6bac3a43d51e45c9a1402f4",
+      "size": 2018,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/b2ac62bc03f106a5c6bac3a43d51e45c9a1402f4"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/verify.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f4a3b5fd827e4211c8f471aa04834301c71f141",
+      "size": 3041,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/3f4a3b5fd827e4211c8f471aa04834301c71f141"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/zoom-in.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ac4864d4a0c95a022e19ef38b4544711de39f1e",
+      "size": 1099,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/1ac4864d4a0c95a022e19ef38b4544711de39f1e"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/zoom-out.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d67a87de533e307cb0e95ab2623259d98eb1adae",
+      "size": 1074,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/d67a87de533e307cb0e95ab2623259d98eb1adae"
+    },
+    {
+      "path": "tools/labelImg/resources/icons/zoom.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8265f27840a14b4b275086df67af01c73a3a8420",
+      "size": 1139,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/8265f27840a14b4b275086df67af01c73a3a8420"
+    },
+    {
+      "path": "tools/labelImg/resources/strings",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e43e0ab1c2dd41054c678d33b5c855f9e6b030a5",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/e43e0ab1c2dd41054c678d33b5c855f9e6b030a5"
+    },
+    {
+      "path": "tools/labelImg/resources/strings/strings-ja-JP.properties",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "239c52b370386d79a5c0418fee2e5f5ab357bbd2",
+      "size": 3152,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/239c52b370386d79a5c0418fee2e5f5ab357bbd2"
+    },
+    {
+      "path": "tools/labelImg/resources/strings/strings-zh-CN.properties",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e944509a0915d8b2ede8e31f85266ffd3ec0f464",
+      "size": 2640,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/e944509a0915d8b2ede8e31f85266ffd3ec0f464"
+    },
+    {
+      "path": "tools/labelImg/resources/strings/strings-zh-TW.properties",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "162ab215126fa25f485160f87671769315b66662",
+      "size": 2377,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/162ab215126fa25f485160f87671769315b66662"
+    },
+    {
+      "path": "tools/labelImg/resources/strings/strings.properties",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c5d14ce8dd3b12c1b8094cedcbde2ae2f8e1a6c",
+      "size": 2675,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/8c5d14ce8dd3b12c1b8094cedcbde2ae2f8e1a6c"
+    },
+    {
+      "path": "tools/labelImg/setup.cfg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b273b63db2b4485f8a0c33df53004f0d960b87b",
+      "size": 97,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/3b273b63db2b4485f8a0c33df53004f0d960b87b"
+    },
+    {
+      "path": "tools/labelImg/setup.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39f7eb5e9f700632ec79de382bc7b866ab00db2f",
+      "size": 3565,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/39f7eb5e9f700632ec79de382bc7b866ab00db2f"
+    },
+    {
+      "path": "tools/labelImg/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "960d20fb42eee42b7208b824af840982c49617be",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/960d20fb42eee42b7208b824af840982c49617be"
+    },
+    {
+      "path": "tools/labelImg/tests/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6535f35de2dd613f4bd83224f4333bc0281e9a2",
+      "size": 9,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/a6535f35de2dd613f4bd83224f4333bc0281e9a2"
+    },
+    {
+      "path": "tools/labelImg/tests/test.512.512.bmp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe7415de01edcf893ca1546c680277cd5614c8c1",
+      "size": 263222,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/fe7415de01edcf893ca1546c680277cd5614c8c1"
+    },
+    {
+      "path": "tools/labelImg/tests/test_io.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7bc31b3af4530ed76b273cade4938e06fd14df69",
+      "size": 4096,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/7bc31b3af4530ed76b273cade4938e06fd14df69"
+    },
+    {
+      "path": "tools/labelImg/tests/test_qt.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "869094deab0d1c38ed4d34b2c50321d325ef8fdb",
+      "size": 310,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/869094deab0d1c38ed4d34b2c50321d325ef8fdb"
+    },
+    {
+      "path": "tools/labelImg/tests/test_settings.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4df06d5fc690547af679bbaaef60c84e9d9b8ddd",
+      "size": 782,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/4df06d5fc690547af679bbaaef60c84e9d9b8ddd"
+    },
+    {
+      "path": "tools/labelImg/tests/test_stringBundle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0dea1044aeadeefe88a9a43f59e26d6be9d3b9f0",
+      "size": 1053,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/0dea1044aeadeefe88a9a43f59e26d6be9d3b9f0"
+    },
+    {
+      "path": "tools/labelImg/tests/test_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1971efcd6eb4d7bc41f91ec569c55bb8b8760dd",
+      "size": 723,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/a1971efcd6eb4d7bc41f91ec569c55bb8b8760dd"
+    },
+    {
+      "path": "tools/labelImg/tests/\u81c9\u66f8.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f60030967cd63dc656dd9fbcec31d420f503ba41",
+      "size": 747,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/f60030967cd63dc656dd9fbcec31d420f503ba41"
+    },
+    {
+      "path": "tools/labelImg/tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c9a79b2a40402d50edfae15cfee9c28427f64ce5",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/c9a79b2a40402d50edfae15cfee9c28427f64ce5"
+    },
+    {
+      "path": "tools/labelImg/tools/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05fbdbb0544c63b38cf3daf5c0f71b0113a26de8",
+      "size": 3028,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/05fbdbb0544c63b38cf3daf5c0f71b0113a26de8"
+    },
+    {
+      "path": "tools/labelImg/tools/label_to_csv.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3b72bab41eac449f333ea36d105ee308ba42f6e",
+      "size": 7089,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/f3b72bab41eac449f333ea36d105ee308ba42f6e"
+    },
+    {
+      "path": "utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "33d8bb5c59f2a0d589eccce3c16ea5e9e844f0ee",
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/trees/33d8bb5c59f2a0d589eccce3c16ea5e9e844f0ee"
+    },
+    {
+      "path": "utils/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "utils/capture_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "457e2b2a96d3f6e4cccab6e08378cfb0c1cf856f",
+      "size": 728,
+      "url": "https://api.github.com/repos/zengyangjie/AI-Mahjong/git/blobs/457e2b2a96d3f6e4cccab6e08378cfb0c1cf856f"
+    }
+  ],
+  "truncated": false
+}

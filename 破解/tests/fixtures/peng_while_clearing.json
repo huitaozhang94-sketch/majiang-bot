@@ -1,0 +1,930 @@
+[
+  {
+    "ts": "2026-11-13 19:26:19",
+    "body": {
+      "state": {
+        "hand": [
+          {
+            "suit": 0,
+            "rank": 2
+          },
+          {
+            "suit": 0,
+            "rank": 6
+          },
+          {
+            "suit": 0,
+            "rank": 6
+          },
+          {
+            "suit": 0,
+            "rank": 7
+          },
+          {
+            "suit": 0,
+            "rank": 7
+          },
+          {
+            "suit": 0,
+            "rank": 9
+          },
+          {
+            "suit": 2,
+            "rank": 3
+          },
+          {
+            "suit": 1,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 5
+          },
+          {
+            "suit": 1,
+            "rank": 5
+          },
+          {
+            "suit": 1,
+            "rank": 9
+          },
+          {
+            "suit": 1,
+            "rank": 9
+          }
+        ],
+        "melds": [],
+        "discards": {
+          "2": [
+            {
+              "suit": 2,
+              "rank": 4
+            }
+          ],
+          "3": [
+            {
+              "suit": 1,
+              "rank": 5
+            }
+          ]
+        },
+        "river": [
+          {
+            "suit": 1,
+            "rank": 5
+          }
+        ],
+        "my_index": 2,
+        "is_my_turn": false,
+        "round_number": 27,
+        "room_number": "",
+        "turn_counts": {
+          "2": 1,
+          "3": 1
+        },
+        "remaining_tiles": 54,
+        "allies": [],
+        "allies_hands": {},
+        "swap_out_cards": [
+          {
+            "suit": 2,
+            "rank": 1
+          },
+          {
+            "suit": 2,
+            "rank": 3
+          },
+          {
+            "suit": 2,
+            "rank": 8
+          }
+        ],
+        "change_type": 0,
+        "game_over": false,
+        "dingque_suit": 2,
+        "dingque_suits": {
+          "0": 0,
+          "1": 2,
+          "2": 2,
+          "3": 0
+        },
+        "present_seats": [
+          2,
+          3
+        ],
+        "won_players": [],
+        "zimo_tiles": {},
+        "opponent_melds": {
+          "3": [
+            {
+              "type": "gang",
+              "tiles": [
+                {
+                  "suit": 2,
+                  "rank": 4
+                },
+                {
+                  "suit": 2,
+                  "rank": 4
+                },
+                {
+                  "suit": 2,
+                  "rank": 4
+                },
+                {
+                  "suit": 2,
+                  "rank": 4
+                }
+              ],
+              "from_who": 2
+            }
+          ]
+        },
+        "pending_actions": [],
+        "pending_tile": null,
+        "rule_context": {
+          "opened": false,
+          "has_dou": false
+        },
+        "room_options": {},
+        "drawn_tile": null,
+        "seat_array": null,
+        "seat_array_uid": null
+      },
+      "available": [
+        "peng",
+        "pass"
+      ]
+    }
+  },
+  {
+    "ts": "2026-11-13 19:27:24",
+    "body": {
+      "state": {
+        "hand": [
+          {
+            "suit": 0,
+            "rank": 5
+          },
+          {
+            "suit": 0,
+            "rank": 5
+          },
+          {
+            "suit": 0,
+            "rank": 6
+          },
+          {
+            "suit": 0,
+            "rank": 6
+          },
+          {
+            "suit": 0,
+            "rank": 9
+          },
+          {
+            "suit": 0,
+            "rank": 9
+          },
+          {
+            "suit": 2,
+            "rank": 2
+          },
+          {
+            "suit": 2,
+            "rank": 3
+          },
+          {
+            "suit": 2,
+            "rank": 7
+          },
+          {
+            "suit": 1,
+            "rank": 2
+          },
+          {
+            "suit": 1,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 6
+          }
+        ],
+        "melds": [],
+        "discards": {
+          "0": [
+            {
+              "suit": 1,
+              "rank": 1
+            },
+            {
+              "suit": 0,
+              "rank": 9
+            }
+          ],
+          "1": [
+            {
+              "suit": 1,
+              "rank": 7
+            }
+          ],
+          "2": [
+            {
+              "suit": 2,
+              "rank": 8
+            }
+          ],
+          "3": [
+            {
+              "suit": 0,
+              "rank": 7
+            }
+          ]
+        },
+        "river": [
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 1,
+            "rank": 7
+          },
+          {
+            "suit": 2,
+            "rank": 8
+          },
+          {
+            "suit": 0,
+            "rank": 9
+          }
+        ],
+        "my_index": 2,
+        "is_my_turn": false,
+        "round_number": 28,
+        "room_number": "",
+        "turn_counts": {
+          "0": 2,
+          "1": 1,
+          "2": 1,
+          "3": 1
+        },
+        "remaining_tiles": 52,
+        "allies": [],
+        "allies_hands": {},
+        "swap_out_cards": [
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 1,
+            "rank": 7
+          },
+          {
+            "suit": 1,
+            "rank": 8
+          }
+        ],
+        "change_type": 1,
+        "game_over": false,
+        "dingque_suit": 2,
+        "dingque_suits": {
+          "0": 1,
+          "1": 1,
+          "2": 2,
+          "3": 0
+        },
+        "present_seats": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "won_players": [],
+        "zimo_tiles": {},
+        "opponent_melds": {
+          "0": [
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 0,
+                  "rank": 7
+                },
+                {
+                  "suit": 0,
+                  "rank": 7
+                },
+                {
+                  "suit": 0,
+                  "rank": 7
+                }
+              ],
+              "from_who": 3
+            }
+          ]
+        },
+        "pending_actions": [],
+        "pending_tile": null,
+        "rule_context": {
+          "opened": false,
+          "has_dou": false
+        },
+        "room_options": {},
+        "drawn_tile": null,
+        "seat_array": null,
+        "seat_array_uid": null
+      },
+      "available": [
+        "peng",
+        "pass"
+      ]
+    }
+  },
+  {
+    "ts": "2026-11-13 19:27:46",
+    "body": {
+      "state": {
+        "hand": [
+          {
+            "suit": 0,
+            "rank": 5
+          },
+          {
+            "suit": 0,
+            "rank": 5
+          },
+          {
+            "suit": 0,
+            "rank": 6
+          },
+          {
+            "suit": 0,
+            "rank": 6
+          },
+          {
+            "suit": 0,
+            "rank": 7
+          },
+          {
+            "suit": 0,
+            "rank": 9
+          },
+          {
+            "suit": 0,
+            "rank": 9
+          },
+          {
+            "suit": 2,
+            "rank": 1
+          },
+          {
+            "suit": 2,
+            "rank": 2
+          },
+          {
+            "suit": 1,
+            "rank": 2
+          },
+          {
+            "suit": 1,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 6
+          }
+        ],
+        "melds": [],
+        "discards": {
+          "0": [
+            {
+              "suit": 1,
+              "rank": 1
+            },
+            {
+              "suit": 0,
+              "rank": 9
+            },
+            {
+              "suit": 0,
+              "rank": 1
+            }
+          ],
+          "1": [
+            {
+              "suit": 1,
+              "rank": 7
+            },
+            {
+              "suit": 1,
+              "rank": 6
+            },
+            {
+              "suit": 1,
+              "rank": 2
+            },
+            {
+              "suit": 1,
+              "rank": 9
+            },
+            {
+              "suit": 0,
+              "rank": 9
+            }
+          ],
+          "2": [
+            {
+              "suit": 2,
+              "rank": 8
+            },
+            {
+              "suit": 2,
+              "rank": 7
+            },
+            {
+              "suit": 2,
+              "rank": 3
+            },
+            {
+              "suit": 2,
+              "rank": 6
+            }
+          ],
+          "3": [
+            {
+              "suit": 0,
+              "rank": 7
+            },
+            {
+              "suit": 0,
+              "rank": 8
+            }
+          ]
+        },
+        "river": [
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 1,
+            "rank": 7
+          },
+          {
+            "suit": 2,
+            "rank": 8
+          },
+          {
+            "suit": 0,
+            "rank": 9
+          },
+          {
+            "suit": 1,
+            "rank": 6
+          },
+          {
+            "suit": 1,
+            "rank": 2
+          },
+          {
+            "suit": 2,
+            "rank": 3
+          },
+          {
+            "suit": 1,
+            "rank": 9
+          },
+          {
+            "suit": 2,
+            "rank": 6
+          },
+          {
+            "suit": 0,
+            "rank": 8
+          },
+          {
+            "suit": 0,
+            "rank": 9
+          }
+        ],
+        "my_index": 2,
+        "is_my_turn": false,
+        "round_number": 28,
+        "room_number": "",
+        "turn_counts": {
+          "0": 3,
+          "1": 5,
+          "2": 4,
+          "3": 2
+        },
+        "remaining_tiles": 44,
+        "allies": [],
+        "allies_hands": {},
+        "swap_out_cards": [
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 1,
+            "rank": 7
+          },
+          {
+            "suit": 1,
+            "rank": 8
+          }
+        ],
+        "change_type": 1,
+        "game_over": false,
+        "dingque_suit": 2,
+        "dingque_suits": {
+          "0": 1,
+          "1": 1,
+          "2": 2,
+          "3": 0
+        },
+        "present_seats": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "won_players": [
+          0
+        ],
+        "zimo_tiles": {},
+        "opponent_melds": {
+          "0": [
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 0,
+                  "rank": 7
+                },
+                {
+                  "suit": 0,
+                  "rank": 7
+                },
+                {
+                  "suit": 0,
+                  "rank": 7
+                }
+              ],
+              "from_who": 3
+            },
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 2,
+                  "rank": 7
+                },
+                {
+                  "suit": 2,
+                  "rank": 7
+                },
+                {
+                  "suit": 2,
+                  "rank": 7
+                }
+              ],
+              "from_who": 2
+            }
+          ],
+          "1": [
+            {
+              "type": "gang",
+              "tiles": [
+                {
+                  "suit": 0,
+                  "rank": 1
+                },
+                {
+                  "suit": 0,
+                  "rank": 1
+                },
+                {
+                  "suit": 0,
+                  "rank": 1
+                },
+                {
+                  "suit": 0,
+                  "rank": 1
+                }
+              ],
+              "from_who": 0
+            }
+          ]
+        },
+        "pending_actions": [],
+        "pending_tile": null,
+        "rule_context": {
+          "opened": false,
+          "has_dou": false
+        },
+        "room_options": {},
+        "drawn_tile": null,
+        "seat_array": null,
+        "seat_array_uid": null
+      },
+      "available": [
+        "peng",
+        "pass"
+      ]
+    }
+  },
+  {
+    "ts": "2026-11-13 20:23:41",
+    "body": {
+      "state": {
+        "hand": [
+          {
+            "suit": 0,
+            "rank": 2
+          },
+          {
+            "suit": 0,
+            "rank": 7
+          },
+          {
+            "suit": 0,
+            "rank": 7
+          },
+          {
+            "suit": 0,
+            "rank": 8
+          },
+          {
+            "suit": 0,
+            "rank": 9
+          },
+          {
+            "suit": 2,
+            "rank": 1
+          },
+          {
+            "suit": 2,
+            "rank": 2
+          },
+          {
+            "suit": 2,
+            "rank": 3
+          },
+          {
+            "suit": 2,
+            "rank": 6
+          },
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 1,
+            "rank": 4
+          },
+          {
+            "suit": 1,
+            "rank": 9
+          },
+          {
+            "suit": 1,
+            "rank": 9
+          }
+        ],
+        "melds": [],
+        "discards": {
+          "2": [
+            {
+              "suit": 2,
+              "rank": 7
+            },
+            {
+              "suit": 1,
+              "rank": 1
+            },
+            {
+              "suit": 1,
+              "rank": 9
+            }
+          ],
+          "3": [
+            {
+              "suit": 1,
+              "rank": 5
+            },
+            {
+              "suit": 0,
+              "rank": 2
+            }
+          ],
+          "0": [
+            {
+              "suit": 2,
+              "rank": 9
+            }
+          ],
+          "1": [
+            {
+              "suit": 2,
+              "rank": 9
+            }
+          ]
+        },
+        "river": [
+          {
+            "suit": 2,
+            "rank": 7
+          },
+          {
+            "suit": 1,
+            "rank": 1
+          },
+          {
+            "suit": 0,
+            "rank": 2
+          },
+          {
+            "suit": 2,
+            "rank": 9
+          },
+          {
+            "suit": 2,
+            "rank": 9
+          },
+          {
+            "suit": 1,
+            "rank": 9
+          }
+        ],
+        "my_index": 1,
+        "is_my_turn": false,
+        "round_number": 8,
+        "room_number": "",
+        "turn_counts": {
+          "2": 3,
+          "3": 2,
+          "0": 1,
+          "1": 1
+        },
+        "remaining_tiles": 52,
+        "allies": [],
+        "allies_hands": {},
+        "swap_out_cards": [
+          {
+            "suit": 2,
+            "rank": 1
+          },
+          {
+            "suit": 2,
+            "rank": 2
+          },
+          {
+            "suit": 2,
+            "rank": 9
+          }
+        ],
+        "change_type": 0,
+        "game_over": false,
+        "dingque_suit": 2,
+        "dingque_suits": {
+          "0": 2,
+          "1": 2,
+          "2": 2,
+          "3": 1
+        },
+        "present_seats": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "won_players": [],
+        "zimo_tiles": {},
+        "opponent_melds": {
+          "3": [
+            {
+              "type": "gang",
+              "tiles": [
+                {
+                  "suit": 0,
+                  "rank": 3
+                },
+                {
+                  "suit": 0,
+                  "rank": 3
+                },
+                {
+                  "suit": 0,
+                  "rank": 3
+                },
+                {
+                  "suit": 0,
+                  "rank": 3
+                }
+              ],
+              "from_who": 3
+            }
+          ],
+          "2": [
+            {
+              "type": "peng",
+              "tiles": [
+                {
+                  "suit": 1,
+                  "rank": 5
+                },
+                {
+                  "suit": 1,
+                  "rank": 5
+                },
+                {
+                  "suit": 1,
+                  "rank": 5
+                }
+              ],
+              "from_who": 3
+            }
+          ]
+        },
+        "pending_actions": [],
+        "pending_tile": null,
+        "rule_context": {
+          "opened": false,
+          "has_dou": false
+        },
+        "room_options": {
+          "byIsGps": 1,
+          "byIsYuYin": 0,
+          "byIsDaiKai": 0,
+          "byVersion": 23,
+          "byPaiShu": 13,
+          "byFengDing": 5,
+          "byDianGangHua": 1,
+          "byZiMoJiaBei": 2,
+          "byHuanSanZhang": 1,
+          "byHuJiaoZhuanYi": 1,
+          "byJiShiYu": 1,
+          "byMenQingZhongZhang": 1,
+          "byYaoJiuJiangDui": 1,
+          "byTianDiHu": 1,
+          "byLunZhuang": 0,
+          "byCaGua": 1,
+          "byKaErTiao": 0,
+          "byKaXinWu": 1,
+          "by2FenQiHu": 0,
+          "byDianPaoKePingHu": 1,
+          "byDuiDuiHu2Fan": 1,
+          "byShowLiuShui": 1,
+          "byHaiDiLao": 1,
+          "byJinGouDiao": 1,
+          "byDingQue": 1,
+          "bySiDui": 1,
+          "byLaiZiWanFa": 0,
+          "byWuLaiZiJiaFan": 0,
+          "byGuoZhuangGuoHu": 0,
+          "byChaHuaZhu": 1,
+          "byChaHuaZhuXianZhi": 0,
+          "byGuoPengGuoQuan": 1,
+          "byYiTiaoLong": 1,
+          "byBiHuAtFourCard": 0,
+          "byGuoShouJFKHu": 1,
+          "byHuJueZhangJiaFan": 1,
+          "bySiJiaoBSJiao": 0,
+          "cbOptVoice": 0,
+          "cbOfflineTime": 0,
+          "byPlayerCount": 4,
+          "byGamePlayerCount": 4,
+          "byPiaoFen": 255
+        },
+        "drawn_tile": null,
+        "seat_array": [
+          279761065,
+          929576442,
+          312236520,
+          385301330
+        ],
+        "seat_array_uid": 929576442
+      },
+      "available": [
+        "peng",
+        "pass"
+      ]
+    }
+  }
+]
