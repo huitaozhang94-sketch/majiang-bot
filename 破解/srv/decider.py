@@ -1399,7 +1399,24 @@ def _try_peng(hand, meld_k, pending, ptile, state, offer_source=None, prefer_rea
         rest = list(after_hand); rest.remove(discard)
         after_value = V.summary(rest, meld_k + 1, after_state, vis)
         if not nl and before == 0 and after_value['wait_value'] < before_value['wait_value']:
-            return {'action_type': 'guo', 'decider': 'local', 'reason': '已听牌，碰后活听口牌型价值下降，保留原听牌'}
+            # P4 拒碰增强：已听牌时，若碰后能换宽听口（活听张数显著增加），
+            # 即使番数/牌型价值略降也放行碰。R7 失血主因正是「听口窄却拒碰」：
+            # 只见 4 张的窄听，碰后换宽听口能大幅提高胡出概率，价值下降可接受。
+            before_outs = before_value.get('ukeire', 0)
+            after_outs = after_value.get('ukeire', 0)
+            widen = isinstance(before_outs, (int, float)) and isinstance(after_outs, (int, float)) \
+                and after_outs >= before_outs + 2
+            if not widen:
+                return {'action_type': 'guo', 'decider': 'local', 'reason': '已听牌，碰后活听口牌型价值下降，保留原听牌'}
+            # 换宽听口后仍需确认不因清缺/花色导致死听
+            if after_value.get('waits') or after_outs > 0:
+                return {'action_type': 'peng', 'tile_label': label_of(ptile), 'decider': 'local',
+                        'reason': '已听但原听口窄（活听%d张），碰后换宽听口（%d张），胡出概率更高' %
+                                  (before_outs, after_outs),
+                        'analysis': {'call_comparison': {
+                            'before_outs': before_outs, 'after_outs': after_outs,
+                            'widened': True, 'planned_discard': label_of(discard),
+                            'basis': '窄听换宽听：胡出概率优先于番数价值'}}}
         import defense as D
         if after >= before and after > 0 and ((isinstance(remain, int) and remain <= 12)
                 or D.threat_level(state, state.get('my_index', 0)) >= .75):
@@ -1651,8 +1668,10 @@ def decide_discard(hand, meld_k, state, avail, rl_context=None, request=None):
     remain = state.get("remaining_tiles")
     late = isinstance(remain, int) and remain < 18
     # Explicit late defensive escape: no silent early attack shanten regression.
-    defensive_escape = (top_xt > 0 and isinstance(remain, int) and remain <= 12
-                        and threat >= .75 and min(danger.get(o['tile'], 0) for o in top_group) >= .55)
+    # P5 尾盘防守：墙剩阈值从 12 放宽到 20；未听牌 + 高威胁 + 候选皆危险时，
+    # 风险排序优先于进张，允许退一向听选安全张，避免尾盘点炮。
+    defensive_escape = (top_xt > 0 and isinstance(remain, int) and remain <= 20
+                        and threat >= .70 and min(danger.get(o['tile'], 0) for o in top_group) >= .50)
     if defensive_escape:
         least = min(danger.get(o['tile'], 0) for o in top_group)
         top_group += [o for o in best if o['xiangting_after'] == top_xt + 1
@@ -1674,13 +1693,13 @@ def decide_discard(hand, meld_k, state, avail, rl_context=None, request=None):
         opps_wq = D.alive_opponents(state, my_index) if D else []
         per_seat_wq = max(1, (remain_wq or 96) // (len(opps_wq) + 1))
         horizon_wq = min(6, max(1, per_seat_wq))
-        can_relax = (type(remain_wq) is int and per_seat_wq >= 3
-                     and threat < .70 and not goal_speed and not defensive_escape)
-        if top_xt == 0 and can_relax:
-            # 快路线：所有上听候选里胡出概率最高的那个听口
-            fast_best = None
-            fast_waits_union = {}
-            fast_tile = None
+        # 先算快路线最优听口，再决定是否允许退听。
+        # P3 换听增强：单张听（spread=1 且活听张 ≤1）几乎胡不出，即使威胁高
+        # 也强制退听评估；此时降低换听门槛（margin 1.1），小幅改善也值得换。
+        fast_best = None
+        fast_waits_union = {}
+        fast_tile = None
+        if top_xt == 0:
             for o in top_group:
                 vi = o.get('value_info')
                 if vi is None:
@@ -1697,6 +1716,12 @@ def decide_discard(hand, meld_k, state, avail, rl_context=None, request=None):
                     fast_best = q
                     fast_tile = o['tile']
                     fast_waits_union = {c: dict(i) for c, i in w.items()}
+        single_wait = bool(fast_best and fast_best.get('spread') == 1 and fast_best.get('outs', 0) <= 1)
+        can_relax = (type(remain_wq) is int and per_seat_wq >= 2
+                     and not goal_speed and not defensive_escape
+                     and (threat < .70 or single_wait))
+        effective_margin = 1.1 if single_wait else WQ_WIN_MARGIN
+        if top_xt == 0 and can_relax:
             slow = [o for o in best if o['xiangting_after'] == 1]
             if fast_best and fast_best['win_prob'] > 0 and slow:
                 budget = monotonic() + .50
@@ -1715,7 +1740,7 @@ def decide_discard(hand, meld_k, state, avail, rl_context=None, request=None):
                     if best_slow is None or proj['win_prob'] > best_slow[1]['win_prob']:
                         best_slow = (o, proj)
                 if (best_slow
-                        and best_slow[1]['win_prob'] > fast_best['win_prob'] * WQ_WIN_MARGIN):
+                        and best_slow[1]['win_prob'] > fast_best['win_prob'] * effective_margin):
                     o = best_slow[0]
                     rest_sel = list(hand)
                     if o['tile'] in rest_sel:
@@ -1731,7 +1756,8 @@ def decide_discard(hand, meld_k, state, avail, rl_context=None, request=None):
                         'fast_waits': {str(k): v['count'] for k, v in fast_waits_union.items()},
                         'slow': best_slow[1],
                         'slow_tile': o['tile'],
-                        'margin': WQ_WIN_MARGIN,
+                        'margin': effective_margin,
+                        'single_wait': single_wait,
                         'reason': ('退听：快听胡出%.1f%%，慢听(剩%d次内)胡出%.1f%%，'
                                    '高出%.2f倍')
                                   % (fast_best['win_prob'] * 100, horizon_wq,
@@ -1746,10 +1772,11 @@ def decide_discard(hand, meld_k, state, avail, rl_context=None, request=None):
                     'fast_waits': {str(k): v['count'] for k, v in fast_waits_union.items()},
                     'slow': best_slow[1] if best_slow else None,
                     'slow_tile': best_slow[0]['tile'] if best_slow else None,
-                    'margin': WQ_WIN_MARGIN,
+                    'margin': effective_margin,
+                    'single_wait': single_wait,
                     'reason': ('保持快听：慢听最优胡出%.1f%%，未超出快听%.1f%%的%.2f倍'
                                % (best_slow[1]['win_prob'] * 100,
-                                  fast_best['win_prob'] * 100, WQ_WIN_MARGIN)
+                                  fast_best['win_prob'] * 100, effective_margin)
                                if (fast_best and best_slow)
                                else ('保持快听：无慢听候选' if fast_best else '无有效听口')),
                 }
